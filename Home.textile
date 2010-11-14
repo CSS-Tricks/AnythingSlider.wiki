@@ -1,0 +1,3 @@
+This is a forked repository. Have a look at
+            "chriscoyier's AnythingSlider wiki":/chriscoyier/AnythingSlider
+            for more information.
