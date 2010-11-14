@@ -64,9 +64,10 @@ or use one of the callback functions:
  }
 })</pre>
 
-**Callback Arguments** ( examples are if you use "slider" in the callback function, e.g. function(slider){...}, or in the trigger function, e.g. function(e, slider){...} )
+p(#callback). *Callback Arguments*
 
-*Callback Argument - Description*
+Examples are if you use "slider" in the callback function, e.g. function(slider){...}, or in the trigger function, e.g. function(e, slider){...} 
+
 * slider.$currentPage - jQuery object of the Target page - not the same page as "slider.currentPage".
 * slider.$lastPage - jQuery object of the previous page - same page as "slider.currentPage" until "slide_complete" is called.
 * slider.currentPage - Currently displayed page/slide number. Updated when the animation completes.
@@ -76,6 +77,7 @@ or use one of the callback functions:
 * slider.options.{name} - Access any of the options (e.g. slider.options.theme). Trying to set the options this way may break the slider.
 
 h3. Formatting Navigation Text
+
  To use the <code>navigationFormatter</code> option, you must have a function that accepts two parameters, and returns a string of HTML text.
 
 * <code>index</code> = integer index (1 based);
