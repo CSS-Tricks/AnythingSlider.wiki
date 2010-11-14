@@ -16,7 +16,6 @@ Blog postings:
 Demos:
  "Main":http://proloser.github.com/AnythingSlider/
  "FX extension":http://proloser.github.com/AnythingSlider/demos.htm
-<hr>
 
 h2. Features
 
