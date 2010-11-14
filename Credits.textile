@@ -1,0 +1,18 @@
+Wiki Pages: "Home":https://github.com/ProLoser/AnythingSlider/wiki | "Setup":https://github.com/ProLoser/AnythingSlider/wiki/Setup | "Usage":https://github.com/ProLoser/AnythingSlider/wiki/Usage ( "Appearance":https://github.com/ProLoser/AnythingSlider/wiki/Appearance-Options , "Navigation":https://github.com/ProLoser/AnythingSlider/wiki/Navigation-Options , "Slideshow":https://github.com/ProLoser/AnythingSlider/wiki/Slideshow-Options , "Callbacks & Events":https://github.com/ProLoser/AnythingSlider/wiki/Callbacks-and-Events , "Interactivity & Misc":https://github.com/ProLoser/AnythingSlider/wiki/Interactivity-and-Miscellaneous-Options ) "Change":https://github.com/ProLoser/AnythingSlider/wiki/Change-Log | "Credits":https://github.com/ProLoser/AnythingSlider/wiki/Credits
+<hr>
+
+h3. Original Slider:
+* "Chris Coyier":http://css-tricks.com/ - original slider.
+* "Remy Sharp":http://jqueryfordesigners.com/automatic-infinite-carousel/ - basis for this slider.
+* "Doug Neiner":http://pixelgraphics.us/ - Converted slider to a jQuery plugin.
+* "ProLoser":http://github.com/ProLoser/AnythingSlider - Hosts the latest version of the slider.
+
+h3. Other contributors (github):
+* "armitage":https://github.com/armitage/AnythingSlider
+* "betzster":https://github.com/betzster/AnythingSlider
+* Jason Herbert
+* "kalasoft":https://github.com/kalasoft/AnythingSlider
+* "meancode":https://github.com/meancode/AnythingSlider
+* "mediaupstream":https://github.com/mediaupstream/AnythingSlider
+* "midu":https://github.com/meancode/AnythingSlider
+* "Mottie":https://github.com/Mottie/AnythingSlider
