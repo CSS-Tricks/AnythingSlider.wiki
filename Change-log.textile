@@ -1,0 +1,129 @@
+Wiki Pages: "Home":https://github.com/ProLoser/AnythingSlider/wiki | "Setup":https://github.com/ProLoser/AnythingSlider/wiki/Setup | "Usage":https://github.com/ProLoser/AnythingSlider/wiki/Usage ( "Appearance":https://github.com/ProLoser/AnythingSlider/wiki/Appearance-Options , "Navigation":https://github.com/ProLoser/AnythingSlider/wiki/Navigation-Options , "Slideshow":https://github.com/ProLoser/AnythingSlider/wiki/Slideshow-Options , "Callbacks & Events":https://github.com/ProLoser/AnythingSlider/wiki/Callbacks-and-Events , "Interactivity & Misc":https://github.com/ProLoser/AnythingSlider/wiki/Interactivity-and-Miscellaneous-Options ) "Change":https://github.com/ProLoser/AnythingSlider/wiki/Change-Log | "Credits":https://github.com/ProLoser/AnythingSlider/wiki/Credits
+<hr>
+
+h3. Version 1.5.2
+* Fixed <code>startStopped</code> bug, where the slider stopped autoplaying on initialization.
+
+h3. Version 1.5.1
+* Added <code>enableKeyboard</code> option which will allow you to disable keyboard navigation controls. Added because if you have a slideshow with no clickable controls, using the keyboard will stop the slideshow and there is no way to start it back up.
+* Added <code>enableNavigation</code> option which, when false, will allow visible navigation links to be unclickable. You'll have to change the CSS to stop the hover effect.
+* Added <code>enablePlay</code> option which, when false, will allow a visible play/stop button to be unclickable. You'll have to change the CSS to stop the hover effect.
+* Fixed a problem with clicking control links inside a slider (links that take the slider to other panels). This also required that all links in the cloned panels are modified (changed into spans) - this will mess up any FX you add to these links but only in the first and last panels.
+* Added the following changes that <a href="https://github.com/midu/AnythingSlider">Midu</a> (Stefano B) made in his branch. Thanks for the great mods! I would have just merged your changes into the core, but I still suck at using git LOL :P
+* Added <code>appendControlsTo</code> which allows you to attach the slider controls (navigation tabs &amp; play/stop button) to another object on the page. This wasn't throughly tested, but I know you'll need to include custom CSS to style these links outside the slider.
+* Added event hook & callback <code>before_initialize</code> (<code>onBeforeInitialize</code>) which is triggered immediately after the slider is initialized, <a href="#note-before-init">see the note</a> above for more details.
+* Added event hook & callback <code>initialized</code> (<code>onInitialized</code>) which is triggered after the AnythingSlider has completed its setup.
+* Optimized how callbacks functions are called - you shouldn't notice a difference.
+
+h3. Version 1.5
+* Modified core to allow updating the AnythingSlider content (change the number of slides).
+
+h3. Version 1.4.8
+* Added an optional extension &quot;AnythingSlider FX&quot; to add animation effects to each panel.
+* Added an "AnythingSlider FX demo page":http://proloser.github.com/AnythingSlider/demos.htm with examples, code, and multiple methods to achieve the same effects. Thanks to Paal Joachim for input on which demos were needed.
+* Added <code>activePage</code> class to the visible slider; but it is not updated until just before the <code>slide_complete</code> event.
+* Fixed a bug where setting <code>buildArrows</code> to false and <code>toggleArrows</code> to true would cause errors.
+
+h3. Version 1.4.7
+* Added jQuery Objects for <code>$currentPage</code> and <code>$lastPage</code> which are accessible to the bind & callback functions for easy access to the pages. Added these callback arguments and more detail to the information above.
+* Improved the hash tag code so it will now work with multiple AnythingSliders on the page. The hash tag will still only update when clicking on the navigation links and not the navigation arrows.
+
+h3. Version 1.4.6
+* SWFObject script (swfobject.js) is now a required dependency to make YouTube videos pause when not in view & resume play when in view. This was added so IE will also have this functionality.
+* Commented out previous code which added the above YouTube functionality to non-IE browsers. Will consider completely removing it if users are okay with the SWFObject script dependency.
+
+h3. Version 1.4.5
+* Added Curtis Scott's Portfolio theme from <a href="http://www.curtisscott.com/portfolio.html">his site</a>. Thanks for sharing! - don't use the control toggle option as it messes up the page layout.
+* Fixed the flickering problem that was occuring when the slider moved from the last slide to the first.
+
+h3. Version 1.4.4
+* Added CSS to fix a problem with CSS3 transitions occurring during the animation. Added <code>noTransitions</code> class to the arrows, navigation and slider.
+* Added callback functions: <code>onShowStart</code>, <code>onShowStop</code>, <code>onShowPause</code>, <code>onShowUnpause</code>, <code>onSlideInit</code>, <code>onSlideBegin</code> &amp; <code>onSlideComplete</code>.
+* Added instructions on callback argument useage as values and access to internal functions.
+* Changed triggered event callback argument to make using them easier - see the Event Hooks section above.
+
+h3. Version 1.4.3
+* Added options to modify interactivity: <code>clickArrows</code>, <code>clickControls</code> &amp; <code>clickSlideshow</code>.
+* Added custom events - slideshow start, stop, pause &amp; unpause as well as slide begin, start &amp; stop. See the "Extending - Event Hooks" section above for a more detailed description.
+* Updated instructions on how to use custom events.
+
+h3. Version 1.4.2
+* Added <code>addWmodeToObject</code>. When a slider has an embedded object (like a youtube video), the script adds a wmode parameter with the value from this option ("opaque" by default).
+
+h3. Version 1.4.1
+* Added <code>theme</code> option and several themes. Themes can now be added to individual AnythingSliders (although they are based largely on CSS).
+* Added <code>tooltipClass</code> option which adds the assigned class name to the navigation and play/stop button only if the text is hidden (negative text-indent). The tooltip plugin must be added separately.
+* Added <code>toggleArrows</code> option. This option (if true) will slide out (reveal) the arrows while hovering &amp; hide them at other times.
+* Added <code>toggleControls</code> option. This option (if true) will slide down (reveal) the navigation links and play/stop button while hovering &amp; hide them at other times. Adding this option required a new "anythingControls" class that wraps both the navigation links and the play/stop button.
+
+h3. Version 1.4
+* Added <code>maxOverallWidth</code> option. This sets the max width (in pixels) of all combined sliders (side-to-side) due to problems with Opera.
+* Added new classes to the base UL ("anythingBase") and its immediate children LIs ("panels") to reduce and clarify the CSS.
+* Added hover class to arrows and start/stop button to indicate the link has focus (while tabbing through the page)
+* Fixed flickering problem completely :P - numerous changes made to script &amp; CSS.
+* Bumped version to 1.4 because of significant differences from version 1.3.
+
+h3. Version 1.3.7
+* Added <code>startPanel</code> option.
+* Added <code>playRtl</code> option to reverse the play direction.
+* Added back <code>stopAtEnd</code> option (not should how it was removed from the options).
+* Added <code>resumeOnVideoEnd</code> option to prevent an active slideshow from pausing a video.
+* Changed location of reverse reference from the wrapping div ("anythingSlider" class) to the original ul ("silder1" id in the first example) - updated instructions.
+* Fixed height/width options to accept strings (e.g. "400px" instead of a number, it may not work properly if values are other than the numnber of pixels).
+* Fixed setting to accept strings (e.g. $(slider).anythingSlider(" 1 ")) as well as numbers.
+* Fixed problem with objects (youtube videos) flickering in Firefox by setting <code>resizeContent</code> to false.
+* Fixed problem that occurs when using an incorrect easing function name (submitted ticket: http://dev.jquery.com/ticket/7064 )
+* Reorganized, cleaned up the code and updated the demos &amp; instructions.
+
+h3. Version 1.3.6
+* Fixed minor bug with links to specific slides and updated example to reflect changes and be less confusing
+* Tweaked start/stop button css to be more maleable
+
+h3. Version 1.3.5
+* Added resizePanel option - does not support percentage sizing.
+** When true, it will resize all panels &amp; solitary content to the size settings (CSS or the script options).
+** When false, the AnythingSlider wrapper will resize to fit the panel (set inline or in the CSS for each panel).
+* Fixed keyboard navigation to work with multiple AnythingSliders on a page.
+* Added tabbed navigation. Both the links within panels and the thumbnail navigation will activate it.
+
+h3. Version 1.3.4
+* Added keyboard navigation.
+* Embeded objects will now resize to fit the panel.
+* YouTube videos will pause the video when it is not in view and play (if already started) if it is in view.
+  Note: this feature only works in non-IE browsers and when the files are hosted on a webserver as the flash player restricts calls between local files and the internet.
+* Modified code according to JSLint &amp; added minified version.
+
+h3. Version 1.3.3
+* Previous / Next arrows are now optional
+* Clicking start button immediately begins transition instead of waiting for the delay
+
+h3. Version 1.3.2
+* Greatly refactored CSS for a more fluid resizing behavior
+* Dimensions can be passed via javascript or modified at the top of the css file
+* Merged all Github forks
+* Wrapper DIVs (<code><div class="anythingSlider"><div class="wrapper"></code>) no longer required in html. Divs are generated in jquery
+* Improved CSS scope and classes, Javascript degredation behaves differently however
+* Hash URLS now work for multiple panels
+
+h3. Version 1.3
+* Accessibility improvements by Matt Lawson
+* Some generic JavaScript/HTML/CSS code cleaning
+* Move to GitHub entirely
+* Ensures unique panel ID's
+* Removes navigation if there is only one panel
+* Added option to stop on the last page when autoPlay is set to true
+
+h3. Version 1.2
+* Bug Fix: When autoPlay was set to false, any interaction with the control would cause a javascript error.
+
+h3. Version 1.1
+* Changed default easing to "swing" so didn't depend on any other plugins
+* Removed extra junk (other plugins used for design, etc)
+* Added Pause on Hover option
+* Added options for passing in HTML for the start and stop button
+* Added option to use custom function for formatting the titles of the navigation
+* Added public interface for linking directly to certain slides
+
+h3. Version 1.0
+
+* First version
