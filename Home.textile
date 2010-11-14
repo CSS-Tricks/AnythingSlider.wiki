@@ -1,3 +1,38 @@
-This is a forked repository. Have a look at
-            "chriscoyier's AnythingSlider wiki":/chriscoyier/AnythingSlider
-            for more information.
+Wiki Pages: "Home":https://github.com/Mottie/AnythingSlider/wiki | "Setup":https://github.com/Mottie/AnythingSlider/wiki/Setup | "Usage":https://github.com/Mottie/AnythingSlider/wiki/Usage ( "Appearance":https://github.com/Mottie/AnythingSlider/wiki/Appearance-Options , "Navigation":https://github.com/Mottie/AnythingSlider/wiki/Navigation-Options , "Slideshow":https://github.com/Mottie/AnythingSlider/wiki/Slideshow-Options , "Callbacks & Events":https://github.com/Mottie/AnythingSlider/wiki/Callbacks-and-Events , "Interactivity & Misc":https://github.com/Mottie/AnythingSlider/wiki/Interactivity-and-Miscellaneous-Options ) "Change":https://github.com/Mottie/AnythingSlider/wiki/Change-Log | "Credits":https://github.com/Mottie/AnythingSlider/wiki/Credits
+
+h1. AnythingSlider jQuery Plugin
+
+*Just what the world needs, another jQuery slider. YAWN.* I know, check this one out though, it’s got lots of cool features.
+
+Here on CSS-Tricks, I’ve created a number of different sliders. Three, in fact. A "“featured content”":http://css-tricks.com/creating-a-slick-auto-playing-featured-content-slider/ slider, a "“start/stop slider”":http://css-tricks.com/startstop-slider/, and "“moving boxes”":http://css-tricks.com/moving-boxes/. Each of them had some cool interesting feature that I needed to build at the time. All were well-received, but as is the case with these things, people want them to do X, Y, and Z in addition to what they already did.
+
+This new AnythingSlider is an attempt at bringing together the functionality of all of those previous sliders and adding new features. In other words, to create a really “full featured” slider that could be widely useful. This is the first time (on CSS-Tricks) that one of these sliders is an actual plugin as well, which should make implementing it and customizing it much easier.
+
+<hr>
+Blog postings:
+"Original AnythingSlider":http://css-tricks.com/anythingslider-jquery-plugin/
+"AnythingSlider v1.4":http://css-tricks.com/anythingslider-1-4/
+
+Demos:
+ "Main":http://proloser.github.com/AnythingSlider/
+ "FX extension":http://proloser.github.com/AnythingSlider/demos.htm
+<hr>
+
+h2. Features
+
+* Panels are HTML Content (can be anything).
+* Multiple AnythingSliders allowable per-page.
+* Add or remove content, then easily update the slider.
+* Infinite/Continuous sliding (always slides in the direction you are going, even at "last" slide).
+* Optionally resize each panel (specified per panel in css).
+* Optional Next / Previous Panel Arrows.
+* Use keyboard navigation or tabs that are built and added dynamically (any number of panels).
+* Link to specific slides or go forward or back one slide from static text links.
+* Each panel has a hashtag (can link directly to specific panels).
+* Optional custom function for formatting navigation text.
+* Auto-playing slideshow (optional feature, can start playing or stopped)
+* Pauses playing YouTube videos when not in view and resumes them when in view (if files are hosted on the web).
+* If slideshow is active, a playing video will complete before the slideshow continues.
+* Pauses slideshow on hover (optional).
+* Optionally play the slideshow once through, stopping on the last page.
+* Optional FX extension to add animation to panels elements as they scroll into and out of view. See the "demo page":http://proloser.github.com/AnythingSlider/demos.htm.
