@@ -27,3 +27,5 @@ h3. Misc options
  ** This option sets the overall max width the slider in pixels.
  ** This limitation is only set to prevent problems with Opera because it's maximum element width is 32766 pixels.
  ** If this limitation is ever removed from opera, or you don't care about opera compatibility, set to number higher.
+
+<br><hr>Wiki Pages: "Home":https://github.com/ProLoser/AnythingSlider/wiki | "Setup":https://github.com/ProLoser/AnythingSlider/wiki/Setup | "Usage":https://github.com/ProLoser/AnythingSlider/wiki/Usage ( "Appearance":https://github.com/ProLoser/AnythingSlider/wiki/Appearance-Options , "Navigation":https://github.com/ProLoser/AnythingSlider/wiki/Navigation-Options , "Slideshow":https://github.com/ProLoser/AnythingSlider/wiki/Slideshow-Options , "Callbacks & Events":https://github.com/ProLoser/AnythingSlider/wiki/Callbacks-and-Events , "Interactivity & Misc":https://github.com/ProLoser/AnythingSlider/wiki/Interactivity-and-Miscellaneous-Options ) "Change":https://github.com/ProLoser/AnythingSlider/wiki/Change-Log | "Credits":https://github.com/ProLoser/AnythingSlider/wiki/Credits
