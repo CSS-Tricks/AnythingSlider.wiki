@@ -1,0 +1,90 @@
+Wiki Pages: "Home":https://github.com/ProLoser/AnythingSlider/wiki | "Setup":https://github.com/ProLoser/AnythingSlider/wiki/Setup | "Usage":https://github.com/ProLoser/AnythingSlider/wiki/Usage ( "Appearance":https://github.com/ProLoser/AnythingSlider/wiki/Appearance-Options , "Navigation":https://github.com/ProLoser/AnythingSlider/wiki/Navigation-Options , "Slideshow":https://github.com/ProLoser/AnythingSlider/wiki/Slideshow-Options , "Callbacks & Events":https://github.com/ProLoser/AnythingSlider/wiki/Callbacks-and-Events , "Interactivity & Misc":https://github.com/ProLoser/AnythingSlider/wiki/Interactivity-and-Miscellaneous-Options ) "Change":https://github.com/ProLoser/AnythingSlider/wiki/Change-Log | "Credits":https://github.com/ProLoser/AnythingSlider/wiki/Credits
+<hr>
+
+h3. Updating the Slider (content added or removed) - options will be ignored.
+* Any options added inside the anythingSlider call will be ignored.
+* Note that if you are removing any panels from AnythingSlider, make sure your script ignores the cloned panels (they have a 'cloned' class). See the page source of "index.html" for an example.
+
+ <pre>$('#slider1')
+  .append('&lt;li&gt;&lt;img src=&quot;some-image.jpg&quot; alt=&quot;&quot; /&gt;&lt;/li&gt;')
+  .anythingSlider(); // update the slider</pre>
+
+h3. Getting current slide:
+ <pre>$('#slider1').data('AnythingSlider').currentPage; // returns page #</pre>
+
+h3. Setting current slide. External link example:
+<pre>&lt;a href="#" id="slide-jump"&gt;Slide 4&lt;/a&gt;</pre><pre>$("#slide-jump").click(function(){
+  $('#slider2').anythingSlider(4);
+});</pre>
+
+h3. External Slideshow Control
+<pre>$('#slider1').data('AnythingSlider').startStop(true);  // start the slideshow
+$('#slider2').data('AnythingSlider').startStop(false); // stops the slideshow
+$('#slider1').data('AnythingSlider').goForward();      // go forward one slide
+$('#slider1').data('AnythingSlider').goBack();         // go back one slide</pre>
+
+h3. Extending - Event Hooks (callback functions)
+*Note: Changed bind function returned arguments to make more straightforward values available, see "callback arguments":#callback below.*
+
+* <code>before_initialize</code> (<code>onBeforeInitialize</code>) - triggered right after creating the anythingSlider object. <a href="#note-before-init">Read note</a>.
+* <code>initialized</code> (<code>onInitialized</code>) - triggered after creating the anythingSlider object.
+* <code>slideshow_start</code> (<code>onShowStart</code>) - slideshow started.
+* <code>slideshow_stop</code> (<code>onShowStop</code>) - slideshow stopped.
+* <code>slideshow_paused</code> (<code>onShowPause</code>) - slideshow paused.
+* <code>slideshow_unpaused</code> (<code>onShowUnpause</code>) - slideshow unpaused - may not trigger properly or match a pause event if user clicks play/stop button.
+* <code>slide_init</code> (<code>onSlideInit</code>) - triggered when panel slide is initialized (before controls animate).
+* <code>slide_begin</code> (<code>onSlideBegin</code>) - triggered before panel slide animation.
+* <code>slide_complete</code> (<code>onSlideComplete</code>) - triggered after panel slide animation.
+
+p(#note-before-init). Please note that at when the <code>onBeforeInitialize</code> event triggers/callback is called, almost nothing has been set:
+# The <code>anythingSlider</code> object has been attached to the <code>ul</code>.
+# The class <code>anythingBase</code> was added to the <code>ul</code>.
+# The <code>ul</code> was wrapped in two <code>div</code>s (<code>div.anythingSlider div.anythingWindow</code>).
+
+That's it! If you want to use some anythingSlider functionalities, you probably want to wait for the initialization to be completed (and register to the event <code>initialized</code> or use the <code>onInitialized</code> option).
+
+**Binding to Events and using Callbacks:**
+You can bind to any of the custom event triggers as follows (see this page source for another example):
+
+<pre>$('#slider1').bind('slide_complete', function(e, slider){
+ $('#status').text( 'Now on page #' + slider.currentPage );
+ // Do something else
+});</pre>
+
+<pre>$('.anythingSlider').bind('slideshow_start slideshow_stop', function(e, slider){
+ var msg = (e.type == "slideshow_start") ? 'Someone started the #^&%$! slideshow!' : 'Whew, thanks for stopping the slideshow';
+ $('#status').text( msg );
+});</pre>
+
+or use one of the callback functions:
+
+<pre>$('#slider').anythingSlider({
+ onSlideComplete : function(slider){
+  alert('Welcome to Slide #' + slider.currentPage);
+ }
+})</pre>
+
+**Callback Arguments** ( examples are if you use "slider" in the callback function, e.g. function(slider){...}, or in the trigger function, e.g. function(e, slider){...} )
+
+*Callback Argument - Description*
+* slider.$currentPage - jQuery object of the Target page - not the same page as "slider.currentPage".
+* slider.$lastPage - jQuery object of the previous page - same page as "slider.currentPage" until "slide_complete" is called.
+* slider.currentPage - Currently displayed page/slide number. Updated when the animation completes.
+* slider.pages - Number of pages contained in the slider.
+* slider.playing - Is true if the slideshow is currently playing (is false when slideshow is paused, but true while youtube video is playing).
+* slider.hovered - Is true if the slider is currently being hovered.
+* slider.options.{name} - Access any of the options (e.g. slider.options.theme). Trying to set the options this way may break the slider.
+
+h3. Formatting Navigation Text
+ To use the <code>navigationFormatter</code> option, you must have a function that accepts two parameters, and returns a string of HTML text.
+
+* <code>index</code> = integer index (1 based);
+* <code>panel</code> = jQuery wrapped LI item this tab references
+* Function must return a string of HTML/Text
+* Here is a sample formatter (view index.html page source for another example):
+
+<pre>$('#slider').anythingSlider({
+ navigationFormatter : function(index, panel){
+   return " Panel #" + index; // This would have each tab with the text 'Panel #X' where X = index
+ }
+})</pre>
