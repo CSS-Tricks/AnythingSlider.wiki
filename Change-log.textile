@@ -3,7 +3,7 @@ Wiki Pages: "Home":https://github.com/ProLoser/AnythingSlider/wiki | "Setup":htt
 
 h3. Version 1.5.3
 * Modified to not slide into the first slide on initializing
-* Removed documentation from both the `README.textile` and `index.html` - find it in the wiki pages!
+* Removed some documentation from the README.textile and index.html files as they can now be found in these wiki pages. 
 
 h3. Version 1.5.2
 * Fixed <code>startStopped</code> bug, where the slider stopped autoplaying on initialization.
