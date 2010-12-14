@@ -28,6 +28,7 @@ h2. Default Options
   // Slideshow options
   enablePlay          : true,      // if false, the play/stop button will still be visible, but not clickable.
   autoPlay            : true,      // This turns off the entire slideshow FUNCTIONALY, not just if it starts running or not
+  autoPlayLocked      : false,     // If true, user changing slides will not stop the slideshow
   startStopped        : false,     // If autoPlay is on, this can force it to start stopped
   pauseOnHover        : true,      // If true & the slideshow is active, the slideshow will pause on hover
   resumeOnVideoEnd    : true,      // If true & the slideshow is active & a youtube video is playing, it will pause the autoplay until the video is complete
