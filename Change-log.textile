@@ -1,6 +1,10 @@
 Wiki Pages: "Home":https://github.com/ProLoser/AnythingSlider/wiki | "Setup":https://github.com/ProLoser/AnythingSlider/wiki/Setup | "Usage":https://github.com/ProLoser/AnythingSlider/wiki/Usage ( "Appearance":https://github.com/ProLoser/AnythingSlider/wiki/Appearance-Options , "Navigation":https://github.com/ProLoser/AnythingSlider/wiki/Navigation-Options , "Slideshow":https://github.com/ProLoser/AnythingSlider/wiki/Slideshow-Options , "Callbacks & Events":https://github.com/ProLoser/AnythingSlider/wiki/Callbacks-and-Events , "Interactivity & Misc":https://github.com/ProLoser/AnythingSlider/wiki/Interactivity-and-Miscellaneous-Options ) "Change":https://github.com/ProLoser/AnythingSlider/wiki/Change-Log | "Credits":https://github.com/ProLoser/AnythingSlider/wiki/Credits
 <hr>
 
+h3. Version 1.5.6.1
+* Added <code>resumeDelay</code> option which is the amount of time (in milliseconds) that the slider delays until the slideshow is restarted - only active when <code>autoPlayLocked</code> is true.
+* Fixed the slide show stop button so now when it is pressed, the slideshow will now remain stopped. The slideshow will still resume if the user changes the current slide, but it will resume after the <code>resumDelay</code> time has passed.
+
 h3. Version 1.5.6
 * Added <code>autoPlayLocked</code> to prevent slideshow from stopping when a user changes the slide. The start/stop button still acts as expected.
 
