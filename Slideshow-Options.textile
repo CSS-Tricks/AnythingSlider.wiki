@@ -13,6 +13,10 @@ h3. Slideshow options
  ** If true, the slideshow play/stop link will be added allowing user interaction to start or stop a slideshow.
  ** If false, the slideshow functionality will not be available as it is not added to the slider.
 
+* @autoPlayLocked : false@
+ ** If true, the slideshow will continue playing even if the user clicks on a forward/back arrow or selects a panel with the navigation. The start/stop button will still stop the slideshow.
+ ** If false, the slideshow will stop when the user interacts with slider.
+
 * @startStopped : false@
  ** This option only works if @autoPlay@ is set to true.
  ** If false, the slider will initialize with the slideshow stopped.
