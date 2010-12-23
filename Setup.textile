@@ -64,7 +64,7 @@ h2. Default Options
 
 h2. Setup
 
-h3. Add the following inside the <code><head></head></code> of your page
+h3. Add the following inside the <code><head></head></code> of your page. Note: AnythingSlider requires jQuery 1.4.x+ to work properly.
 
 <pre><code><!-- Required -->
 <link type="text/css" href="css/anythingslider.css" rel="stylesheet" media="screen" />
