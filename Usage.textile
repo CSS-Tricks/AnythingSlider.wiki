@@ -12,9 +12,16 @@ h3. Updating the Slider (content added or removed) - options will be ignored.
 h3. Getting current slide:
  <pre>$('#slider1').data('AnythingSlider').currentPage; // returns page #</pre>
 
-h3. Setting current slide. External link example:
+h3. Setting current slide:
+
+*External link example*
 <pre>&lt;a href="#" id="slide-jump"&gt;Slide 4&lt;/a&gt;</pre><pre>$("#slide-jump").click(function(){
   $('#slider2').anythingSlider(4);
+});</pre>
+
+*External link with callback*
+<pre>&lt;a href="#" id="slide-jump"&gt;Slide 4&lt;/a&gt;</pre><pre>$("#slide-jump").click(function(){
+  $('#slider2').anythingSlider(4, function(slider){ alert('Now on page ' + slider.currentPage); });
 });</pre>
 
 h3. External Slideshow Control
