@@ -1,6 +1,13 @@
 Wiki Pages: "Home":https://github.com/ProLoser/AnythingSlider/wiki | "Setup":https://github.com/ProLoser/AnythingSlider/wiki/Setup | "Usage":https://github.com/ProLoser/AnythingSlider/wiki/Usage ( "Appearance":https://github.com/ProLoser/AnythingSlider/wiki/Appearance-Options , "Navigation":https://github.com/ProLoser/AnythingSlider/wiki/Navigation-Options , "Slideshow":https://github.com/ProLoser/AnythingSlider/wiki/Slideshow-Options , "Callbacks & Events":https://github.com/ProLoser/AnythingSlider/wiki/Callbacks-and-Events , "Interactivity & Misc":https://github.com/ProLoser/AnythingSlider/wiki/Interactivity-and-Miscellaneous-Options ) "Change":https://github.com/ProLoser/AnythingSlider/wiki/Change-Log | "Credits":https://github.com/ProLoser/AnythingSlider/wiki/Credits
 <hr>
 
+h3. Version 1.5.6.3
+* Added a callback function to the external slider controller, so this is now possible:<br>
+<pre>$('#slider').anythingSlider(4, function(slider){
+ // "slider" is the same object used in the other callbacks and event triggers
+ alert('Now on page ' + slider.currentPage);
+});</pre>
+
 h3. Version 1.5.6.2
 * Fixed a problem with the locked slide show - it should continue with all slides now after a user interacts with it.
 
