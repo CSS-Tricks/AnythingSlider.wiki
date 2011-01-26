@@ -1,6 +1,10 @@
 Wiki Pages: "Home":https://github.com/ProLoser/AnythingSlider/wiki | "Setup":https://github.com/ProLoser/AnythingSlider/wiki/Setup | "Usage":https://github.com/ProLoser/AnythingSlider/wiki/Usage ( "Appearance":https://github.com/ProLoser/AnythingSlider/wiki/Appearance-Options , "Navigation":https://github.com/ProLoser/AnythingSlider/wiki/Navigation-Options , "Slideshow":https://github.com/ProLoser/AnythingSlider/wiki/Slideshow-Options , "Callbacks & Events":https://github.com/ProLoser/AnythingSlider/wiki/Callbacks-and-Events , "Interactivity & Misc":https://github.com/ProLoser/AnythingSlider/wiki/Interactivity-and-Miscellaneous-Options ) "Change":https://github.com/ProLoser/AnythingSlider/wiki/Change-Log | "Credits":https://github.com/ProLoser/AnythingSlider/wiki/Credits
 <hr>
 
+h3. Version 1.5.6.4
+* Fixed a problem with the `toggleArrow` functionality. It will now only animate the arrows when hovering over the Slide and not at all during the slideshow.
+* Added "first" and "last" classes to the navigation control <code><li></code>'s to allow for unique css styling.
+
 h3. Version 1.5.6.3
 * Added a callback function to the external slider controller, so this is now possible:<br>
 <pre>$('#slider').anythingSlider(4, function(slider){
