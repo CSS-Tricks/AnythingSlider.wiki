@@ -17,6 +17,13 @@ h3. Navigation Options
  ** The resulting url is kept in the browser history, but using the brower forward and back button will not update the slider until the page is reloaded.
  ** Hash tags are also useful for bookmarking.
 
+* @infiniteSlides : true@
+ ** When this option is true, the Anythingslider acts like an infinite slider.
+ ** When false, the slides stop at the first and last panel, even the slideshow.
+ ** The first and last panels are no longer cloned when this option is false. Hidden blank panels were added instead.
+ ** When the slider is on the first or last panel, the slider will display a &quot;rewind&quot; effect if the @stopAtEnd@ option is false.
+ ** When the slider is on the first or last panel and the @stopAtEnd@ option is true, the back and forward arrow keys (respectively) will have a &quot;disabled&quot; class applied - modified in the css.
+
 * @enableKeyboard : true@
  ** When this option is true, the active slider (highlighted in color) will change panels when using left and right arrow keys.
  ** When false, the keyboard is ignored for this slider - this does not apply to all AnythingSliders on a page, only the one with which you set this option.
