@@ -43,8 +43,8 @@ h3. Slideshow options
 });</pre>
 
 * @stopAtEnd : false@
- ** If false, a slideshow will continue to loop through all the slides indefinitely.
- ** If true, a slideshow will cycle through all of the slides once. Then stop the slideshow on the last panel.
+ ** If false, a slideshow will continue to loop through all the slides indefinitely. If the @infiniteSlides@ option is also false, the slideshow will rewind to the first slide.
+ ** If true, a slideshow will cycle through all of the slides once. Then stop the slideshow on the last panel. This also works, as expected, when the @infiniteSlides@ option is false.
 
 * @playRtl : false@
  ** If false, a slideshow will play through the slides from left-to-right.
