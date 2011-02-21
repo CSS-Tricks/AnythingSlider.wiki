@@ -14,6 +14,7 @@ h2. Default Options
   // Navigation
   startPanel          : 1,         // This sets the initial panel
   hashTags            : true,      // Should links change the hashtag in the URL?
+  infiniteSlides      : true,      // if false, the slider will not wrap
   enableKeyboard      : true,      // if false, keyboard arrow keys will not work for the current panel.
   buildArrows         : true,      // If true, builds the forwards and backwards buttons
   toggleArrows        : false,     // if true, side navigation arrows will slide out on hovering & hide @ other times
@@ -32,7 +33,7 @@ h2. Default Options
   startStopped        : false,     // If autoPlay is on, this can force it to start stopped
   pauseOnHover        : true,      // If true & the slideshow is active, the slideshow will pause on hover
   resumeOnVideoEnd    : true,      // If true & the slideshow is active & a youtube video is playing, it will pause the autoplay until the video is complete
-  stopAtEnd           : false,     // If true & the slideshow is active, the slideshow will stop on the last page
+  stopAtEnd           : false,     // If true & the slideshow is active, the slideshow will stop on the last page. This also stops the rewind effect when infiniteSlides is false.
   playRtl             : false,     // If true, the slideshow will move right-to-left
   startText           : "Start",   // Start button text
   stopText            : "Stop",    // Stop button text
