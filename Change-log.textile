@@ -1,6 +1,15 @@
 Wiki Pages: "Home":https://github.com/ProLoser/AnythingSlider/wiki | "Setup":https://github.com/ProLoser/AnythingSlider/wiki/Setup | "Usage":https://github.com/ProLoser/AnythingSlider/wiki/Usage ( "Appearance":https://github.com/ProLoser/AnythingSlider/wiki/Appearance-Options , "Navigation":https://github.com/ProLoser/AnythingSlider/wiki/Navigation-Options , "Slideshow":https://github.com/ProLoser/AnythingSlider/wiki/Slideshow-Options , "Callbacks & Events":https://github.com/ProLoser/AnythingSlider/wiki/Callbacks-and-Events , "Interactivity & Misc":https://github.com/ProLoser/AnythingSlider/wiki/Interactivity-and-Miscellaneous-Options ) "Change":https://github.com/ProLoser/AnythingSlider/wiki/Change-Log | "Credits":https://github.com/ProLoser/AnythingSlider/wiki/Credits
 <hr>
 
+h3. Version 1.5.7.2
+
+* Adjusted some css to replace the bottom border in other themes when the slider is not at default size.
+* Adjusted Portfolio css theme to not hide the control bar.
+
+h3. Version 1.5.7.1
+* Added css to fix RTL pages breaking the slider - fix for issue #57.
+* Added <code>overflow:hidden</code> to the anythingslider wrapper to prevent Opera and Safari from adding a horizontal scrollbar.
+
 h3. Version 1.5.7
 
 * Added <code>infiniteSlidescode</code> option. Fix for issue #58.
