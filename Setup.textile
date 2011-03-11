@@ -63,7 +63,7 @@ h2. Default Options
   maxOverallWidth     : 32766      // Max width (in pixels) of combined sliders (side-to-side); set to 32766 to prevent problems with Opera
 });</pre>
 
-h2. Setup
+h2. Setup - Standard Page
 
 h3. Add the following inside the <code><head></head></code> of your page. Note: AnythingSlider requires jQuery 1.4+ to work properly.
 
@@ -97,6 +97,11 @@ h3. Example HTML
    </div>
   </li>
  </ul></pre>
+
+h2. Setup - Movable Type
+
+* Ken Edwards ("meancode":https://github.com/meancode) made a plugin to make it easy to install and use AnythingSlider!
+* Follow the Installation and plugin setup sections in the "mt-plugin-anythingslider":https://github.com/meancode/mt-plugin-anythingslider readme.
 
 
 <br><hr>Wiki Pages: "Home":https://github.com/ProLoser/AnythingSlider/wiki | "Setup":https://github.com/ProLoser/AnythingSlider/wiki/Setup | "Usage":https://github.com/ProLoser/AnythingSlider/wiki/Usage ( "Appearance":https://github.com/ProLoser/AnythingSlider/wiki/Appearance-Options , "Navigation":https://github.com/ProLoser/AnythingSlider/wiki/Navigation-Options , "Slideshow":https://github.com/ProLoser/AnythingSlider/wiki/Slideshow-Options , "Callbacks & Events":https://github.com/ProLoser/AnythingSlider/wiki/Callbacks-and-Events , "Interactivity & Misc":https://github.com/ProLoser/AnythingSlider/wiki/Interactivity-and-Miscellaneous-Options ) "Change":https://github.com/ProLoser/AnythingSlider/wiki/Change-Log | "Credits":https://github.com/ProLoser/AnythingSlider/wiki/Credits
