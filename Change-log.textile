@@ -1,6 +1,39 @@
 Wiki Pages: "Home":https://github.com/ProLoser/AnythingSlider/wiki | "Setup":https://github.com/ProLoser/AnythingSlider/wiki/Setup | "Usage":https://github.com/ProLoser/AnythingSlider/wiki/Usage ( "Appearance":https://github.com/ProLoser/AnythingSlider/wiki/Appearance-Options , "Navigation":https://github.com/ProLoser/AnythingSlider/wiki/Navigation-Options , "Slideshow":https://github.com/ProLoser/AnythingSlider/wiki/Slideshow-Options , "Callbacks & Events":https://github.com/ProLoser/AnythingSlider/wiki/Callbacks-and-Events , "Interactivity & Misc":https://github.com/ProLoser/AnythingSlider/wiki/Interactivity-and-Miscellaneous-Options ) "Change":https://github.com/ProLoser/AnythingSlider/wiki/Change-Log | "Credits":https://github.com/ProLoser/AnythingSlider/wiki/Credits
 <hr>
 
+h3. Version 1.5.8
+
+* Added a primitive print stylesheet. Optimized using Firefox & IE9 print preview. But when using IE9 compatibility modes, it works IE7, but not IE8 (entire slider is hidden).
+* Slider controls are now hidden in the css, to prevent the flash seen before a theme stylesheet is loaded. This can be prevented by added the theme stylesheet into the head of your document.
+* Changed theme stylesheet to be appended into the document head.
+* Fixed some of the theme stylesheets so the navigtion links now show in IE8, but still not in IE7 - see known issues above.
+* Fixed a problem where the active slider would move when using arrow keys inside a text area or input.
+* Fixed animating arrow opacity bug - fix for issue #60.
+* Fixed easing on the first slide. Fix for issue #61.
+* `currentPage` now shows the correct number during events. Fix for issue #69.
+* Fixed a minor problem with the FX extension fade. Regular base FX expect a size to be the second parameter, and since there is no size for 'fade' it now uses the second parameter for time. So, now this is possible:
+<pre>$('#slider1')
+ .anythingSlider({
+  animationTime : 0
+ })
+ .anythingSliderFx({
+  '.panel' : [ 'fade', 1000, 'easeOutCirc' ] // target the entire panel
+ });</pre>
+The above code will fade out the current panel and fade in the next. But it does require some extra CSS to set the opacity of all panels to zero, otherwise the fading animation won't occur until the second time through the panels.
+<pre>&lt;style type="text/css"&gt;
+#slider1 .panel { opacity: 0; }
+#slider1 .panel.activePage { opacity: 1; } /* make sure active panel is visible */
+&lt;/style&gt;</pre>
+It's not ideal, but it does make it possible to have a fade transition between slides, just not a crossfade transition.
+
+h3. Version 1.5.7.4
+
+* Added a license.
+
+h3. Version 1.5.7.3
+
+* Remove all ids in cloned panels - attempt to fix issue #59.
+
 h3. Version 1.5.7.2
 
 * Adjusted some css to replace the bottom border in other themes when the slider is not at default size.
