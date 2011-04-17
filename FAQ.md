@@ -22,3 +22,19 @@ Here is an example of an AnythingSlider that is used with a Facebox popup:
       // go to first slide
       $('#facebox .anythingBase').anythingSlider(1);
     });
+
+##How do I get the slider to play through my slides, then return to the first one and stop?
+
+You'll need the AnythingSlider version 1.5.10 or newer to get this to work because of a bug in older versions. Include the following options when initializing the script 
+
+    $('#slider1').anythingSlider({
+     width      : 800,   // Override the default CSS width
+     stopAtEnd  : true,  // If true & the slideshow is active, the slideshow will stop on the last page.
+     onShowStop : function(e, slider){
+      setTimeout(function(){
+       if (slider.currentPage === slider.pages) { slider.gotoPage(1); }
+      }, 5000);
+     }
+    });
+
+Basically this script sets the `stopAtEnd` option to stop the slideshow at the end. The script also uses the `onShowStop` callback function to work, but this callback occurs as soon as the slider starts animating to the last slide. So we'll need to set a timer to give the user time to read or look at the last slide (5000 milliseconds in the example above; adjust as needed). Lastly, inside the timer we need to check to make sure the slider is on the last page, in case the user moved away from it or stopped the slideshow early.
