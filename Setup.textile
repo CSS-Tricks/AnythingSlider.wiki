@@ -1,4 +1,4 @@
-Wiki Pages: "Home":https://github.com/ProLoser/AnythingSlider/wiki | "Setup":https://github.com/ProLoser/AnythingSlider/wiki/Setup | "Usage":https://github.com/ProLoser/AnythingSlider/wiki/Usage ( "Appearance":https://github.com/ProLoser/AnythingSlider/wiki/Appearance-Options , "Navigation":https://github.com/ProLoser/AnythingSlider/wiki/Navigation-Options , "Slideshow":https://github.com/ProLoser/AnythingSlider/wiki/Slideshow-Options , "Callbacks & Events":https://github.com/ProLoser/AnythingSlider/wiki/Callbacks-and-Events , "Interactivity & Misc":https://github.com/ProLoser/AnythingSlider/wiki/Interactivity-and-Miscellaneous-Options ) "Change":https://github.com/ProLoser/AnythingSlider/wiki/Change-Log | "Credits":https://github.com/ProLoser/AnythingSlider/wiki/Credits
+Wiki Pages: "Home":https://github.com/ProLoser/AnythingSlider/wiki | "FAQ":https://github.com/ProLoser/AnythingSlider/wiki/FAQ | "Setup":https://github.com/ProLoser/AnythingSlider/wiki/Setup | "Usage":https://github.com/ProLoser/AnythingSlider/wiki/Usage ( "Appearance":https://github.com/ProLoser/AnythingSlider/wiki/Appearance-Options , "Navigation":https://github.com/ProLoser/AnythingSlider/wiki/Navigation-Options , "Slideshow":https://github.com/ProLoser/AnythingSlider/wiki/Slideshow-Options , "Callbacks & Events":https://github.com/ProLoser/AnythingSlider/wiki/Callbacks-and-Events , "Interactivity & Misc":https://github.com/ProLoser/AnythingSlider/wiki/Interactivity-and-Miscellaneous-Options ) "Change":https://github.com/ProLoser/AnythingSlider/wiki/Change-Log | "Credits":https://github.com/ProLoser/AnythingSlider/wiki/Credits
 
 h2. Default Options
 
@@ -67,19 +67,38 @@ h2. Setup - Standard Page
 
 h3. Add the following inside the <code><head></head></code> of your page. Note: AnythingSlider requires jQuery 1.4+ to work properly.
 
-<pre><code><!-- Required -->
-<link type="text/css" href="css/anythingslider.css" rel="stylesheet" media="screen" />
-<script type="text/javascript" src="http://ajax.googleapis.com/ajax/libs/jquery/1.4/jquery.min.js"></script>
+<pre><code><!-- jQuery (required) -->
+<script type="text/javascript" src="http://ajax.googleapis.com/ajax/libs/jquery/1.5/jquery.min.js"></script>
+
+<!-- Anything Slider optional plugins -->
+<script type="text/javascript" src="js/jquery.easing.1.2.js"></script>
+<script type="text/javascript" src="js/swfobject.js"></script>
+
+<!-- Anything Slider -->
+<link rel="stylesheet" href="css/anythingslider.css" type="text/css" media="screen" />
+<link rel="stylesheet" href="css/print.css" type="text/css" media="print" />
 <script type="text/javascript" src="js/jquery.anythingslider.js"></script>
+
+<!-- Ideally, add the stylesheet(s) you are going to use here,
+otherwise they are loaded and appended to the <head> automatically and will over-ride the IE stylesheet below.
+All stylesheets are included below, remove the ones you don't use. -->
+<link rel="stylesheet" href="css/theme-metallic.css" type="text/css" media="screen" />
+<link rel="stylesheet" href="css/theme-minimalist-round.css" type="text/css" media="screen" />
+<link rel="stylesheet" href="css/theme-minimalist-square.css" type="text/css" media="screen" />
+<link rel="stylesheet" href="css/theme-construction.css" type="text/css" media="screen" />
+<link rel="stylesheet" href="css/theme-cs-portfolio.css" type="text/css" media="screen" />
+
+<!-- Older IE stylesheet, to reposition navigation arrows, added AFTER the theme stylesheet above -->
+<!--[if lte IE 7]>
+<link rel="stylesheet" href="css/anythingslider-ie.css" type="text/css" media="screen" />
+<![endif]-->
+
+<!-- Required -->
 <script type="text/javascript">
 $(function () {
  $('#slider1').anythingSlider(); // add any non-default options here
 });
 </script>
-
-<!-- Optional -->
-<script type="text/javascript" src="js/jquery.easing.1.2.js"></script>
-<script type="text/javascript" src="js/swfobject.js"></script></code></pre>
 
 h3. Example HTML
 
@@ -104,4 +123,4 @@ h2. Setup - Movable Type
 * Follow the Installation and plugin setup sections in the "mt-plugin-anythingslider":https://github.com/meancode/mt-plugin-anythingslider readme.
 
 
-<br><hr>Wiki Pages: "Home":https://github.com/ProLoser/AnythingSlider/wiki | "Setup":https://github.com/ProLoser/AnythingSlider/wiki/Setup | "Usage":https://github.com/ProLoser/AnythingSlider/wiki/Usage ( "Appearance":https://github.com/ProLoser/AnythingSlider/wiki/Appearance-Options , "Navigation":https://github.com/ProLoser/AnythingSlider/wiki/Navigation-Options , "Slideshow":https://github.com/ProLoser/AnythingSlider/wiki/Slideshow-Options , "Callbacks & Events":https://github.com/ProLoser/AnythingSlider/wiki/Callbacks-and-Events , "Interactivity & Misc":https://github.com/ProLoser/AnythingSlider/wiki/Interactivity-and-Miscellaneous-Options ) "Change":https://github.com/ProLoser/AnythingSlider/wiki/Change-Log | "Credits":https://github.com/ProLoser/AnythingSlider/wiki/Credits
+<br><hr>Wiki Pages: "Home":https://github.com/ProLoser/AnythingSlider/wiki | "FAQ":https://github.com/ProLoser/AnythingSlider/wiki/FAQ | "Setup":https://github.com/ProLoser/AnythingSlider/wiki/Setup | "Usage":https://github.com/ProLoser/AnythingSlider/wiki/Usage ( "Appearance":https://github.com/ProLoser/AnythingSlider/wiki/Appearance-Options , "Navigation":https://github.com/ProLoser/AnythingSlider/wiki/Navigation-Options , "Slideshow":https://github.com/ProLoser/AnythingSlider/wiki/Slideshow-Options , "Callbacks & Events":https://github.com/ProLoser/AnythingSlider/wiki/Callbacks-and-Events , "Interactivity & Misc":https://github.com/ProLoser/AnythingSlider/wiki/Interactivity-and-Miscellaneous-Options ) "Change":https://github.com/ProLoser/AnythingSlider/wiki/Change-Log | "Credits":https://github.com/ProLoser/AnythingSlider/wiki/Credits
