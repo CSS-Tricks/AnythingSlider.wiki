@@ -98,7 +98,7 @@ All stylesheets are included below, remove the ones you don't use. -->
 $(function () {
  $('#slider1').anythingSlider(); // add any non-default options here
 });
-</script>
+</script></pre></code>
 
 h3. Example HTML
 
