@@ -90,13 +90,16 @@ h3. Callback Examples
 The FX extension essentially binds to the @slide_init@ and @slide_complete@ events to add the animation effects for each panel.
 
 * Bind to the slider events as follows:
-<pre>$('#slider1').bind('slide_complete', function(e, slider){
+```javascript
+$('#slider1').bind('slide_complete', function(e, slider){
  console.debug( 'You are on page #' + slider.currentPage );
  // Do something else
-});</pre>
+});
+```
 
 * The main demo page binds to all events to report them to the display panel and the console (if available). Add spaces between each bound event (not commas!).
-<pre>// Report Events to console & features list
+```javascript
+// Report Events to console & features list
 $('.anythingSlider').bind('slideshow_start slideshow_stop slideshow_paused slideshow_unpaused slide_init
   slide_begin slide_complete',function(e, slider){
   // show object ID + event (e.g. "slider1: slide_begin")
@@ -104,23 +107,30 @@ $('.anythingSlider').bind('slideshow_start slideshow_stop slideshow_paused slide
   $('#status').text(txt);
   // added window.console.firebug to make this work in Opera
   if (window.console && window.console.firebug){ console.debug(txt); }
- });</pre>
+ });
+```
 
 * Add a callback function to the AnythingSlider default options as follows:
-<pre>$('#slider').anythingSlider({
+```javascript
+$('#slider').anythingSlider({
  onSlideComplete : function(slider){
   alert('Welcome to Slide #' + slider.currentPage);
  }
-});</pre>
+});
+```
 
 * Callback function added in version 1.5.6.3 to include callbacks in external links
-<pre>$('#slider').anythingSlider(4, function(slider){ 
+```javascript
+$('#slider').anythingSlider(4, function(slider){ 
   alert('Now on page ' + slider.currentPage);
-});</pre>
+});
+```
 
 * Callback function that updates the windows hash tag with the current panel (this only works for a single slider on the page)
-<pre>$('#slider2').bind('slide_complete', function(e,slider){
+```javascript
+$('#slider2').bind('slide_complete', function(e,slider){
  window.location.hash = '#&panel' + slider.runTimes + '-' + slider.currentPage;
-})</pre>
+});
+```
 
 <br><hr>Wiki Pages: "Home":https://github.com/ProLoser/AnythingSlider/wiki | "FAQ":https://github.com/ProLoser/AnythingSlider/wiki/FAQ | "Setup":https://github.com/ProLoser/AnythingSlider/wiki/Setup | "Usage":https://github.com/ProLoser/AnythingSlider/wiki/Usage ( "Appearance":https://github.com/ProLoser/AnythingSlider/wiki/Appearance-Options , "Navigation":https://github.com/ProLoser/AnythingSlider/wiki/Navigation-Options , "Slideshow":https://github.com/ProLoser/AnythingSlider/wiki/Slideshow-Options , "Callbacks & Events":https://github.com/ProLoser/AnythingSlider/wiki/Callbacks-and-Events , "Interactivity & Misc":https://github.com/ProLoser/AnythingSlider/wiki/Interactivity-and-Miscellaneous-Options ) "Change":https://github.com/ProLoser/AnythingSlider/wiki/Change-Log | "Credits":https://github.com/ProLoser/AnythingSlider/wiki/Credits
