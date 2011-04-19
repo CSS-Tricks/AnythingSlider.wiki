@@ -67,26 +67,33 @@ h3. Navigation Options
  *** The function must return a string of HTML/Text.
  ** Here are a few examples:
  *** Just return "Panel #" plus the panel number:
- <pre>$('#slider1').anythingSlider({
+```javascript
+ $('#slider1').anythingSlider({
   navigationFormatter : function(index, panel){
    return " Panel #" + index; // This would have each tab with the text 'Panel #X' where X = index
   }
- });</pre>
+ });
+```
  *** Return the tab name from an indexed array:
- <pre>$('#slider2').anythingSlider({
+```javascript
+ $('#slider2').anythingSlider({
   navigationFormatter : function(index, panel){ // Format navigation labels with text
    return ['Recipe', 'Quote', 'Image', 'Quote #2', 'Image #2'][index - 1];
   }
- });</pre>
+ });
+```
  *** Return thumbnail image HTML:
- <pre><code>$('#slider1').anythingSlider({
+```javascript
+ $('#slider1').anythingSlider({
   navigationFormatter : function(i, panel){
    return '<img src="images/th-slide-' + ['civil-1', 'env-1', 'civil-2', 'env-2'][i-1] + '.jpg">';
   }
- });</code></pre>
+ });
+```
  *** Return the text from a header inside the panel:
  Given this HTML:
-<pre><code> <ul id="slider1">
+```html
+ <ul id="slider1">
   <li><h2>Title1</h2><div class="text">Put anything you want here</div></li>
   <li><h2>Image</h2><img src="image1.jpg" /></li>
   <li>
@@ -98,13 +105,16 @@ h3. Navigation Options
     </ul>
    </div>
   </li>
- </ul></code></pre>
+ </ul>
+```
  This is the navigationFormatter to match it. The formatter will return the text from inside the H2 tag and add it as the link text:
- <pre>$('#slider1').anythingSlider({
+```javascript
+ $('#slider1').anythingSlider({
   navigationFormatter : function(i, panel){
    return panel.find('h2').text();
   }
- });</pre>
+ });
+```
 
 * @forwardText : "&raquo;"@
  ** Text added to the forward arrow button (&raquo;).
