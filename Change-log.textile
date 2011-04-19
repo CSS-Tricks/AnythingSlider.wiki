@@ -31,18 +31,23 @@ h3. Version 1.5.8
 * Fixed easing on the first slide. Fix for issue #61.
 * `currentPage` now shows the correct number during events. Fix for issue #69.
 * Fixed a minor problem with the FX extension fade. Regular base FX expect a size to be the second parameter, and since there is no size for 'fade' it now uses the second parameter for time. So, now this is possible:
-<pre>$('#slider1')
+```javascript
+$('#slider1')
  .anythingSlider({
   animationTime : 0
  })
  .anythingSliderFx({
   '.panel' : [ 'fade', 1000, 'easeOutCirc' ] // target the entire panel
- });</pre>
+ });
+```
 The above code will fade out the current panel and fade in the next. But it does require some extra CSS to set the opacity of all panels to zero, otherwise the fading animation won't occur until the second time through the panels.
-<pre>&lt;style type="text/css"&gt;
-#slider1 .panel { opacity: 0; }
-#slider1 .panel.activePage { opacity: 1; } /* make sure active panel is visible */
-&lt;/style&gt;</pre>
+```html
+<style type="text/css">
+ #slider1 .panel { opacity: 0; }
+ #slider1 .panel.activePage { opacity: 1; } /* make sure active panel is visible */
+</style>
+```
+
 It's not ideal, but it does make it possible to have a fade transition between slides, just not a crossfade transition.
 
 h3. Version 1.5.7.4
@@ -96,10 +101,12 @@ h3. Version 1.5.6.4
 
 h3. Version 1.5.6.3
 * Added a callback function to the external slider controller, so this is now possible:<br>
-<pre>$('#slider').anythingSlider(4, function(slider){
+```javascript
+$('#slider').anythingSlider(4, function(slider){
  // "slider" is the same object used in the other callbacks and event triggers
  alert('Now on page ' + slider.currentPage);
-});</pre>
+});
+```
 
 h3. Version 1.5.6.2
 * Fixed a problem with the locked slide show - it should continue with all slides now after a user interacts with it.
