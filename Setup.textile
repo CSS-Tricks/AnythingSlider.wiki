@@ -2,7 +2,8 @@ Wiki Pages: "Home":https://github.com/ProLoser/AnythingSlider/wiki | "FAQ":https
 
 h2. Default Options
 
-<pre>$('#slider1, #slider2').anythingSlider({
+```javascript
+$('#slider1, #slider2').anythingSlider({
   // Appearance
   width               : null,      // Override the default CSS width
   height              : null,      // Override the default CSS height
@@ -61,13 +62,15 @@ h2. Default Options
   // Misc options
   addWmodeToObject    : "opaque",  // If your slider has an embedded object, the script will automatically add a wmode parameter with this setting, if swfobject.js is active
   maxOverallWidth     : 32766      // Max width (in pixels) of combined sliders (side-to-side); set to 32766 to prevent problems with Opera
-});</pre>
+});
+```
 
 h2. Setup - Standard Page
 
 h3. Add the following inside the <code><head></head></code> of your page. Note: AnythingSlider requires jQuery 1.4+ to work properly.
 
-<pre><code><!-- jQuery (required) -->
+```html
+<!-- jQuery (required) -->
 <script type="text/javascript" src="http://ajax.googleapis.com/ajax/libs/jquery/1.5/jquery.min.js"></script>
 
 <!-- Anything Slider optional plugins -->
@@ -98,11 +101,13 @@ All stylesheets are included below, remove the ones you don't use. -->
 $(function () {
  $('#slider1').anythingSlider(); // add any non-default options here
 });
-</script></pre></code>
+</script>
+```
 
 h3. Example HTML
 
-<pre> <ul id="slider1">
+```html
+ <ul id="slider1">
   <li><div class="text">Put anything you want here</div></li>
   <li><img src="image1.jpg" /></li>
   <li><object>...</object></li>
@@ -115,7 +120,8 @@ h3. Example HTML
     </ul>
    </div>
   </li>
- </ul></pre>
+ </ul>
+```
 
 h2. Setup - Movable Type
 
