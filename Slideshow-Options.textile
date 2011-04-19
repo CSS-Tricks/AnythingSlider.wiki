@@ -32,7 +32,8 @@ h3. Slideshow options
  ** If false, the slideshow will continue to run even if a video is playing.
  ** It may be possible to add this functionality to other video types, but they must have a javascript API to pass information from the video player to javascript.
  ** There isn't an API for flowplayer that I know of, but you can stop a slideshow if a flowplayer video is started using this code:
- <pre>$f("vid", "flowplayer-3.2.1.swf", {
+```javascript
+$f("vid", "flowplayer-3.2.1.swf", {
  clip: {
   autoPlay: false,
   autoBuffering: true,
@@ -40,7 +41,8 @@ h3. Slideshow options
    $('#slider1').data('AnythingSlider').startStop(false);
   }
  }
-});</pre>
+});
+```
 
 * @stopAtEnd : false@
  ** If false, a slideshow will continue to loop through all the slides indefinitely. If the @infiniteSlides@ option is also false, the slideshow will rewind to the first slide.
