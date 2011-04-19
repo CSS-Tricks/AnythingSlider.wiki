@@ -5,28 +5,45 @@ h4. Updating the Slider (content added or removed) - options will be ignored.
 * Any options added inside the anythingSlider call will be ignored.
 * Note that if you are removing any panels from AnythingSlider, make sure your script ignores the cloned panels (they have a 'cloned' class). See the page source of "index.html" for an example.
 
- <pre>$('#slider1')
-  .append('&lt;li&gt;&lt;img src=&quot;some-image.jpg&quot; alt=&quot;&quot; /&gt;&lt;/li&gt;')
-  .anythingSlider(); // update the slider</pre>
+```javascript
+ $('#slider1')
+  .append('<li><img src="some-image.jpg" alt="" /></li>')
+  .anythingSlider(); // update the slider
+```
 
 h4. Getting current slide:
 
- <pre>$('#slider1').data('AnythingSlider').currentPage; // returns page #</pre>
+```javascript
+$('#slider1').data('AnythingSlider').currentPage; // returns page #
+```
 
 h4. Setting current slide:
 
 *External link example*
-<pre>&lt;a href="#" id="slide-jump"&gt;Slide 4&lt;/a&gt;</pre><pre>$("#slide-jump").click(function(){
+```html
+<a href="#" id="slide-jump">Slide 4</a>
+```
+
+```javascript
+$("#slide-jump").click(function(){
   $('#slider2').anythingSlider(4);
-});</pre>
+});
+```
 
 *External link with callback*
-<pre>&lt;a href="#" id="slide-jump"&gt;Slide 4&lt;/a&gt;</pre><pre>$("#slide-jump").click(function(){
+```html
+<a href="#" id="slide-jump">Slide 4</a>
+```
+
+```javascript
+$("#slide-jump").click(function(){
   $('#slider2').anythingSlider(4, function(slider){ alert('Now on page ' + slider.currentPage); });
-});</pre>
+});
+```
 
 *Targeting an object inside the slide*
-<pre>// This snippet will allow you to navigate to a panel using an ID or
+```javascript
+// This snippet will allow you to navigate to a panel using an ID or
 // unique class inside the slider instead of using the page number
 // example of a unique class can be ".info:eq(2)", where the number
 // inside of eq() is a zero-based index of the class.
@@ -42,14 +59,17 @@ var targetID = '#info1',
     target = $(targetID).closest('.panel');
 
 // navigate to targeted slide
-slider.anythingSlider( plugin.$items.index( target ) );</pre>
+slider.anythingSlider( plugin.$items.index( target ) );
+```
 
 h4. External Slideshow Control
 
-<pre>$('#slider1').data('AnythingSlider').startStop(true);  // start the slideshow
+```javascript
+$('#slider1').data('AnythingSlider').startStop(true);  // start the slideshow
 $('#slider2').data('AnythingSlider').startStop(false); // stops the slideshow
 $('#slider1').data('AnythingSlider').goForward();      // go forward one slide
-$('#slider1').data('AnythingSlider').goBack();         // go back one slide</pre>
+$('#slider1').data('AnythingSlider').goBack();         // go back one slide
+```
 
 h4. Extending - Event Hooks (callback functions)
 
@@ -75,35 +95,41 @@ That's it! If you want to use some anythingSlider functionalities, you probably 
 **Binding to Events and using Callbacks:**
 You can bind to any of the custom event triggers as follows (see this page source for another example):
 
-<pre>$('#slider1').bind('slide_complete', function(e, slider){
+```javascript
+$('#slider1').bind('slide_complete', function(e, slider){
  $('#status').text( 'Now on page #' + slider.currentPage );
  // Do something else
-});</pre>
+});
+```
 
-<pre>$('.anythingSlider').bind('slideshow_start slideshow_stop', function(e, slider){
+```javascript
+$('.anythingSlider').bind('slideshow_start slideshow_stop', function(e, slider){
  var msg = (e.type == "slideshow_start") ? 'Someone started the #^&%$! slideshow!' : 'Whew, thanks for stopping the slideshow';
  $('#status').text( msg );
-});</pre>
+});
+```
 
 or use one of the callback functions:
 
-<pre>$('#slider').anythingSlider({
+```javascript
+$('#slider').anythingSlider({
  onSlideComplete : function(slider){
   alert('Welcome to Slide #' + slider.currentPage);
  }
-})</pre>
+});
+```
 
 p(#callback). *Callback Arguments*
 
 Examples are if you use "slider" in the callback function, e.g. function(slider){...}, or in the trigger function, e.g. function(e, slider){...} 
 
-* slider.$currentPage - jQuery object of the Target page - not the same page as "slider.currentPage".
-* slider.$lastPage - jQuery object of the previous page - same page as "slider.currentPage" until "slide_complete" is called.
-* slider.currentPage - Currently displayed page/slide number. Updated when the animation completes.
-* slider.pages - Number of pages contained in the slider.
-* slider.playing - Is true if the slideshow is currently playing (is false when slideshow is paused, but true while youtube video is playing).
-* slider.hovered - Is true if the slider is currently being hovered.
-* slider.options.{name} - Access any of the options (e.g. slider.options.theme). Trying to set the options this way may break the slider.
+* <code>slider.$currentPage</code> - jQuery object of the Target page - not the same page as "slider.currentPage".
+* <code>slider.$lastPage</code> - jQuery object of the previous page - same page as "slider.currentPage" until "slide_complete" is called.
+* <code>slider.currentPage</code> - Currently displayed page/slide number. Updated when the animation completes.
+* <code>slider.pages</code> - Number of pages contained in the slider.
+* <code>slider.playing</code> - Is true if the slideshow is currently playing (is false when slideshow is paused, but true while youtube video is playing).
+* <code>slider.hovered</code> - Is true if the slider is currently being hovered.
+* <code>slider.options.{name}</code> - Access any of the options (e.g. slider.options.theme). Trying to set the options this way may break the slider.
 
 h4. Formatting Navigation Text
 
@@ -114,9 +140,11 @@ h4. Formatting Navigation Text
 * Function must return a string of HTML/Text
 * Here is a sample formatter (view index.html page source for another example):
 
-<pre>$('#slider').anythingSlider({
+```javascript
+$('#slider').anythingSlider({
  navigationFormatter : function(index, panel){
    return " Panel #" + index; // This would have each tab with the text 'Panel #X' where X = index
  }
-})</pre>
+});
+```
 <br><hr>Wiki Pages: "Home":https://github.com/ProLoser/AnythingSlider/wiki | "FAQ":https://github.com/ProLoser/AnythingSlider/wiki/FAQ | "Setup":https://github.com/ProLoser/AnythingSlider/wiki/Setup | "Usage":https://github.com/ProLoser/AnythingSlider/wiki/Usage ( "Appearance":https://github.com/ProLoser/AnythingSlider/wiki/Appearance-Options , "Navigation":https://github.com/ProLoser/AnythingSlider/wiki/Navigation-Options , "Slideshow":https://github.com/ProLoser/AnythingSlider/wiki/Slideshow-Options , "Callbacks & Events":https://github.com/ProLoser/AnythingSlider/wiki/Callbacks-and-Events , "Interactivity & Misc":https://github.com/ProLoser/AnythingSlider/wiki/Interactivity-and-Miscellaneous-Options ) "Change":https://github.com/ProLoser/AnythingSlider/wiki/Change-Log | "Credits":https://github.com/ProLoser/AnythingSlider/wiki/Credits
