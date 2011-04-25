@@ -1,5 +1,32 @@
 Wiki Pages: "Home":https://github.com/ProLoser/AnythingSlider/wiki | "FAQ":https://github.com/ProLoser/AnythingSlider/wiki/FAQ | "Setup":https://github.com/ProLoser/AnythingSlider/wiki/Setup | "Usage":https://github.com/ProLoser/AnythingSlider/wiki/Usage ( "Appearance":https://github.com/ProLoser/AnythingSlider/wiki/Appearance-Options , "Navigation":https://github.com/ProLoser/AnythingSlider/wiki/Navigation-Options , "Slideshow":https://github.com/ProLoser/AnythingSlider/wiki/Slideshow-Options , "Callbacks & Events":https://github.com/ProLoser/AnythingSlider/wiki/Callbacks-and-Events , "Interactivity & Misc":https://github.com/ProLoser/AnythingSlider/wiki/Interactivity-and-Miscellaneous-Options ) "Change":https://github.com/ProLoser/AnythingSlider/wiki/Change-Log | "Credits":https://github.com/ProLoser/AnythingSlider/wiki/Credits
 
+h2. How do I make one slide last longer during the slideshow?
+
+Here is a "demo":http://jsfiddle.net/Mottie/uLpbj/19/. This code sets a "base" slideshow delay time, then adds additional time for the specific slides you choose in the "slideTimes" object. I used a very short slideshow time to make the differences more obvious.
+
+```javascript
+// *** Vary slideshow time ***
+var baseSlideShowTime = 500, // time in milliseconds
+    slideTimes = {
+        3 : 3000, // slide 3 - baseSlideShowTime + 3 seconds
+        5 : 500   // slide 5 - baseSlideShowTime + 1/2 second
+    };
+
+$('#slider1').anythingSlider({
+    delay: baseSlideShowTime,
+    onSlideComplete : function(slider){
+        // make current slide last longer in the slideshow
+        if (slideTimes.hasOwnProperty(slider.currentPage)) {
+            slider.clearTimer(true); // stop slideshow
+            setTimeout(function(){
+                slider.startStop(slider.playing, true); // restart slideshow
+            }, slideTimes[slider.currentPage]);
+        }
+    }
+});
+
+```
+
 h2. How do I automatically pause HTML5 video when that slide isn't showing?
 
 I set up a "demo here":http://jsfiddle.net/uLpbj/10/. Basically it uses the slide init and complete callbacks to pause or play the video. What it doesn't do is pause the slideshow until the video has completed. That would require some coding changes inside the plugin, which I don't plan on doing any time soon. Here is the code to add:
