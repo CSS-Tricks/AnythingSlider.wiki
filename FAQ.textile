@@ -8,23 +8,22 @@ Here is a "demo":http://jsfiddle.net/Mottie/uLpbj/19/. This code sets a "base" s
 // *** Vary slideshow time ***
 var baseSlideShowTime = 500, // time in milliseconds
     slideTimes = {
-        3 : 3000, // slide 3 - baseSlideShowTime + 3 seconds
-        5 : 500   // slide 5 - baseSlideShowTime + 1/2 second
+      3 : 3000, // slide 3 = baseSlideShowTime + 3 seconds
+      5 : 500   // slide 5 = baseSlideShowTime + 1/2 second
     };
 
 $('#slider1').anythingSlider({
-    delay: baseSlideShowTime,
-    onSlideComplete : function(slider){
-        // make current slide last longer in the slideshow
-        if (slideTimes.hasOwnProperty(slider.currentPage)) {
-            slider.clearTimer(true); // stop slideshow
-            setTimeout(function(){
-                slider.startStop(slider.playing, true); // restart slideshow
-            }, slideTimes[slider.currentPage]);
-        }
+  delay: baseSlideShowTime,
+  onSlideComplete : function(slider){
+    // make current slide last longer in the slideshow
+    if (slideTimes.hasOwnProperty(slider.currentPage)) {
+      slider.clearTimer(true); // stop slideshow
+      setTimeout(function(){
+        slider.startStop(slider.playing, true); // restart slideshow
+      }, slideTimes[slider.currentPage]);
     }
+  }
 });
-
 ```
 
 h2. How do I automatically pause HTML5 video when that slide isn't showing?
@@ -33,20 +32,20 @@ I set up a "demo here":http://jsfiddle.net/uLpbj/10/. Basically it uses the slid
 
 ```javascript
 $('#slider1').anythingSlider({
-    onSlideInit: function(e, slider) {
-        var vid = slider.$lastPage.find('video');
-        if (vid.length) {
-            vid[0].pause();
-        }
-    },
-    onSlideComplete: function(slider) {
-        var vid = slider.$currentPage.find('video');
-        if (vid.length) {
-            if (vid[0].paused && !vid[0].ended) {
-                vid[0].play();
-            }
-        }
+  onSlideInit: function(e, slider) {
+    var vid = slider.$lastPage.find('video');
+    if (vid.length) {
+      vid[0].pause();
     }
+  },
+  onSlideComplete: function(slider) {
+    var vid = slider.$currentPage.find('video');
+    if (vid.length) {
+      if (vid[0].paused && !vid[0].ended) {
+        vid[0].play();
+      }
+    }
+  }
 });
 ```
 
@@ -94,9 +93,9 @@ $('#slider1').anythingSlider({
   width      : 800,   // Override the default CSS width
   stopAtEnd  : true,  // If true & the slideshow is active, the slideshow will stop on the last page.
   onShowStop : function(e, slider){
-  setTimeout(function(){
+    setTimeout(function(){
       if (slider.currentPage === slider.pages) { slider.gotoPage(1); }
-    }, 5000);
+    }, slider.options.delay);
   }
 });
 ```
