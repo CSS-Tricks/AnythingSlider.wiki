@@ -1,4 +1,4 @@
-Wiki Pages: "Home":https://github.com/ProLoser/AnythingSlider/wiki | "FAQ":https://github.com/ProLoser/AnythingSlider/wiki/FAQ | "Setup":https://github.com/ProLoser/AnythingSlider/wiki/Setup | "Usage":https://github.com/ProLoser/AnythingSlider/wiki/Usage ( "Appearance":https://github.com/ProLoser/AnythingSlider/wiki/Appearance-Options , "Navigation":https://github.com/ProLoser/AnythingSlider/wiki/Navigation-Options , "Slideshow":https://github.com/ProLoser/AnythingSlider/wiki/Slideshow-Options , "Callbacks & Events":https://github.com/ProLoser/AnythingSlider/wiki/Callbacks-and-Events , "Interactivity & Misc":https://github.com/ProLoser/AnythingSlider/wiki/Interactivity-and-Miscellaneous-Options ) "Change":https://github.com/ProLoser/AnythingSlider/wiki/Change-Log | "Credits":https://github.com/ProLoser/AnythingSlider/wiki/Credits
+Wiki Pages: "Home":wiki | "FAQ":FAQ | "Setup":Setup | "Usage":Usage ( "Appearance":Appearance-Options , "Navigation":Navigation-Options , "Slideshow":Slideshow-Options , "Callbacks & Events":Callbacks-and-Events , "Interactivity & Misc":Interactivity-and-Miscellaneous-Options ) "Change":Change-Log | "Credits":Credits
 <hr>
 
 h3. Original Slider:
@@ -16,4 +16,8 @@ h3. Other contributors (github):
 * "mediaupstream":https://github.com/mediaupstream/AnythingSlider
 * "midu":https://github.com/meancode/AnythingSlider
 * "Mottie":https://github.com/Mottie/AnythingSlider
-<br><hr>Wiki Pages: "Home":https://github.com/ProLoser/AnythingSlider/wiki | "FAQ":https://github.com/ProLoser/AnythingSlider/wiki/FAQ | "Setup":https://github.com/ProLoser/AnythingSlider/wiki/Setup | "Usage":https://github.com/ProLoser/AnythingSlider/wiki/Usage ( "Appearance":https://github.com/ProLoser/AnythingSlider/wiki/Appearance-Options , "Navigation":https://github.com/ProLoser/AnythingSlider/wiki/Navigation-Options , "Slideshow":https://github.com/ProLoser/AnythingSlider/wiki/Slideshow-Options , "Callbacks & Events":https://github.com/ProLoser/AnythingSlider/wiki/Callbacks-and-Events , "Interactivity & Misc":https://github.com/ProLoser/AnythingSlider/wiki/Interactivity-and-Miscellaneous-Options ) "Change":https://github.com/ProLoser/AnythingSlider/wiki/Change-Log | "Credits":https://github.com/ProLoser/AnythingSlider/wiki/Credits
+<br><hr>Wiki Pages: "Home":wiki | "FAQ":FAQ | "Setup":Setup | "Usage":Usage ( "Appearance":Appearance-Options , "Navigation":Navigation-Options , "Slideshow":Slideshow-Options , "Callbacks & Events":Callbacks-and-Events , "Interactivity & Misc":Interactivity-and-Miscellaneous-Options ) "Change":Change-Log | "Credits":Credits
+
+h3. AnythingSlider in the Wild:
+* "IconShock":http://www.iconshock.com/
+* "International Student Volunteers":http://www.isvonline.org/
