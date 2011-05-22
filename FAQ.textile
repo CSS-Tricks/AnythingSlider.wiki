@@ -79,4 +79,4 @@ Basically this script sets the `stopAtEnd` option to stop the slideshow at the e
 
 h2. AnythingSlider is starting from the last panel instead of the first. How do I fix it?
 
-Update AnythingSlider to version 1.5.13+ to fix this issue! This problem was happening because older versions of AnythingSlider used `scrollLeft` to position the slides in the viewport. When the slider was hidden, as it would be in a popup, in a tab or inside an accordion, the `scrollLeft` value could nott be set and it defaulted to zero, the postiion of the last slide clone.
+Update AnythingSlider to version 1.5.13+ to fix this issue! This problem was happening because older versions of AnythingSlider used `scrollLeft` to position the slides in the view port. When the slider was hidden, as it would be in a popup, in a tab or inside an accordion, the `scrollLeft` value could not be set and it defaulted to zero, the position of the last slide clone.
