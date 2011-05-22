@@ -1,6 +1,14 @@
 Wiki Pages: "Home":https://github.com/ProLoser/AnythingSlider/wiki | "FAQ":https://github.com/ProLoser/AnythingSlider/wiki/FAQ | "Setup":https://github.com/ProLoser/AnythingSlider/wiki/Setup | "Usage":https://github.com/ProLoser/AnythingSlider/wiki/Usage ( "Appearance":https://github.com/ProLoser/AnythingSlider/wiki/Appearance-Options , "Navigation":https://github.com/ProLoser/AnythingSlider/wiki/Navigation-Options , "Slideshow":https://github.com/ProLoser/AnythingSlider/wiki/Slideshow-Options , "Callbacks & Events":https://github.com/ProLoser/AnythingSlider/wiki/Callbacks-and-Events , "Interactivity & Misc":https://github.com/ProLoser/AnythingSlider/wiki/Interactivity-and-Miscellaneous-Options ) "Change":https://github.com/ProLoser/AnythingSlider/wiki/Change-Log | "Credits":https://github.com/ProLoser/AnythingSlider/wiki/Credits
 <hr>
 
+h3. Version 1.5.13
+* Fixed a bug where an empty UL would cause javascript errors - fix for issue #91.
+* Changed the panel positioning from using `scrollLeft` to `left`. This small change fixed a couple of problems including:
+** Print preview now shows the current panel without any additional css changes. The navigation arrows and tabs will need additonal print css styling.
+** Easing that required a negative margin using scrollLeft no longer needs any special handling - see issue #61.
+** A hidden AnythingSlider will now position properly. When attempting to set the panel with the slider hidden, scrollLeft would always return zero and not set properly. Updated Wiki FAQ with this information as well.
+
+
 h3. Version 1.5.12
 *  Fixed a problem with the "activePage" class being added to the wrong page/panel when the `infiniteSlides` option is `false`.
 
@@ -80,12 +88,11 @@ h3. Version 1.5.7.1
 h3. Version 1.5.7
 
 * Added <code>infiniteSlidescode</code> option. Fix for issue #58.
-
-bq. * When true, the slider acts like an infinite slider.
- * When false, the slides stop at the first and last panel, even the slideshow.
- * The first and last panels are no longer cloned when this option is false. Blank panels were added in place.
- * When the slider is on the first or last panel, the slider will display a &quot;rewind&quot; effect if the <code>stopAtEnd</code> option is false.
- * When the slider is on the first or last panel and the <code>stopAtEnd</code> option is true, the back and forward arrow keys (respectively) will have a &quot;disabled&quot; class applied - modified in the css.
+** When true, the slider acts like an infinite slider.
+** When false, the slides stop at the first and last panel, even the slideshow.
+** The first and last panels are no longer cloned when this option is false. Blank panels were added in place.
+** When the slider is on the first or last panel, the slider will display a &quot;rewind&quot; effect if the <code>stopAtEnd</code> option is false.
+** When the slider is on the first or last panel and the <code>stopAtEnd</code> option is true, the back and forward arrow keys (respectively) will have a &quot;disabled&quot; class applied - modified in the css.
 
 * Replace appropriate code to make AnythingSlider backwards compatible with jQuery 1.3.2, but you'll need to uncomment out the portion at the end. You'll have to add it manually to the minified version. Sort of fix for issue #38.
 * Removed callback functions set to &quot;null&quot; in the default options to reduce the file size. The callbacks will still work.
