@@ -22,6 +22,7 @@ This new AnythingSlider is an attempt at bringing together the functionality of 
 * "Fade Transition":http://jsfiddle.net/Mottie/JMgeC/369/ (using FX extension, see the "post":http://css-tricks.com/forums/discussion/5071/anything-slider-help-change-animation-to-fade/ asking about it)
 * "Activate/Deactive":http://jsfiddle.net/Mottie/JMgeC/346/ (see "issue #85":https://github.com/ProLoser/AnythingSlider/issues/85)
 * Greyscale thumbnails, using "css":http://jsfiddle.net/Mottie/JMgeC/412/ or the slideComplete "callback":http://jsfiddle.net/Mottie/JMgeC/424/ (see "issue #86":https://github.com/ProLoser/AnythingSlider/issues/86)
+* "Multiple slides":http://jsfiddle.net/Mottie/S8Je5/1/
 
 h2. Features
 
