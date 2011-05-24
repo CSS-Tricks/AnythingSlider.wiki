@@ -28,6 +28,15 @@ h3. Appearance Options
  *** If you want each panel to vary in size, then you can set these sizes in the CSS. Look in the @page.css@ file under @Set slider2 panel sizes@. Also, each panel (li) will have a @panel@ class by default, but to target specific panels, you will need to add these classes manually as it is in the slider#2 demo.
  *** Images in the panel will not be resized, so if the panel dimensions do not match the image size, the image will be cropped.
 
+* @showMultiple : false@
+ ** Set this value to a number greater than one and it will show that many slides at once, set it to false to only show one.
+ ** When set to a number, AnythingSlider will show that number of slides within the view port.
+ ** When showing multiple slides, the width of the slider MUST be included - well actually it is the width of one slide, so the plugin can figure out how big to make the view port.
+ ** The maximum number of slides allowed showing is the number of slides.
+ ** If slides have different dimensions and @resizeContents@ is set to <code>false</code>, the slider will resize to the height of the tallest slide.
+ ** Updated the playground with this option. Check it this "demo":http://jsfiddle.net/Mottie/S8Je5/1/ with two slides showing!
+ ** Thanks to "caseybecking":https://github.com/caseybecking for the idea. And a ton more thanks to "Poebel":https://github.com/poebel for sharing the code to do this.
+
 * @tooltipClass : 'tooltip'@
  ** Navigation links in the default theme have text within them. The @navigationFormatter@ can be used to vary this text.
  ** If you use any of the other available themes, this text becomes hidden using a negative text indent (@text-indent: -9999px@).
