@@ -15,11 +15,11 @@ h3. Other contributors (github):
 * "meancode":https://github.com/meancode/AnythingSlider
 * "mediaupstream":https://github.com/mediaupstream/AnythingSlider
 * "midu":https://github.com/meancode/AnythingSlider
-* "Mottie":https://github.com/Mottie/AnythingSlider
+* "Mottie":https://github.com/Mottie
+* "Poebel":https://github.com/poebel
 
 h3. AnythingSlider in the Wild:
 * "IconShock":http://www.iconshock.com/
 * "International Student Volunteers":http://www.isvonline.org/
-
 
 <br><hr>Wiki Pages: "Home":wiki | "FAQ":FAQ | "Setup":Setup | "Usage":Usage ( "Appearance":Appearance-Options , "Navigation":Navigation-Options , "Slideshow":Slideshow-Options , "Callbacks & Events":Callbacks-and-Events , "Interactivity & Misc":Interactivity-and-Miscellaneous-Options ) "Change":Change-Log | "Credits":Credits
