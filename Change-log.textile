@@ -1,11 +1,20 @@
 Wiki Pages: "Home":https://github.com/ProLoser/AnythingSlider/wiki | "FAQ":https://github.com/ProLoser/AnythingSlider/wiki/FAQ | "Setup":https://github.com/ProLoser/AnythingSlider/wiki/Setup | "Usage":https://github.com/ProLoser/AnythingSlider/wiki/Usage ( "Appearance":https://github.com/ProLoser/AnythingSlider/wiki/Appearance-Options , "Navigation":https://github.com/ProLoser/AnythingSlider/wiki/Navigation-Options , "Slideshow":https://github.com/ProLoser/AnythingSlider/wiki/Slideshow-Options , "Callbacks & Events":https://github.com/ProLoser/AnythingSlider/wiki/Callbacks-and-Events , "Interactivity & Misc":https://github.com/ProLoser/AnythingSlider/wiki/Interactivity-and-Miscellaneous-Options ) "Change":https://github.com/ProLoser/AnythingSlider/wiki/Change-Log | "Credits":https://github.com/ProLoser/AnythingSlider/wiki/Credits
 <hr>
 
+h3. Version 1.5.14
+* Added @showMultiple@ option - A enhancement proposed in "issue #72":https://github.com/ProLoser/AnythingSlider/issues/72.
+** When set to a number, AnythingSlider will show that number of slides within the view port.
+** When showing multiple slides, width of the slider MUST be included - well actually it is the width of one slide, so the plugin can figure out how big to make the view port.
+** The maximum number of slides showing is set to the number of slides.
+** If slides have different dimensions and @resizeContents@ is set to @false@, the slider will resize to the height of the taller slide.
+** Updated the playground with this option. Check it this "demo":http://jsfiddle.net/Mottie/S8Je5/1/ with two slides showing!
+** Thanks to "caseybecking":https://github.com/caseybecking for the idea. And a ton more thanks to "Poebel":https://github.com/poebel for sharing the code to do this.
+
 h3. Version 1.5.13
-* Fixed a bug where an empty UL would cause javascript errors - fix for issue #91.
+* Fixed a bug where an empty UL would cause javascript errors - fix for "issue #91":https://github.com/ProLoser/AnythingSlider/issues/91.
 * Changed the panel positioning from using `scrollLeft` to `left`. This small change fixed a couple of problems including:
 ** Print preview now shows the current panel without any additional css changes. The navigation arrows and tabs will need additonal print css styling.
-** Easing that required a negative margin using scrollLeft no longer needs any special handling - see issue #61.
+** Easing that required a negative margin using scrollLeft no longer needs any special handling - see "issue #61":https://github.com/ProLoser/AnythingSlider/issues/61.
 ** A hidden AnythingSlider will now position properly. When attempting to set the panel with the slider hidden, scrollLeft would always return zero and not set properly. Updated Wiki FAQ with this information as well.
 
 
@@ -22,15 +31,15 @@ h3. Version 1.5.11
 h3. Version 1.5.10
 * Fixed a bug that triggers the <code>slideshow_stop</code> event and <code>onShowStop</code> callback after each slide change. It now properly triggers after a running slideshow has stopped.
 * Changed code to completely remove the empty slides when <code>infiniteSlides</code> is false. It was code that was unnecessarily left in.
-* Changed code that replaced links in the cloned panels with code that disables the links - fix for issue #59.
-* Added a stylesheet to fix the theme problems in IE7 - fix for issue #71.
+* Changed code that replaced links in the cloned panels with code that disables the links - fix for "issue #59":https://github.com/ProLoser/AnythingSlider/issues/59.
+* Added a stylesheet to fix the theme problems in IE7 - fix for "issue #71":https://github.com/ProLoser/AnythingSlider/issues/71.
  * I'm not sure if this solution works for IE6.
  * One problem was that the navigation links have a negative text-indent. IE7 sends the entire link off-screen instead of just the text inside.
  * Fixed by wrapping all link text in a span and applying the negative text indent to the span instead of the link.
  * The second problem with the navigation arrows being cut off was due to the negative top marginl. So a separate conditionally loaded stylesheet was added with the top margin set to zero and a specific top percentage for each style.
-* Added <code>width: 100%</code> to the second slider's fourth panel instead of leaving the width/height undefined. In IE7, it would make the panel 20 pixels wide - fix for issue #73.
+* Added <code>width: 100%</code> to the second slider's fourth panel instead of leaving the width/height undefined. In IE7, it would make the panel 20 pixels wide - fix for "issue #73"::https://github.com/ProLoser/AnythingSlider/issues/73.
 * Fx Extension changes:
- * Fixed Fx Caption problem with FX not working when moving from first panel to last panel - fix for issue #75.
+ * Fixed Fx Caption problem with FX not working when moving from first panel to last panel - fix for "issue #75"::https://github.com/ProLoser/AnythingSlider/issues/75.
  * Fixed Fx caption to now show hidden ("display:none") captions. When clicking on the "x" in the caption, it was hiding the captions permanently, now it doesn't.
  * Changed FX Extension custom FX <code>time</code> to what it should have been, <code>duration</code>. To match the animation option.
 
@@ -45,9 +54,9 @@ h3. Version 1.5.8
 * Changed theme stylesheet to be appended into the document head.
 * Fixed some of the theme stylesheets so the navigtion links now show in IE8, but still not in IE7 - see known issues above.
 * Fixed a problem where the active slider would move when using arrow keys inside a text area or input.
-* Fixed animating arrow opacity bug - fix for issue #60.
-* Fixed easing on the first slide. Fix for issue #61.
-* `currentPage` now shows the correct number during events. Fix for issue #69.
+* Fixed animating arrow opacity bug - fix for "issue #60":https://github.com/ProLoser/AnythingSlider/issues/60.
+* Fixed easing on the first slide. Fix for "issue #61":https://github.com/ProLoser/AnythingSlider/issues/61.
+* `currentPage` now shows the correct number during events. Fix for "issue #69":https://github.com/ProLoser/AnythingSlider/issues/69.
 * Fixed a minor problem with the FX extension fade. Regular base FX expect a size to be the second parameter, and since there is no size for 'fade' it now uses the second parameter for time. So, now this is possible:
 ```javascript
 $('#slider1')
@@ -74,7 +83,7 @@ h3. Version 1.5.7.4
 
 h3. Version 1.5.7.3
 
-* Remove all ids in cloned panels - attempt to fix issue #59.
+* Remove all ids in cloned panels - attempt to fix "issue #59":https://github.com/ProLoser/AnythingSlider/issues/59.
 
 h3. Version 1.5.7.2
 
@@ -82,26 +91,26 @@ h3. Version 1.5.7.2
 * Adjusted Portfolio css theme to not hide the control bar.
 
 h3. Version 1.5.7.1
-* Added css to fix RTL pages breaking the slider - fix for issue #57.
+* Added css to fix RTL pages breaking the slider - fix for "issue #57":https://github.com/ProLoser/AnythingSlider/issues/57.
 * Added <code>overflow:hidden</code> to the anythingslider wrapper to prevent Opera and Safari from adding a horizontal scrollbar.
 
 h3. Version 1.5.7
 
-* Added <code>infiniteSlidescode</code> option. Fix for issue #58.
+* Added <code>infiniteSlidescode</code> option. Fix for "issue #58":https://github.com/ProLoser/AnythingSlider/issues/58.
 ** When true, the slider acts like an infinite slider.
 ** When false, the slides stop at the first and last panel, even the slideshow.
 ** The first and last panels are no longer cloned when this option is false. Blank panels were added in place.
 ** When the slider is on the first or last panel, the slider will display a &quot;rewind&quot; effect if the <code>stopAtEnd</code> option is false.
 ** When the slider is on the first or last panel and the <code>stopAtEnd</code> option is true, the back and forward arrow keys (respectively) will have a &quot;disabled&quot; class applied - modified in the css.
 
-* Replace appropriate code to make AnythingSlider backwards compatible with jQuery 1.3.2, but you'll need to uncomment out the portion at the end. You'll have to add it manually to the minified version. Sort of fix for issue #38.
+* Replace appropriate code to make AnythingSlider backwards compatible with jQuery 1.3.2, but you'll need to uncomment out the portion at the end. You'll have to add it manually to the minified version. Sort of fix for "issue #38":https://github.com/ProLoser/AnythingSlider/issues/38.
 * Removed callback functions set to &quot;null&quot; in the default options to reduce the file size. The callbacks will still work.
 * Modified bits of the code to appease the JSLint gods.
 
 h3. Version 1.5.6.6
 
-* Added overflow:hidden to each panel - fix for issue #51.
-* Added swf parameter to allow fullscreen videos - fix for issue #53.
+* Added overflow:hidden to each panel - fix for "issue #51":https://github.com/ProLoser/AnythingSlider/issues/51.
+* Added swf parameter to allow fullscreen videos - fix for "issue #53":https://github.com/ProLoser/AnythingSlider/issues/53.
 * Compressed callback function script.
 
 h3. Version 1.5.6.5a
@@ -139,10 +148,10 @@ h3. Version 1.5.5
 * Modified base code to not resize all YouTube videos to 100% width and height. See the top slider panel #5 (Muppet video) for an example.
 
 h3. Version 1.5.4.1
-* Changed the order in the index.html so the css is loaded before the javascript - possible fix for [[issue #34|https://github.com/ProLoser/AnythingSlider/issues#issue/34]]?
+* Changed the order in the index.html so the css is loaded before the javascript - possible fix for "issue #34"::https://github.com/ProLoser/AnythingSlider/issues/34?
 
 h3. Version 1.5.4
-* Fixed [[issue #32/33|https://github.com/ProLoser/AnythingSlider/issues/#issue/33]] - images wrapped in a link breaking the slider.
+* Fixed "issue #32/33":https://github.com/ProLoser/AnythingSlider/issues/33 - images wrapped in a link breaking the slider.
 
 h3. Version 1.5.3
 * Modified to not slide into the first slide on initializing
