@@ -1,6 +1,24 @@
 Wiki Pages: "Home":https://github.com/ProLoser/AnythingSlider/wiki | "FAQ":https://github.com/ProLoser/AnythingSlider/wiki/FAQ | "Setup":https://github.com/ProLoser/AnythingSlider/wiki/Setup | "Usage":https://github.com/ProLoser/AnythingSlider/wiki/Usage ( "Appearance":https://github.com/ProLoser/AnythingSlider/wiki/Appearance-Options , "Navigation":https://github.com/ProLoser/AnythingSlider/wiki/Navigation-Options , "Slideshow":https://github.com/ProLoser/AnythingSlider/wiki/Slideshow-Options , "Callbacks & Events":https://github.com/ProLoser/AnythingSlider/wiki/Callbacks-and-Events , "Interactivity & Misc":https://github.com/ProLoser/AnythingSlider/wiki/Interactivity-and-Miscellaneous-Options ) "Change":https://github.com/ProLoser/AnythingSlider/wiki/Change-Log | "Credits":https://github.com/ProLoser/AnythingSlider/wiki/Credits
 <hr>
 
+h3. Version 1.5.17
+* Added an "Expand Demo" page because apparently the jsFiddle doesn't like to expand.
+* Modified a couple of selectors that are only available in jQuery 1.4+. So as before, if you need the plugin compatible with jQuery 1.3.2, all you need to do is un-comment out the code at the bottom of the "jquery.anythingslider.js" file.
+
+h3. Version 1.5.16
+* Added the @expand@ option:
+** When true, the slider will expand to fit into the parent element.
+** This option allows you to apply a percentage width to the parent element for a fluid layout and have the slider resize automatically.
+** One example would be to have a div set to say "100%" browser width. The slider will expand to fit inside this div (width and height).
+** Please do not have the parent element of the slider be the body of the page. It won't break anything, but the height is difficult to determine since the body height measured doesn't include other elements on the page
+** There is a slight delay while resizing (500 millisecond) as the plugin resizes and repositions the panels. You'll just have to live with it :(
+** There is one bug in *Opera* where the height isn't set until the parent element is resized... I'll try to find it.
+* Also fixed the @showMultiple@ code so that a width is no longer required if and only if all the panels are the same width. It simply divides the slider width by the number of slides to show... so you see why this may not work so well with different width panels.
+
+h3. Version 1.5.15
+* Fixed a problem in the code where @startPage@ was used instead of @startPanel@ - DUH.
+* Oh, and also made sure the script was getting a number instead of a string in the start panel option.
+
 h3. Version 1.5.14
 * Added @showMultiple@ option - A enhancement proposed in "issue #72":https://github.com/ProLoser/AnythingSlider/issues/72.
 ** When set to a number, AnythingSlider will show that number of slides within the view port.
