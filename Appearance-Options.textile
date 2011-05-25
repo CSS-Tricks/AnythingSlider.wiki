@@ -17,6 +17,17 @@ h3. Appearance Options
  ** When adding a value to this option, use a number @390@ or include pixels @390px@. The script is not set up to work with percentages.
  ** Note the width-to-height ratio is kept around 16:9 (wide screen aspect ratio) for the demo's pictures, but you can use any ratio you desire.
 
+* @expand : false@
+ ** When false:
+ *** AnythingSlider dimensions are determined by the css by default or the @width@ and @height@ options described above.
+ ** When true:
+ *** AnythingSlider will expand to fit inside of its parent element.
+ *** This option allows you to apply a percentage width to the parent element for a fluid layout and have the slider resize automatically.
+ *** One example would be to have a div set to say "100%" browser width. The slider will expand to fit inside this div (width and height).
+ *** Please do not have the parent element of the slider be the body of the page. It won't break anything, but the height is difficult to determine since the body height measured doesn't include other elements on the page.
+ *** There is a slight delay while resizing (500 millisecond) as the plugin resizes and repositions the panels. You'll just have to live with it :(
+ *** There is one bug in *Opera* where the height isn't set until the parent element is resized... I'll try to find it.
+
 * @resizeContents : true@
  ** When set to true:
  *** Solitary images and/or objects in the panel will expand to fit the viewport.
@@ -31,7 +42,7 @@ h3. Appearance Options
 * @showMultiple : false@
  ** Set this value to a number greater than one and it will show that many slides at once, set it to false to only show one.
  ** When set to a number, AnythingSlider will show that number of slides within the view port.
- ** When showing multiple slides, the width of the slider MUST be included - well actually it is the width of one slide, so the plugin can figure out how big to make the view port.
+ ** When showing multiple slides, the width of the slider MUST be included if you have slides of different width - well actually it is the width of one slide, so the plugin can figure out how big to make the view port. If all of your slides are the same width, then the script will divide the slider width by the number of slides to show. 
  ** The maximum number of slides allowed showing is the number of slides.
  ** If slides have different dimensions and @resizeContents@ is set to <code>false</code>, the slider will resize to the height of the tallest slide.
  ** Updated the playground with this option. Check it this "demo":http://jsfiddle.net/Mottie/S8Je5/1/ with two slides showing!
