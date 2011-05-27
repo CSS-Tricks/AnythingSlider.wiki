@@ -20,6 +20,7 @@ h3. Other contributors (github):
 
 h3. AnythingSlider in the Wild:
 * "IconShock":http://www.iconshock.com/
+* "Impact Theatre":http://impacttheatre.com/
 * "International Student Volunteers":http://www.isvonline.org/
 * "Must-see Brazil":http://brasilimperdivel.tur.br/
 
