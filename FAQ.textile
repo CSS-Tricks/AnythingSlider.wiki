@@ -1,12 +1,23 @@
 Wiki Pages: "Home":https://github.com/ProLoser/AnythingSlider/wiki | "FAQ":https://github.com/ProLoser/AnythingSlider/wiki/FAQ | "Setup":https://github.com/ProLoser/AnythingSlider/wiki/Setup | "Usage":https://github.com/ProLoser/AnythingSlider/wiki/Usage ( "Appearance":https://github.com/ProLoser/AnythingSlider/wiki/Appearance-Options , "Navigation":https://github.com/ProLoser/AnythingSlider/wiki/Navigation-Options , "Slideshow":https://github.com/ProLoser/AnythingSlider/wiki/Slideshow-Options , "Callbacks & Events":https://github.com/ProLoser/AnythingSlider/wiki/Callbacks-and-Events , "Interactivity & Misc":https://github.com/ProLoser/AnythingSlider/wiki/Interactivity-and-Miscellaneous-Options ) "Change":https://github.com/ProLoser/AnythingSlider/wiki/Change-Log | "Credits":https://github.com/ProLoser/AnythingSlider/wiki/Credits
 
-
 ***
 **List of FAQ**
+# I have multiple sliders, how do I make sure a specific one is active?
 # How do I make one slide last longer during the slideshow?
 # How do I automatically pause HTML5 video when that slide isn’t showing?
 # How do I get the slider to play through my slides, then return to the first one and stop?
 # AnythingSlider is starting from the last panel instead of the first. How do I fix it?
+
+h2. I have multiple sliders, how do I make sure a specific one is active?
+
+Each slider automatically sets itself as active (keyboard navigation controls it) when it is initialized. So the best method would be to add a snippet of code once the window has loaded, which is after all the sliders have been initialized.
+
+```javascript
+$(window).load(function(){
+  $('.activeSlider').removeClass('activeSlider'); // make sure only one slider is active
+  $('.anythingSlider:eq(0)').addClass('activeSlider'); // finds the first slider, then makes it active
+});
+```
 
 h2. How do I make one slide last longer during the slideshow?
 
