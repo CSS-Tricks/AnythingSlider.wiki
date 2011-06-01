@@ -24,6 +24,7 @@ This new AnythingSlider is an attempt at bringing together the functionality of 
 * Greyscale thumbnails, using "css":http://jsfiddle.net/Mottie/JMgeC/412/ or the slideComplete "callback":http://jsfiddle.net/Mottie/JMgeC/424/ (see "issue #86":https://github.com/ProLoser/AnythingSlider/issues/86)
 * "Multiple slides":http://jsfiddle.net/Mottie/S8Je5/1/
 * "Moving navigation controls":http://jsfiddle.net/Mottie/pbbYP/73/ using the `appendControlsTo` option
+* "External Captions":http://jsfiddle.net/Mottie/pbbYP/343/
 
 h2. Features
 
