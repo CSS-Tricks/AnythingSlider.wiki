@@ -3,7 +3,7 @@ Wiki Pages: "Home":https://github.com/ProLoser/AnythingSlider/wiki | "FAQ":https
 h2. Default Options
 
 ```javascript
-$('#slider1, #slider2').anythingSlider({
+$('#slider').anythingSlider({
   // Appearance
   width               : null,      // Override the default CSS width
   height              : null,      // Override the default CSS height
@@ -11,8 +11,7 @@ $('#slider1, #slider2').anythingSlider({
   resizeContents      : true,      // If true, solitary images/objects in the panel will expand to fit the viewport
   showMultiple        : false,     // Set this value to a number and it will show that many slides at once
   tooltipClass        : 'tooltip', // Class added to navigation & start/stop button (text copied to title if it is hidden by a negative text indent)
-  theme               : 'default', // Theme name
-  themeDirectory      : 'css/theme-{themeName}.css', // Theme directory & filename {themeName} is replaced by the theme value above
+  theme               : 'default', // Theme name - needed to add theme class name to the base element - 'anythingSlider-{theme}'
 
   // Navigation
   startPanel          : 1,         // This sets the initial panel
@@ -73,7 +72,7 @@ h3. Add the following inside the <code><head></head></code> of your page. Note: 
 
 ```html
 <!-- jQuery (required) -->
-<script type="text/javascript" src="http://ajax.googleapis.com/ajax/libs/jquery/1.5/jquery.min.js"></script>
+<script type="text/javascript" src="http://ajax.googleapis.com/ajax/libs/jquery/1.6/jquery.min.js"></script>
 
 <!-- Anything Slider optional plugins -->
 <script type="text/javascript" src="js/jquery.easing.1.2.js"></script>
@@ -84,9 +83,7 @@ h3. Add the following inside the <code><head></head></code> of your page. Note: 
 <link rel="stylesheet" href="css/print.css" type="text/css" media="print" />
 <script type="text/javascript" src="js/jquery.anythingslider.js"></script>
 
-<!-- Ideally, add the stylesheet(s) you are going to use here,
-otherwise they are loaded and appended to the <head> automatically and will over-ride the IE stylesheet below.
-All stylesheets are included below, remove the ones you don't use. -->
+<!-- Add the stylesheet(s) you are going to use here. All stylesheets are included below, remove the ones you don't use. -->
 <link rel="stylesheet" href="css/theme-metallic.css" type="text/css" media="screen" />
 <link rel="stylesheet" href="css/theme-minimalist-round.css" type="text/css" media="screen" />
 <link rel="stylesheet" href="css/theme-minimalist-square.css" type="text/css" media="screen" />
@@ -101,7 +98,7 @@ All stylesheets are included below, remove the ones you don't use. -->
 <!-- Required -->
 <script type="text/javascript">
 $(function () {
- $('#slider1').anythingSlider(); // add any non-default options here
+ $('#slider').anythingSlider(); // add any non-default options here
 });
 </script>
 ```
@@ -109,7 +106,7 @@ $(function () {
 h3. Example HTML
 
 ```html
- <ul id="slider1">
+ <ul id="slider">
   <li><div class="text">Put anything you want here</div></li>
   <li><img src="image1.jpg" /></li>
   <li><object>...</object></li>
