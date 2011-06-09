@@ -1,6 +1,30 @@
 Wiki Pages: "Home":https://github.com/ProLoser/AnythingSlider/wiki | "FAQ":https://github.com/ProLoser/AnythingSlider/wiki/FAQ | "Setup":https://github.com/ProLoser/AnythingSlider/wiki/Setup | "Usage":https://github.com/ProLoser/AnythingSlider/wiki/Usage ( "Appearance":https://github.com/ProLoser/AnythingSlider/wiki/Appearance-Options , "Navigation":https://github.com/ProLoser/AnythingSlider/wiki/Navigation-Options , "Slideshow":https://github.com/ProLoser/AnythingSlider/wiki/Slideshow-Options , "Callbacks & Events":https://github.com/ProLoser/AnythingSlider/wiki/Callbacks-and-Events , "Interactivity & Misc":https://github.com/ProLoser/AnythingSlider/wiki/Interactivity-and-Miscellaneous-Options ) "Change":https://github.com/ProLoser/AnythingSlider/wiki/Change-Log | "Credits":https://github.com/ProLoser/AnythingSlider/wiki/Credits
 <hr>
 
+h3. Version 1.5.20
+* Disabled focused links inside of a slider showing multiple slides, so now clicking on a link won't move the slider.
+
+h3. Version 1.5.19
+* Removed the @themeDirectory@ option.
+** It is preferred that you add the theme stylesheet manually as described on the <a href="https://github.com/ProLoser/AnythingSlider/wiki/Setup">setup page</a>.
+** This prevents the plugin from appending the stylesheet to the head of the document and overriding the IE stylesheet.
+* Changed the plugin so that an unordered list is no longer mandatory. The plugin will now look for the immediate children of the slider element. So this is now possible:
+
+```html
+<div id="slider">
+  <div><!-- slide content --></div>
+  <div><!-- slide content --></div>
+  <div><!-- slide content --></div>
+</div>
+```
+
+* The method to initialize and control the slider hasn't changed.
+
+h3. Version 1.5.18
+* Fixed a problem with a javascript error occurring when only one slide is present and the width is set.
+* Added an internal variable "o" to replace "base.options" to reduce the code size by about 1k in both the regular and minified versions.
+
+
 h3. Version 1.5.17
 * Added an "Expand Demo" page because apparently the jsFiddle doesn't like to expand.
 * Modified a couple of selectors that are only available in jQuery 1.4+. So as before, if you need the plugin compatible with jQuery 1.3.2, all you need to do is un-comment out the code at the bottom of the "jquery.anythingslider.js" file.
