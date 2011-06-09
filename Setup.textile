@@ -121,6 +121,15 @@ h3. Example HTML
   </li>
  </ul>
 ```
+or in AnythingSlider version 1.5.19+ this HTML will work:
+
+```html
+<div id="slider">
+  <div><!-- slide content --></div>
+  <div><!-- slide content --></div>
+  <div><!-- slide content --></div>
+</div>
+```
 
 h2. Setup - Movable Type
 
