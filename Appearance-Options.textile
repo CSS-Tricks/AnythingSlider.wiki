@@ -57,15 +57,8 @@ h3. Appearance Options
 
 * @theme : 'default'@
  ** Modify this option with the desired theme name. Use one of the included themes or make your own.
- ** The theme name should not include any spaces.
- ** For example, to use the "theme-metallic.css" theme, add the name "metallic" and it will change the theme when loaded.
- ** To use a css file in another location or with a name that doesn't have "theme-" at the start, modify the @themeDirectory@ option.
- ** If you examine a theme css file, you will see that every reference to an anythingSlider class includes the theme name (e.g. the "metallic" theme targets the anythingSlider wrapper like this: "div.anythingSlider-metallic". So it is important not to include spaces or the ".css" file name ending.
-
-* @themeDirectory : 'css/theme-{themeName}.css'@
- ** This option points the script to your theme directory.
- ** By default, all themes are included in the css directory and have "theme-" at the beginning of the filename.
- ** To add a css file name that doesn't have "theme-" at the beginning, change the option to something like this: @'css/{themeName}.css'@. Include the '.css' at the end as the script replaces the themeName with the value of @theme@ above while adding classes to the slider. Please see the last point of @theme@ above.
- ** The @{themeName}@ in the option value is replaced by the actual theme name (@theme@) in the script. But if you plan on only using one theme on a page, you can just set this as follows: @themeDirectory : 'http://some-site/myAnythingSliderTheme.css'.
+ ** The theme name should not include any spaces and should match the class name used in the theme css file.
+ ** For example, to use the "theme-metallic.css" theme, change this option to "metallic".
+ ** If you examine a theme css file, you will see that every reference to an anythingSlider class includes the theme name (e.g. the "metallic" theme targets the anythingSlider wrapper like this: "div.anythingSlider-metallic"), which is why it is important that the theme name does not include spaces.
 
 <br><hr>Wiki Pages: "Home":https://github.com/ProLoser/AnythingSlider/wiki | "FAQ":https://github.com/ProLoser/AnythingSlider/wiki/FAQ | "Setup":https://github.com/ProLoser/AnythingSlider/wiki/Setup | "Usage":https://github.com/ProLoser/AnythingSlider/wiki/Usage ( "Appearance":https://github.com/ProLoser/AnythingSlider/wiki/Appearance-Options , "Navigation":https://github.com/ProLoser/AnythingSlider/wiki/Navigation-Options , "Slideshow":https://github.com/ProLoser/AnythingSlider/wiki/Slideshow-Options , "Callbacks & Events":https://github.com/ProLoser/AnythingSlider/wiki/Callbacks-and-Events , "Interactivity & Misc":https://github.com/ProLoser/AnythingSlider/wiki/Interactivity-and-Miscellaneous-Options ) "Change":https://github.com/ProLoser/AnythingSlider/wiki/Change-Log | "Credits":https://github.com/ProLoser/AnythingSlider/wiki/Credits
