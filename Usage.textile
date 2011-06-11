@@ -75,22 +75,22 @@ h4. Extending - Event Hooks (callback functions)
 
 *Note: Changed bind function returned arguments to make more straightforward values available, see "callback arguments":#callback below.*
 
-* <code>before_initialize</code> (<code>onBeforeInitialize</code>) - triggered right after creating the anythingSlider object. <a href="#note-before-init">Read note</a>.
-* <code>initialized</code> (<code>onInitialized</code>) - triggered after creating the anythingSlider object.
-* <code>slideshow_start</code> (<code>onShowStart</code>) - slideshow started.
-* <code>slideshow_stop</code> (<code>onShowStop</code>) - slideshow stopped.
-* <code>slideshow_paused</code> (<code>onShowPause</code>) - slideshow paused.
-* <code>slideshow_unpaused</code> (<code>onShowUnpause</code>) - slideshow unpaused - may not trigger properly or match a pause event if user clicks play/stop button.
-* <code>slide_init</code> (<code>onSlideInit</code>) - triggered when panel slide is initialized (before controls animate).
-* <code>slide_begin</code> (<code>onSlideBegin</code>) - triggered before panel slide animation.
-* <code>slide_complete</code> (<code>onSlideComplete</code>) - triggered after panel slide animation.
+* @before_initialize@ (@onBeforeInitialize@) - triggered right after creating the anythingSlider object. <a href="#note-before-init">Read note</a>.
+* @initialized@ (@onInitialized@) - triggered after creating the anythingSlider object.
+* @slideshow_start@ (@onShowStart@) - slideshow started.
+* @slideshow_stop@ (@onShowStop@) - slideshow stopped.
+* @slideshow_paused@ (@onShowPause@) - slideshow paused.
+* @slideshow_unpaused@ (@onShowUnpause@) - slideshow unpaused - may not trigger properly or match a pause event if user clicks play/stop button.
+* @slide_init@ (@onSlideInit@) - triggered when panel slide is initialized (before controls animate).
+* @slide_begin@ (@onSlideBegin@) - triggered before panel slide animation.
+* @slide_complete@ (@onSlideComplete@) - triggered after panel slide animation.
 
-p(#note-before-init). Please note that at when the <code>onBeforeInitialize</code> event triggers/callback is called, almost nothing has been set:
-# The <code>anythingSlider</code> object has been attached to the <code>ul</code>.
-# The class <code>anythingBase</code> was added to the <code>ul</code>.
-# The <code>ul</code> was wrapped in two <code>div</code>s (<code>div.anythingSlider div.anythingWindow</code>).
+p(#note-before-init). Please note that at when the @onBeforeInitialize@ event triggers/callback is called, almost nothing has been set:
+# The @anythingSlider@ object has been attached to the @ul@.
+# The class @anythingBase@ was added to the @ul@.
+# The @ul@ was wrapped in two @div@s (@div.anythingSlider div.anythingWindow@).
 
-That's it! If you want to use some anythingSlider functionalities, you probably want to wait for the initialization to be completed (and register to the event <code>initialized</code> or use the <code>onInitialized</code> option).
+That's it! If you want to use some anythingSlider functionalities, you probably want to wait for the initialization to be completed (and register to the event @initialized@ or use the @onInitialized@ option).
 
 **Binding to Events and using Callbacks:**
 You can bind to any of the custom event triggers as follows (see this page source for another example):
@@ -123,20 +123,21 @@ p(#callback). *Callback Arguments*
 
 Examples are if you use "slider" in the callback function, e.g. function(slider){...}, or in the trigger function, e.g. function(e, slider){...} 
 
-* <code>slider.$currentPage</code> - jQuery object of the Target page - not the same page as "slider.currentPage".
-* <code>slider.$lastPage</code> - jQuery object of the previous page - same page as "slider.currentPage" until "slide_complete" is called.
-* <code>slider.currentPage</code> - Currently displayed page/slide number. Updated when the animation completes.
-* <code>slider.pages</code> - Number of pages contained in the slider.
-* <code>slider.playing</code> - Is true if the slideshow is currently playing (is false when slideshow is paused, but true while youtube video is playing).
-* <code>slider.hovered</code> - Is true if the slider is currently being hovered.
-* <code>slider.options.{name}</code> - Access any of the options (e.g. slider.options.theme). Trying to set the options this way may break the slider.
+* @slider.$targetPage@ - jQuery object of the Target page.
+* @slider.currentPage@ - Currently displayed page/slide number. Updated to target page number when the animation completes ("slide_complete" event).
+* @slider.$currentPage@ - jQuery object of the current page, it does not update until the "slide_complete" event.
+* @slider.$lastPage@ - jQuery object of the previous page - same page as @slider.$currentPage@ until "slide_complete" is called, because it doesn't update.
+* @slider.pages@ - Number of pages contained in the slider.
+* @slider.playing@ - Is true if the slideshow is currently playing (is false when slideshow is paused, but true while youtube video is playing).
+* @slider.hovered@ - Is true if the slider is currently being hovered.
+* @slider.options.{name}@ - Access any of the options (e.g. slider.options.theme). Trying to set the options this way may break the slider.
 
 h4. Formatting Navigation Text
 
- To use the <code>navigationFormatter</code> option, you must have a function that accepts two parameters, and returns a string of HTML text.
+ To use the @navigationFormatter@ option, you must have a function that accepts two parameters, and returns a string of HTML text.
 
-* <code>index</code> = integer index (1 based);
-* <code>panel</code> = jQuery wrapped LI item this tab references
+* @index@ = integer index (1 based);
+* @panel@ = jQuery wrapped LI item this tab references
 * Function must return a string of HTML/Text
 * Here is a sample formatter (view index.html page source for another example):
 
