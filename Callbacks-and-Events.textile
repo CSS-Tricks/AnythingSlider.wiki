@@ -44,9 +44,9 @@ h3. Callback Arguments
 
 When using any of the above callback functions/triggered events. These callback arguments will be available. If you name the callback argument "slider" as in the simplified examples below, then the listed arguments are available to use (use the callback examples for better examples).
 
- Callback example: <code>onSlideComplete : function(slider){ ... }</code>
+Callback example: @onSlideComplete : function(slider){ ... }@ (@onSlideComplete@ is the only callback without an @event@ variable)
  
- Triggered event : <code>'slide_complete', function(e, slider){ ... }</code>
+Triggered event : @'slide_complete', function(event, slider){ ... }@ (The 'slide_complete' triggered event does have an @event@ variable)
 
  * @slider.$el@ 
  ** jQuery object of the @ul@ targeted when AnythingSlider was initialized.
@@ -59,17 +59,21 @@ When using any of the above callback functions/triggered events. These callback 
  ** jQuery object of the AnythingSlider controls (includes navigation tabs and slideshow play/stop link).
  ** This targets the controls even if they are appended elsewhere (see @appendControlsTo@).
  
+ * @slider.$targetPage@
+ ** jQuery object of the target page (non-cloned page).
+ ** This variable is available during "slide_init", "slide_begin" and "slide_complete" events.
+
+ * @slider.currentPage@
+ ** Currently displayed page/slide number.
+ ** Updated to the target page when the animation completes.
+
  * @slider.$currentPage@
- ** jQuery object of the Target page.
- ** This is not the same page as @slider.currentPage@. But it is when the animation completes (@slide_complete@ event occurs).
+ ** jQuery object of the current page, it does not update until the "slide_complete" event.
+ ** This is the same page as @slider.currentPage@.
 
  * @slider.$lastPage@
  ** jQuery object of the previous page.
- ** This is the same page as @slider.currentPage@ until the @slide_complete@ event occurs, then it truly becomes the last page.
- 
- * @slider.currentPage@
- ** Currently displayed page/slide number.
- ** Updated when the animation completes.
+ ** This is the same page as @slider.$currentPage@ until the @slide_complete@ event occurs, then it truly becomes the last page.
 
  * @slider.pages@
  ** Number of pages contained in the slider.
@@ -91,7 +95,7 @@ The FX extension essentially binds to the @slide_init@ and @slide_complete@ even
 
 * Bind to the slider events as follows:
 ```javascript
-$('#slider1').bind('slide_complete', function(e, slider){
+$('#slider1').bind('slide_complete', function(event, slider){
  console.debug( 'You are on page #' + slider.currentPage );
  // Do something else
 });
@@ -101,9 +105,9 @@ $('#slider1').bind('slide_complete', function(e, slider){
 ```javascript
 // Report Events to console & features list
 $('.anythingSlider').bind('slideshow_start slideshow_stop slideshow_paused slideshow_unpaused slide_init
-  slide_begin slide_complete',function(e, slider){
+  slide_begin slide_complete',function(event, slider){
   // show object ID + event (e.g. "slider1: slide_begin")
-  var txt = slider.$el[0].id + ': ' + e.type + ', now on panel #' + slider.currentPage;
+  var txt = slider.$el[0].id + ': ' + event.type + ', now on panel #' + slider.currentPage;
   $('#status').text(txt);
   // added window.console.firebug to make this work in Opera
   if (window.console && window.console.firebug){ console.debug(txt); }
@@ -113,6 +117,10 @@ $('.anythingSlider').bind('slideshow_start slideshow_stop slideshow_paused slide
 * Add a callback function to the AnythingSlider default options as follows:
 ```javascript
 $('#slider').anythingSlider({
+ onSlideBegin : function(event, slider){
+  alert('Welcome to Slide #' + slider.currentPage);
+ },
+ // "onSlideComplete" is the only callback without an "event" variable
  onSlideComplete : function(slider){
   alert('Welcome to Slide #' + slider.currentPage);
  }
@@ -128,7 +136,7 @@ $('#slider').anythingSlider(4, function(slider){
 
 * Callback function that updates the windows hash tag with the current panel (this only works for a single slider on the page)
 ```javascript
-$('#slider2').bind('slide_complete', function(e,slider){
+$('#slider2').bind('slide_complete', function(event, slider){
  window.location.hash = '#&panel' + slider.runTimes + '-' + slider.currentPage;
 });
 ```
