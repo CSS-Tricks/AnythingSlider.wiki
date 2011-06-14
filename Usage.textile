@@ -90,7 +90,7 @@ h4. Extending - Event Hooks (callback functions)
 p(#note-before-init). Please note that at when the @onBeforeInitialize@ event triggers/callback is called, almost nothing has been set:
 # The @anythingSlider@ object has been attached to the @ul@.
 # The class @anythingBase@ was added to the @ul@.
-# The @ul@ was wrapped in two @div@s (@div.anythingSlider div.anythingWindow@).
+# The @ul@ was wrapped in two divs (@div.anythingSlider div.anythingWindow@).
 
 That's it! If you want to use some anythingSlider functionalities, you probably want to wait for the initialization to be completed (and register to the event @initialized@ or use the @onInitialized@ option).
 
