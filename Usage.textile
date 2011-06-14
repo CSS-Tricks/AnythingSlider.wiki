@@ -65,10 +65,12 @@ slider.anythingSlider( plugin.$items.index( target ) );
 h4. External Slideshow Control
 
 ```javascript
-$('#slider1').data('AnythingSlider').startStop(true);  // start the slideshow
-$('#slider2').data('AnythingSlider').startStop(false); // stops the slideshow
-$('#slider1').data('AnythingSlider').goForward();      // go forward one slide
-$('#slider1').data('AnythingSlider').goBack();         // go back one slide
+$('#slider').data('AnythingSlider').startStop(true);  // start the slideshow
+$('#slider').data('AnythingSlider').startStop(false); // stops the slideshow
+$('#slider').data('AnythingSlider').goForward();      // go forward one slide & stop the slideshow
+$('#slider').data('AnythingSlider').goBack();         // go back one slide & stop the slideshow
+$('#slider').data('AnythingSlider').goForward(true);  // go forward one slide & continue the slideshow
+$('#slider').data('AnythingSlider').goBack(true);     // go back one slide & continue the slideshow
 ```
 
 h4. Extending - Event Hooks (callback functions)
