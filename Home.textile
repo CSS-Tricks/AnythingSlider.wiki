@@ -60,4 +60,13 @@ h2. Features
 * Works with jQuery 1.4+, but can be made to work with jQuery v1.3.2 by uncommenting code (in the non-minified version).
 
 
+h2. Known Problems
+
+* Adding a video into the first or last slide will cause an error in IE8. 
+** This problem is due to a problem with jQuery v1.5+ and does not occur in older jQuery versions - "bug report":http://bugs.jquery.com/ticket/9587
+** To get around this problem you have a few options:
+*** Don't have a video object in the first or last slide. If using YouTube or Vimeo, switch to the new iframe format.
+*** Use jQuery 1.4.4 or older - the error doesn't occur.
+*** Set your @infiniteSlides@ option to @false@ - no slides are cloned.
+
 <hr>Wiki Pages: "Home":https://github.com/ProLoser/AnythingSlider/wiki | "FAQ":https://github.com/ProLoser/AnythingSlider/wiki/FAQ | "Setup":https://github.com/ProLoser/AnythingSlider/wiki/Setup | "Usage":https://github.com/ProLoser/AnythingSlider/wiki/Usage ( "Appearance":https://github.com/ProLoser/AnythingSlider/wiki/Appearance-Options , "Navigation":https://github.com/ProLoser/AnythingSlider/wiki/Navigation-Options , "Slideshow":https://github.com/ProLoser/AnythingSlider/wiki/Slideshow-Options , "Callbacks & Events":https://github.com/ProLoser/AnythingSlider/wiki/Callbacks-and-Events , "Interactivity & Misc":https://github.com/ProLoser/AnythingSlider/wiki/Interactivity-and-Miscellaneous-Options ) "Change":https://github.com/ProLoser/AnythingSlider/wiki/Change-Log | "Credits":https://github.com/ProLoser/AnythingSlider/wiki/Credits
