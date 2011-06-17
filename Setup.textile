@@ -1,4 +1,12 @@
-Wiki Pages: "Home":https://github.com/ProLoser/AnythingSlider/wiki | "FAQ":https://github.com/ProLoser/AnythingSlider/wiki/FAQ | "Setup":https://github.com/ProLoser/AnythingSlider/wiki/Setup | "Usage":https://github.com/ProLoser/AnythingSlider/wiki/Usage ( "Appearance":https://github.com/ProLoser/AnythingSlider/wiki/Appearance-Options , "Navigation":https://github.com/ProLoser/AnythingSlider/wiki/Navigation-Options , "Slideshow":https://github.com/ProLoser/AnythingSlider/wiki/Slideshow-Options , "Callbacks & Events":https://github.com/ProLoser/AnythingSlider/wiki/Callbacks-and-Events , "Interactivity & Misc":https://github.com/ProLoser/AnythingSlider/wiki/Interactivity-and-Miscellaneous-Options ) "Change":https://github.com/ProLoser/AnythingSlider/wiki/Change-Log | "Credits":https://github.com/ProLoser/AnythingSlider/wiki/Credits
+Wiki: "Home":https://github.com/ProLoser/AnythingSlider/wiki | "FAQ":https://github.com/ProLoser/AnythingSlider/wiki/FAQ | "Setup":https://github.com/ProLoser/AnythingSlider/wiki/Setup | "Usage":https://github.com/ProLoser/AnythingSlider/wiki/Usage ( "Appearance":https://github.com/ProLoser/AnythingSlider/wiki/Appearance-Options , "Navigation":https://github.com/ProLoser/AnythingSlider/wiki/Navigation-Options , "Slideshow":https://github.com/ProLoser/AnythingSlider/wiki/Slideshow-Options , "Callbacks & Events":https://github.com/ProLoser/AnythingSlider/wiki/Callbacks-and-Events , "Video":https://github.com/ProLoser/AnythingSlider/wiki/Video , "Interactivity & Misc":https://github.com/ProLoser/AnythingSlider/wiki/Interactivity-and-Miscellaneous-Options ) "Change":https://github.com/ProLoser/AnythingSlider/wiki/Change-Log | "Credits":https://github.com/ProLoser/AnythingSlider/wiki/Credits
+
+***
+**Sections**
+# Default Options
+# Setup – Standard Page
+# Setup – Movable Type
+# Setup – Wordpress
+# Using jQuery 1.3.2
 
 h2. Default Options
 
@@ -45,15 +53,15 @@ $('#slider').anythingSlider({
   easing              : "swing",   // Anything other than "linear" or "swing" requires the easing plugin
 
   // Callbacks
-  onBeforeInitialize  : null,      // Callback before the plugin initializes
-  onInitialized       : null,      // Callback when the plugin finished initializing
-  onShowStart         : null,      // Callback on slideshow start
-  onShowStop          : null,      // Callback after slideshow stops
-  onShowPause         : null,      // Callback when slideshow pauses
-  onShowUnpause       : null,      // Callback when slideshow unpauses - may not trigger properly if user clicks on any controls
-  onSlideInit         : null,      // Callback when slide initiates, before control animation
-  onSlideBegin        : null,      // Callback before slide animates
-  onSlideComplete     : null,      // Callback when slide completes
+  onBeforeInitialize  : function(e, slider) {}, // Callback before the plugin initializes
+  onInitialized       : function(e, slider) {}, // Callback when the plugin finished initializing
+  onShowStart         : function(e, slider) {}, // Callback on slideshow start
+  onShowStop          : function(e, slider) {}, // Callback after slideshow stops
+  onShowPause         : function(e, slider) {}, // Callback when slideshow pauses
+  onShowUnpause       : function(e, slider) {}, // Callback when slideshow unpauses - may not trigger properly if user clicks on any controls
+  onSlideInit         : function(e, slider) {}, // Callback when slide initiates, before control animation
+  onSlideBegin        : function(e, slider) {}, // Callback before slide animates
+  onSlideComplete     : function(slider) {},    // Callback when slide completes; this is the only callback without an event "e" variable
 
   // Interactivity
   clickArrows         : "click",         // Event used to activate arrow functionality (e.g. "click" or "mouseenter")
@@ -136,6 +144,16 @@ h2. Setup - Movable Type
 * Ken Edwards ("meancode":https://github.com/meancode) made a plugin to make it easy to install and use AnythingSlider!
 * Follow the Installation and plugin setup sections in the "mt-plugin-anythingslider":https://github.com/meancode/mt-plugin-anythingslider readme.
 
+h2. Setup - Wordpress
+
+* Jacob Dubail ("jacobdubail":https://github.com/jacobdubail/AnythingSlider-for-WordPress on github) has made a plugin to make installing AnythingSlider easy in WordPress!
+* Intallation:
+** You can install AnythingSlider for WordPress directly from the WordPress admin panel.
+*** Visit the Plugins/Add New page and search for 'AnythingSlider for WordPress'.
+*** Click to automatically install.
+*** Once installed and activated visit the AnythingSlider admin page (Settings/AnythingSlider) to customize the global AnythingSlider settings.
+** If you're old school, you can "download the plugin":http://wordpress.org/extend/plugins/anythingslider-for-wordpress/installation/, upload the files into the wp-content/plugins directory of your server via FTP, and then visit the Plugins page of the admin panel to activate it.
+
 h2. Using jQuery 1.3.2
 
 * By default, AnythingSlider was written to work with jQuery version 1.4+. But if you must use jQuery 1.3.2, then open the "jquery.anythingslider.js" file in an editor and uncomment out the last section.
@@ -154,4 +172,4 @@ h2. Using jQuery 1.3.2
  }
 ```
 
-<br><hr>Wiki Pages: "Home":https://github.com/ProLoser/AnythingSlider/wiki | "FAQ":https://github.com/ProLoser/AnythingSlider/wiki/FAQ | "Setup":https://github.com/ProLoser/AnythingSlider/wiki/Setup | "Usage":https://github.com/ProLoser/AnythingSlider/wiki/Usage ( "Appearance":https://github.com/ProLoser/AnythingSlider/wiki/Appearance-Options , "Navigation":https://github.com/ProLoser/AnythingSlider/wiki/Navigation-Options , "Slideshow":https://github.com/ProLoser/AnythingSlider/wiki/Slideshow-Options , "Callbacks & Events":https://github.com/ProLoser/AnythingSlider/wiki/Callbacks-and-Events , "Interactivity & Misc":https://github.com/ProLoser/AnythingSlider/wiki/Interactivity-and-Miscellaneous-Options ) "Change":https://github.com/ProLoser/AnythingSlider/wiki/Change-Log | "Credits":https://github.com/ProLoser/AnythingSlider/wiki/Credits
+<br><hr>Wiki: "Home":https://github.com/ProLoser/AnythingSlider/wiki | "FAQ":https://github.com/ProLoser/AnythingSlider/wiki/FAQ | "Setup":https://github.com/ProLoser/AnythingSlider/wiki/Setup | "Usage":https://github.com/ProLoser/AnythingSlider/wiki/Usage ( "Appearance":https://github.com/ProLoser/AnythingSlider/wiki/Appearance-Options , "Navigation":https://github.com/ProLoser/AnythingSlider/wiki/Navigation-Options , "Slideshow":https://github.com/ProLoser/AnythingSlider/wiki/Slideshow-Options , "Callbacks & Events":https://github.com/ProLoser/AnythingSlider/wiki/Callbacks-and-Events , "Video":https://github.com/ProLoser/AnythingSlider/wiki/Video , "Interactivity & Misc":https://github.com/ProLoser/AnythingSlider/wiki/Interactivity-and-Miscellaneous-Options ) "Change":https://github.com/ProLoser/AnythingSlider/wiki/Change-Log | "Credits":https://github.com/ProLoser/AnythingSlider/wiki/Credits
