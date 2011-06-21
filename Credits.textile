@@ -1,4 +1,4 @@
-Wiki Pages: "Home":wiki | "FAQ":FAQ | "Setup":Setup | "Usage":Usage ( "Appearance":Appearance-Options , "Navigation":Navigation-Options , "Slideshow":Slideshow-Options , "Callbacks & Events":Callbacks-and-Events , "Interactivity & Misc":Interactivity-and-Miscellaneous-Options ) "Change":Change-Log | "Credits":Credits
+Wiki: "Home":https://github.com/ProLoser/AnythingSlider/wiki | "FAQ":https://github.com/ProLoser/AnythingSlider/wiki/FAQ | "Setup":https://github.com/ProLoser/AnythingSlider/wiki/Setup | "Usage":https://github.com/ProLoser/AnythingSlider/wiki/Usage ( "Appearance":https://github.com/ProLoser/AnythingSlider/wiki/Appearance-Options , "Navigation":https://github.com/ProLoser/AnythingSlider/wiki/Navigation-Options , "Slideshow":https://github.com/ProLoser/AnythingSlider/wiki/Slideshow-Options , "Callbacks & Events":https://github.com/ProLoser/AnythingSlider/wiki/Callbacks-and-Events , "Video":https://github.com/ProLoser/AnythingSlider/wiki/Video , "Interactivity & Misc":https://github.com/ProLoser/AnythingSlider/wiki/Interactivity-and-Miscellaneous-Options ) "Change":https://github.com/ProLoser/AnythingSlider/wiki/Change-Log | "Credits":https://github.com/ProLoser/AnythingSlider/wiki/Credits
 <hr>
 
 h3. Original Slider:
@@ -6,6 +6,7 @@ h3. Original Slider:
 * "Remy Sharp":http://jqueryfordesigners.com/automatic-infinite-carousel/ - basis for this slider.
 * "Doug Neiner":http://pixelgraphics.us/ - Converted slider to a jQuery plugin.
 * "ProLoser":http://github.com/ProLoser/AnythingSlider - Hosts the latest version of the slider.
+* "Mottie":https://github.com/Mottie - FX & Video extensions
 
 h3. Other contributors (github):
 * "armitage":https://github.com/armitage/AnythingSlider
@@ -15,7 +16,6 @@ h3. Other contributors (github):
 * "meancode":https://github.com/meancode/AnythingSlider
 * "mediaupstream":https://github.com/mediaupstream/AnythingSlider
 * "midu":https://github.com/meancode/AnythingSlider
-* "Mottie":https://github.com/Mottie
 * "Poebel":https://github.com/poebel
 
 h3. AnythingSlider in the Wild:
@@ -24,4 +24,4 @@ h3. AnythingSlider in the Wild:
 * "International Student Volunteers":http://www.isvonline.org/
 * "Must-see Brazil":http://brasilimperdivel.tur.br/
 
-<br><hr>Wiki Pages: "Home":wiki | "FAQ":FAQ | "Setup":Setup | "Usage":Usage ( "Appearance":Appearance-Options , "Navigation":Navigation-Options , "Slideshow":Slideshow-Options , "Callbacks & Events":Callbacks-and-Events , "Interactivity & Misc":Interactivity-and-Miscellaneous-Options ) "Change":Change-Log | "Credits":Credits
+<br><hr>Wiki: "Home":https://github.com/ProLoser/AnythingSlider/wiki | "FAQ":https://github.com/ProLoser/AnythingSlider/wiki/FAQ | "Setup":https://github.com/ProLoser/AnythingSlider/wiki/Setup | "Usage":https://github.com/ProLoser/AnythingSlider/wiki/Usage ( "Appearance":https://github.com/ProLoser/AnythingSlider/wiki/Appearance-Options , "Navigation":https://github.com/ProLoser/AnythingSlider/wiki/Navigation-Options , "Slideshow":https://github.com/ProLoser/AnythingSlider/wiki/Slideshow-Options , "Callbacks & Events":https://github.com/ProLoser/AnythingSlider/wiki/Callbacks-and-Events , "Video":https://github.com/ProLoser/AnythingSlider/wiki/Video , "Interactivity & Misc":https://github.com/ProLoser/AnythingSlider/wiki/Interactivity-and-Miscellaneous-Options ) "Change":https://github.com/ProLoser/AnythingSlider/wiki/Change-Log | "Credits":https://github.com/ProLoser/AnythingSlider/wiki/Credits
