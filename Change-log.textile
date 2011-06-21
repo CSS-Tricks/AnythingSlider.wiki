@@ -1,5 +1,17 @@
-Wiki Pages: "Home":https://github.com/ProLoser/AnythingSlider/wiki | "FAQ":https://github.com/ProLoser/AnythingSlider/wiki/FAQ | "Setup":https://github.com/ProLoser/AnythingSlider/wiki/Setup | "Usage":https://github.com/ProLoser/AnythingSlider/wiki/Usage ( "Appearance":https://github.com/ProLoser/AnythingSlider/wiki/Appearance-Options , "Navigation":https://github.com/ProLoser/AnythingSlider/wiki/Navigation-Options , "Slideshow":https://github.com/ProLoser/AnythingSlider/wiki/Slideshow-Options , "Callbacks & Events":https://github.com/ProLoser/AnythingSlider/wiki/Callbacks-and-Events , "Interactivity & Misc":https://github.com/ProLoser/AnythingSlider/wiki/Interactivity-and-Miscellaneous-Options ) "Change":https://github.com/ProLoser/AnythingSlider/wiki/Change-Log | "Credits":https://github.com/ProLoser/AnythingSlider/wiki/Credits
+Wiki: "Home":https://github.com/ProLoser/AnythingSlider/wiki | "FAQ":https://github.com/ProLoser/AnythingSlider/wiki/FAQ | "Setup":https://github.com/ProLoser/AnythingSlider/wiki/Setup | "Usage":https://github.com/ProLoser/AnythingSlider/wiki/Usage ( "Appearance":https://github.com/ProLoser/AnythingSlider/wiki/Appearance-Options , "Navigation":https://github.com/ProLoser/AnythingSlider/wiki/Navigation-Options , "Slideshow":https://github.com/ProLoser/AnythingSlider/wiki/Slideshow-Options , "Callbacks & Events":https://github.com/ProLoser/AnythingSlider/wiki/Callbacks-and-Events , "Video":https://github.com/ProLoser/AnythingSlider/wiki/Video , "Interactivity & Misc":https://github.com/ProLoser/AnythingSlider/wiki/Interactivity-and-Miscellaneous-Options ) "Change":https://github.com/ProLoser/AnythingSlider/wiki/Change-Log | "Credits":https://github.com/ProLoser/AnythingSlider/wiki/Credits
 <hr>
+
+h3. Version 1.6
+
+* Added the Video extension
+** Moved YouTube code from the AnythingSlider core into the extension, so you will need to load the extension to control videos now.
+** The video extension pauses videos and the slideshow as well as continues playing a video when it becomes visible.
+** Default video support includes YouTube iframe & embed, Vimeo iframe & embed and HTML5 video.
+** Added <code>isVideoPlaying</code> option which is used by the video extension to determine if a video is playing. If you don't use the video extension, you can add your own custom function here where returning true means the video is playing and returning false means the video is not playing.
+** Added "video.html" demo page.
+** Please review the compatibility table on the video.html page to see which browsers are fully supported.
+* Fixed the problem in IE7 where the an embeded video would not resize properly.
+* Fixed a problem with the plugin causing an error if the panel is empty or only contains a text node.
 
 h3. Version 1.5.21
 * Fixed @$currentPage@ returning the incorrect page during the @onSlideInit@ and @onSlideBegin@ events.
@@ -329,4 +341,4 @@ h3. Version 1.1
 h3. Version 1.0
 
 * First version
-<br><hr>Wiki Pages: "Home":https://github.com/ProLoser/AnythingSlider/wiki | "FAQ":https://github.com/ProLoser/AnythingSlider/wiki/FAQ | "Setup":https://github.com/ProLoser/AnythingSlider/wiki/Setup | "Usage":https://github.com/ProLoser/AnythingSlider/wiki/Usage ( "Appearance":https://github.com/ProLoser/AnythingSlider/wiki/Appearance-Options , "Navigation":https://github.com/ProLoser/AnythingSlider/wiki/Navigation-Options , "Slideshow":https://github.com/ProLoser/AnythingSlider/wiki/Slideshow-Options , "Callbacks & Events":https://github.com/ProLoser/AnythingSlider/wiki/Callbacks-and-Events , "Interactivity & Misc":https://github.com/ProLoser/AnythingSlider/wiki/Interactivity-and-Miscellaneous-Options ) "Change":https://github.com/ProLoser/AnythingSlider/wiki/Change-Log | "Credits":https://github.com/ProLoser/AnythingSlider/wiki/Credits
+<br><hr>Wiki: "Home":https://github.com/ProLoser/AnythingSlider/wiki | "FAQ":https://github.com/ProLoser/AnythingSlider/wiki/FAQ | "Setup":https://github.com/ProLoser/AnythingSlider/wiki/Setup | "Usage":https://github.com/ProLoser/AnythingSlider/wiki/Usage ( "Appearance":https://github.com/ProLoser/AnythingSlider/wiki/Appearance-Options , "Navigation":https://github.com/ProLoser/AnythingSlider/wiki/Navigation-Options , "Slideshow":https://github.com/ProLoser/AnythingSlider/wiki/Slideshow-Options , "Callbacks & Events":https://github.com/ProLoser/AnythingSlider/wiki/Callbacks-and-Events , "Video":https://github.com/ProLoser/AnythingSlider/wiki/Video , "Interactivity & Misc":https://github.com/ProLoser/AnythingSlider/wiki/Interactivity-and-Miscellaneous-Options ) "Change":https://github.com/ProLoser/AnythingSlider/wiki/Change-Log | "Credits":https://github.com/ProLoser/AnythingSlider/wiki/Credits
