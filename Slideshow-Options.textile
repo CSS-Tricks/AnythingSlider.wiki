@@ -1,4 +1,4 @@
-Wiki Pages: "Home":https://github.com/ProLoser/AnythingSlider/wiki | "FAQ":https://github.com/ProLoser/AnythingSlider/wiki/FAQ | "Setup":https://github.com/ProLoser/AnythingSlider/wiki/Setup | "Usage":https://github.com/ProLoser/AnythingSlider/wiki/Usage ( "Appearance":https://github.com/ProLoser/AnythingSlider/wiki/Appearance-Options , "Navigation":https://github.com/ProLoser/AnythingSlider/wiki/Navigation-Options , "Slideshow":https://github.com/ProLoser/AnythingSlider/wiki/Slideshow-Options , "Callbacks & Events":https://github.com/ProLoser/AnythingSlider/wiki/Callbacks-and-Events , "Interactivity & Misc":https://github.com/ProLoser/AnythingSlider/wiki/Interactivity-and-Miscellaneous-Options ) "Change":https://github.com/ProLoser/AnythingSlider/wiki/Change-Log | "Credits":https://github.com/ProLoser/AnythingSlider/wiki/Credits
+Wiki: "Home":https://github.com/ProLoser/AnythingSlider/wiki | "FAQ":https://github.com/ProLoser/AnythingSlider/wiki/FAQ | "Setup":https://github.com/ProLoser/AnythingSlider/wiki/Setup | "Usage":https://github.com/ProLoser/AnythingSlider/wiki/Usage ( "Appearance":https://github.com/ProLoser/AnythingSlider/wiki/Appearance-Options , "Navigation":https://github.com/ProLoser/AnythingSlider/wiki/Navigation-Options , "Slideshow":https://github.com/ProLoser/AnythingSlider/wiki/Slideshow-Options , "Callbacks & Events":https://github.com/ProLoser/AnythingSlider/wiki/Callbacks-and-Events , "Video":https://github.com/ProLoser/AnythingSlider/wiki/Video , "Interactivity & Misc":https://github.com/ProLoser/AnythingSlider/wiki/Interactivity-and-Miscellaneous-Options ) "Change":https://github.com/ProLoser/AnythingSlider/wiki/Change-Log | "Credits":https://github.com/ProLoser/AnythingSlider/wiki/Credits
 <hr>
 This wiki page will go through each option in detail. Each option includes the default setting:
 
@@ -25,24 +25,6 @@ h3. Slideshow options
 * @pauseOnHover : true@
  ** If true, moving the mouse over the slider will pause the slideshow. Once the mouse is moved away from the slider, the slideshow will resume.
  ** If false, mousing over the panel will not pause the slideshow.
-
-* @resumeOnVideoEnd : true@
- ** This option only works for YouTube videos contained inside the slider.
- ** If this option is true and the slideshow is actively playing and a youtube video is playing, the slideshow will pause until the video has completed.
- ** If false, the slideshow will continue to run even if a video is playing.
- ** It may be possible to add this functionality to other video types, but they must have a javascript API to pass information from the video player to javascript.
- ** There isn't an API for flowplayer that I know of, but you can stop a slideshow if a flowplayer video is started using this code:
-```javascript
-$f("vid", "flowplayer-3.2.1.swf", {
- clip: {
-  autoPlay: false,
-  autoBuffering: true,
-  onStart: function(clip) {
-   $('#slider1').data('AnythingSlider').startStop(false);
-  }
- }
-});
-```
 
 * @stopAtEnd : false@
  ** If false, a slideshow will continue to loop through all the slides indefinitely. If the @infiniteSlides@ option is also false, the slideshow will rewind to the first slide.
@@ -78,4 +60,4 @@ $f("vid", "flowplayer-3.2.1.swf", {
  ** This value determines how the panel is brought into view.
  ** Any value other than "linear" or "swing" requires the jquery easing plugin to be loaded.
 
-<br><hr>Wiki Pages: "Home":https://github.com/ProLoser/AnythingSlider/wiki | "FAQ":https://github.com/ProLoser/AnythingSlider/wiki/FAQ | "Setup":https://github.com/ProLoser/AnythingSlider/wiki/Setup | "Usage":https://github.com/ProLoser/AnythingSlider/wiki/Usage ( "Appearance":https://github.com/ProLoser/AnythingSlider/wiki/Appearance-Options , "Navigation":https://github.com/ProLoser/AnythingSlider/wiki/Navigation-Options , "Slideshow":https://github.com/ProLoser/AnythingSlider/wiki/Slideshow-Options , "Callbacks & Events":https://github.com/ProLoser/AnythingSlider/wiki/Callbacks-and-Events , "Interactivity & Misc":https://github.com/ProLoser/AnythingSlider/wiki/Interactivity-and-Miscellaneous-Options ) "Change":https://github.com/ProLoser/AnythingSlider/wiki/Change-Log | "Credits":https://github.com/ProLoser/AnythingSlider/wiki/Credits
+<br><hr>Wiki: "Home":https://github.com/ProLoser/AnythingSlider/wiki | "FAQ":https://github.com/ProLoser/AnythingSlider/wiki/FAQ | "Setup":https://github.com/ProLoser/AnythingSlider/wiki/Setup | "Usage":https://github.com/ProLoser/AnythingSlider/wiki/Usage ( "Appearance":https://github.com/ProLoser/AnythingSlider/wiki/Appearance-Options , "Navigation":https://github.com/ProLoser/AnythingSlider/wiki/Navigation-Options , "Slideshow":https://github.com/ProLoser/AnythingSlider/wiki/Slideshow-Options , "Callbacks & Events":https://github.com/ProLoser/AnythingSlider/wiki/Callbacks-and-Events , "Video":https://github.com/ProLoser/AnythingSlider/wiki/Video , "Interactivity & Misc":https://github.com/ProLoser/AnythingSlider/wiki/Interactivity-and-Miscellaneous-Options ) "Change":https://github.com/ProLoser/AnythingSlider/wiki/Change-Log | "Credits":https://github.com/ProLoser/AnythingSlider/wiki/Credits
