@@ -28,7 +28,8 @@ This new AnythingSlider is an attempt at bringing together the functionality of 
 
 ###**Functionality**
 * [Activate/Deactive](http://jsfiddle.net/Mottie/JMgeC/346/) (see [issue #85](https://github.com/ProLoser/AnythingSlider/issues/85))
-* [Add Mobile Swipe](http://jsfiddle.net/Mottie/pbbYP/360/) (Not tested: Include [jQuery Mobile](http://jquerymobile.com/ for swipe support))
+* [Add Mobile Swipe](http://jsfiddle.net/Mottie/pbbYP/360/) (Not tested: Include [jQuery Mobile](http://jquerymobile.com/ for swipe support)).
+* [Lazy Image Loading](http://jsfiddle.net/Mottie/pbbYP/1727/) - Images in the cloned panels are allowed to load.
 
 ###**Navigation**
 * [Custom, External navigation controls](http://jsfiddle.net/pbbYP/654/)
