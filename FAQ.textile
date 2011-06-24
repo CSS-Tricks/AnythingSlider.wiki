@@ -11,7 +11,7 @@ Wiki: "Home":https://github.com/ProLoser/AnythingSlider/wiki | "FAQ":https://git
 
 h2. How do I prevent image flickering on page initialization?
 
-This "flickering" is called the Flash Of Unstyled Content (or FUOC) and is common when css/js is kicking in during the initial page load of some websites. There are two methods you can use to prevent this:
+This "flickering" is called the Flash Of Unstyled Content (or FOUC) and is common when css/js is kicking in during the initial page load of some websites. There are two methods you can use to prevent this:
 
 h3. *Method 1* ("Demo":http://jsfiddle.net/Mottie/pbbYP/464/)
 
