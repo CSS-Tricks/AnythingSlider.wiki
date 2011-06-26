@@ -19,8 +19,8 @@ This new AnythingSlider is an attempt at bringing together the functionality of 
 * [Main](http://proloser.github.com/AnythingSlider/)
 * [Simple](http://proloser.github.com/AnythingSlider/simple.html) (basic setup)
 * [Expanding](http://proloser.github.com/AnythingSlider/expand.html) (shows how the slider will expand)
-* [Video](http://proloser.github.com/AnythingSlider/video.html)
-* [FX extension](http://proloser.github.com/AnythingSlider/demos.htm) (Special FX)
+* [Video extension](http://proloser.github.com/AnythingSlider/video.html)
+* [FX extension](http://proloser.github.com/AnythingSlider/demos.html) (Special FX)
 
 ###**Appearance**
 * [External Captions](http://jsfiddle.net/Mottie/pbbYP/343/)
