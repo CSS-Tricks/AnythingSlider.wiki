@@ -31,6 +31,7 @@ This new AnythingSlider is an attempt at bringing together the functionality of 
 * [Activate/Deactive](http://jsfiddle.net/Mottie/JMgeC/346/) (see [issue #85](https://github.com/ProLoser/AnythingSlider/issues/85))
 * [Add Mobile Swipe](http://jsfiddle.net/Mottie/pbbYP/360/) (Not tested: Include [jQuery Mobile](http://jquerymobile.com/ for swipe support)).
 * [Lazy Image Loading](http://jsfiddle.net/Mottie/pbbYP/1727/) - Images in the cloned panels are allowed to load, but the other out-of-view images aren't loaded until the panel comes into view.
+* [Resizable Accordion](http://jsfiddle.net/Mottie/uVN7J/10/) - Resize AnythingSlider height to match accordion height.
 
 ###**Navigation**
 * [Custom, External navigation controls](http://jsfiddle.net/pbbYP/654/)
