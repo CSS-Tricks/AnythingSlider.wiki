@@ -50,6 +50,12 @@ Each slider automatically sets itself as active (keyboard navigation controls it
 
 ```javascript
 $(window).load(function(){
+  $('#slider1').makeActive(); // only works in version 1.6.1+
+});
+```
+
+```javascript
+$(window).load(function(){
   $('.activeSlider').removeClass('activeSlider'); // make sure only one slider is active
   $('.anythingSlider:eq(0)').addClass('activeSlider'); // finds the first slider, then makes it active
 });
