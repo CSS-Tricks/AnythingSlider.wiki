@@ -88,6 +88,34 @@ $('#slider1').anythingSlider({
 });
 ```
 
+Here is a "demo":http://jsfiddle.net/Mottie/wJGv8/4/ of another version provided by "Pubmem":http://pubmem.wordpress.com/ ("source":http://wowmotty.blogspot.com/2010/09/anythingslider.html?showComment=1308497287425#c6760234874839537754)
+
+```javascript
+// *** Vary slideshow time ***
+var slideShowDelay = 10000, // fallback
+  slideTimes = {
+    1 : 1000,
+    2 : 2000,
+    3 : 3000,
+    5 : 5000
+  };
+
+$('#slider1').anythingSlider({
+  startStopped: false,
+  delay: slideTimes[1],
+  onSlideComplete : function(slider){
+    slider.clearTimer(true); // stop slideshow
+    // Change delay time based on saved timings
+    if (slideTimes.hasOwnProperty(slider.currentPage)) {
+      slider.options.delay = slideTimes[slider.currentPage];
+    } else {
+      slider.options.delay = slideShowDelay;
+    }
+    slider.startStop(slider.playing, true); // restart slideshow
+  }
+});
+```
+
 h2. How do I automatically pause HTML5 video when that slide isn't showing?
 
 I set up a "demo here":http://jsfiddle.net/uLpbj/10/. Basically it uses the slide init and complete callbacks to pause or play the video. What it doesn't do is pause the slideshow until the video has completed. That would require some coding changes inside the plugin, which I don't plan on doing any time soon. Here is the code to add:
