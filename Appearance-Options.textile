@@ -13,7 +13,7 @@ h3. Appearance Options
 
 * @expand : false@
  ** When false:
- *** AnythingSlider dimensions are determined by the css by default or the @width@ and @height@ options described above.
+ *** AnythingSlider dimensions are determined by the css by default.
  ** When true:
  *** AnythingSlider will expand to fit inside of its parent element.
  *** This option allows you to apply a percentage width to the parent element for a fluid layout and have the slider resize automatically.
