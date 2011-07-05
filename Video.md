@@ -6,6 +6,7 @@ Wiki: [Home](https://github.com/ProLoser/AnythingSlider/wiki) | [FAQ](https://gi
 3. JW Player
 4. Flow Player
 5. Add a player to the video extension
+6. Controlling HTML5 video without the video extension
 
 ##**Video Options**
 
@@ -60,5 +61,35 @@ $f("vid", "flowplayer-3.2.1.swf", {
 ##**Add a player to the video extension**
 
 * Coming Soon!
+
+##**Controlling HTML5 video without the video extension**
+
+I set up a [demo here](http://jsfiddle.net/Mottie/Cm479/17/). Basically it uses the slide init and complete callbacks to pause or play the video. It will also pause the slideshow while the video is playing. Here is the code to add:
+
+```javascript
+$('#slider').anythingSlider({
+    // pause video when out of view
+    onSlideInit: function(e, slider) {
+        var vid = slider.$lastPage.find('video');
+        if (vid.length && typeof(vid[0].pause) !== 'undefined') {
+            vid[0].pause();
+        }
+    },
+    // continue playing video if already started
+    onSlideComplete: function(slider) {
+        var vid = slider.$currentPage.find('video');
+        if (vid.length && typeof(vid[0].pause) !== 'undefined' && vid[0].paused && vid[0].currentTime > 0 && !vid[0].ended) {
+            vid[0].play();
+        }
+    },
+    // pause slideshow if video is playing
+    isVideoPlaying : function(slider){
+        var vid = slider.$currentPage.find('video');
+        return (vid.length && typeof(vid[0].pause) !== 'undefined' && !vid[0].paused && !vid[0].ended) ? true : false;
+    }
+});
+```
+
+*Note*: the `onSlideComplete` callback is the only callback without an event "e" variable available.
 
 Wiki: [Home](https://github.com/ProLoser/AnythingSlider/wiki) | [FAQ](https://github.com/ProLoser/AnythingSlider/wiki/FAQ) | [Setup](https://github.com/ProLoser/AnythingSlider/wiki/Setup) | [Usage](https://github.com/ProLoser/AnythingSlider/wiki/Usage) ( [Appearance](https://github.com/ProLoser/AnythingSlider/wiki/Appearance-Options) , [Navigation](https://github.com/ProLoser/AnythingSlider/wiki/Navigation-Options) , [Slideshow](https://github.com/ProLoser/AnythingSlider/wiki/Slideshow-Options) , [Callbacks & Events](https://github.com/ProLoser/AnythingSlider/wiki/Callbacks-and-Events) , [Video](https://github.com/ProLoser/AnythingSlider/wiki/Video) , [Interactivity & Misc](https://github.com/ProLoser/AnythingSlider/wiki/Interactivity-and-Miscellaneous-Options) ) [Change](https://github.com/ProLoser/AnythingSlider/wiki/Change-Log) | [Credits](https://github.com/ProLoser/AnythingSlider/wiki/Credits)
