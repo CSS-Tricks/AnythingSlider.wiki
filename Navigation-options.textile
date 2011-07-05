@@ -2,12 +2,46 @@ Wiki: "Home":https://github.com/ProLoser/AnythingSlider/wiki | "FAQ":https://git
 <hr>
 This wiki page will go through each option in detail. Each option includes the default setting:
 
-h3. Navigation Options
+h3. Function & Navigation
+
+**Function**
+
+* @enableArrows : true@
+ ** *New in Version 1.7*.
+ ** When true, the forward and back arrows will work as they should. Clicking on an arrow will change the slideshow position as set by the @changeBy@ value.
+ ** When false, the arrow buttons will be visible, but not clickable. Adjust the CSS as desired to change the hover/active color of the link.
+ ** Added in case you are striving to be an evil genius and you like teasing the monkeys.
+
+* @enableNavigation : true@
+ ** When true, the navigation links will work as they should and clicking on an enabled navigaiton link will stop a running slideshow.
+ ** If false, the navigation links will be visible, but not clickable. Adjust the CSS as desired to change the hover/active color of the link.
+ ** This option was added to allow users to see the navigation links and see which panel the slider is currently on, but not allow the user to click and change the panel.
+
+* @enableStartStop : true@
+ ** *Renamed from @enablePlay@ in Version 1.7*.
+ ** If true, the play/stop link will function normally. Clicking on it will toggle the slideshow on or off.
+ ** If false, the play/stop link will still be visible, but not clickable. Adjust the CSS as desired to change the link behaviour when disabled.
+ ** Added in case you want to have a slider set up to auto play it's contents but disallow user interaction.
+
+* @enableKeyboard : true@
+ ** When this option is true, the active slider (highlighted in color) will change panels when using left and right arrow keys.
+ ** When false, the keyboard is ignored for this slider - this does not apply to all AnythingSliders on a page, only the one with which you set this option.
+ ** This option was added in case you want your AnythingSlider to just play slides without interruption - pressing an arrow key will stop the automatic slideshow.
+
+**Navigation**
 
 * @startPanel : 1@
  ** Set this value to the starting panel shown after the slider has initialized.
  ** This value must be a number (without quotes around it) to work properly.
  ** This value is on a one-based index - the first panel is 1, second is 2, etc.
+ ** If the value is not in the range of the number of panels, it will default to 1.
+
+* @changeBy : 1@
+ ** Set this value to the amount to go forward or backward when changing panels.
+ ** This value is applied to the forward and back arrows as well as the slideshow.
+ ** This value must be a number (without quotes around it) to work properly.
+ ** This value is on a one-based index - the first panel is 1, second is 2, etc.
+ ** Any non-integer values will be rounded down
 
 * @hashTags : true@
  ** This option is a flag that either enables (when true) the script to recognize and add hash tags in the browser URL. If false, the script ignores all hash tags and does not update the browser URL.
@@ -24,41 +58,6 @@ h3. Navigation Options
  ** When the slider is on the first or last panel, the slider will display a &quot;rewind&quot; effect if the @stopAtEnd@ option is false.
  ** When the slider is on the first or last panel and the @stopAtEnd@ option is true, the back and forward arrow keys (respectively) will have a &quot;disabled&quot; class applied - modified in the css.
 
-* @enableKeyboard : true@
- ** When this option is true, the active slider (highlighted in color) will change panels when using left and right arrow keys.
- ** When false, the keyboard is ignored for this slider - this does not apply to all AnythingSliders on a page, only the one with which you set this option.
- ** This option was added in case you want your AnythingSlider to just play slides without interruption - pressing an arrow key will stop the automatic slideshow.
-
-* @buildArrows : true@
- ** When true, the script will add the forward and backward arrow buttons and functionality.
- ** The positioning of these arrows is set in the css.
-
-* @toggleArrows : false@
- ** When true, the navigation arrows will slide out from the center when hovering the mouse over the slider and hide when not hovering.
- ** If false, the navigation arrows will not move. It's false by default because the metallic arrow theme looks odd when sliding out as it appears to wrap the slider.
-
-* @buildNavigation : true@
- ** When true, the script will build a list of links that control each panel. Clicking on the link will change the slider to the appropriately named panel.
- ** If false, no links are added.
- ** While the script builds these navigation links, it checks the @navigationFormatter@ for a function that will name each link. Please see the @navigationFormatter@ section for code examples.
-
-* @enableNavigation : true@
- ** When true, the navigation links will work as they should and clicking on an enabled navigaiton link will stop a running slideshow.
- ** If false, the navigation links will be visible, but not clickable. Adjust the CSS as desired to change the hover/active color of the link.
- ** This option was added to allow users to see the navigation links and see which panel the slider is currently on, but not allow the user to click and change the panel.
-
-* @toggleControls : false@
- ** If false, the control panel (navigation + play/stop button) will remain in place (location set in the CSS).
- ** If true, the control panel will slide into view when the mouse has hovered over the slider, and hide when not hovered.
- ** Also when true, the panel will also slide into view breifly then back out while the slideshow is playing to show which panel is currently being displayed.
-
-* @appendControlsTo : null@
- ** If the script finds an HTML element in place of @null@ (jQuery Object, selector or HTMLNode), it will attach the slider controls to that element.
- ** HTML element examples: <code>$('#controls')</code>, <code>'#controls'</code> or <code>'.sliderControl'</code>.
- ** The slider control panel includes the navigation links and slideshow play/stop link.
- ** Please note that the default CSS will not apply to this external control panel, so you will have to add CSS as desired to style this panel.
- ** The @toggleControls@ will still be applied to this external panel, so adjust the settings as desired.
- 
 * @navigationFormatter : null@
  ** If the script finds a function in place of @null@ it will use this function to determine what text to add to a link.
  ** The function will fit these specifications:
@@ -115,13 +114,5 @@ h3. Navigation Options
   }
  });
 ```
-
-* @forwardText : "&raquo;"@
- ** Text added to the forward arrow button (&raquo;).
- ** This text is not seen in any of the included themes as the text is shifted out of view using a negaitve text-indent and adding a background image of the arrow.
-
-* @backText : "&laquo;"@
- ** Text added to the back arrow button (&laquo;).
- ** This text is not seen in any of the included themes as the text is shifted out of view using a negaitve text-indent and adding a background image of the arrow.
 
 <br><hr>Wiki: "Home":https://github.com/ProLoser/AnythingSlider/wiki | "FAQ":https://github.com/ProLoser/AnythingSlider/wiki/FAQ | "Setup":https://github.com/ProLoser/AnythingSlider/wiki/Setup | "Usage":https://github.com/ProLoser/AnythingSlider/wiki/Usage ( "Appearance":https://github.com/ProLoser/AnythingSlider/wiki/Appearance-Options , "Navigation":https://github.com/ProLoser/AnythingSlider/wiki/Navigation-Options , "Slideshow":https://github.com/ProLoser/AnythingSlider/wiki/Slideshow-Options , "Callbacks & Events":https://github.com/ProLoser/AnythingSlider/wiki/Callbacks-and-Events , "Video":https://github.com/ProLoser/AnythingSlider/wiki/Video , "Interactivity & Misc":https://github.com/ProLoser/AnythingSlider/wiki/Interactivity-and-Miscellaneous-Options ) "Change":https://github.com/ProLoser/AnythingSlider/wiki/Change-Log | "Credits":https://github.com/ProLoser/AnythingSlider/wiki/Credits
