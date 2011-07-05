@@ -2,7 +2,7 @@ Wiki: "Home":https://github.com/ProLoser/AnythingSlider/wiki | "FAQ":https://git
 <hr>
 
 h3. Version 1.7.1
-* Fixed `delay` option being divided by two. Fix for "issue #131":https://github.com/ProLoser/AnythingSlider/issues/131.
+* Fixed @delay@ option being divided by two. Fix for "issue #131":https://github.com/ProLoser/AnythingSlider/issues/131.
 
 h3. Version 1.7
 
