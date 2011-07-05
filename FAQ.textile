@@ -5,7 +5,6 @@ Wiki: "Home":https://github.com/ProLoser/AnythingSlider/wiki | "FAQ":https://git
 # How do I prevent image flickering on page initialization?
 # I have multiple sliders, how do I make sure a specific one is active?
 # How do I make one slide last longer during the slideshow?
-# How do I automatically pause HTML5 video when that slide isn’t showing?
 # How do I get the slider to play through my slides, then return to the first one and stop?
 # AnythingSlider is starting from the last panel instead of the first. How do I fix it?
 
@@ -115,36 +114,6 @@ $('#slider').anythingSlider({
   }
 });
 ```
-
-h2. How do I automatically pause HTML5 video when that slide isn't showing?
-
-I set up a "demo here":http://jsfiddle.net/Mottie/Cm479/17/. Basically it uses the slide init and complete callbacks to pause or play the video. What it doesn't do is pause the slideshow until the video has completed. That would require some coding changes inside the plugin, which I don't plan on doing any time soon. Here is the code to add:
-
-```javascript
-$('#slider').anythingSlider({
-    // pause video when out of view
-    onSlideInit: function(e, slider) {
-        var vid = slider.$lastPage.find('video');
-        if (vid.length && typeof(vid[0].pause) !== 'undefined') {
-            vid[0].pause();
-        }
-    },
-    // continue playing video if already started
-    onSlideComplete: function(slider) {
-        var vid = slider.$currentPage.find('video');
-        if (vid.length && typeof(vid[0].pause) !== 'undefined' && vid[0].paused && vid[0].currentTime > 0 && !vid[0].ended) {
-            vid[0].play();
-        }
-    },
-    // pause slideshow if video is playing
-    isVideoPlaying : function(slider){
-        var vid = slider.$currentPage.find('video');
-        return (vid.length && typeof(vid[0].pause) !== 'undefined' && !vid[0].paused && !vid[0].ended) ? true : false;
-    }
-});
-```
-
-*Note: the <code>onSlideComplete</code> callback is the only callback without an event "e" variable available.
 
 h2. How do I get the slider to play through my slides, then return to the first one and stop?
 
