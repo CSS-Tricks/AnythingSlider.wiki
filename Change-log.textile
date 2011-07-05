@@ -1,6 +1,36 @@
 Wiki: "Home":https://github.com/ProLoser/AnythingSlider/wiki | "FAQ":https://github.com/ProLoser/AnythingSlider/wiki/FAQ | "Setup":https://github.com/ProLoser/AnythingSlider/wiki/Setup | "Usage":https://github.com/ProLoser/AnythingSlider/wiki/Usage ( "Appearance":https://github.com/ProLoser/AnythingSlider/wiki/Appearance-Options , "Navigation":https://github.com/ProLoser/AnythingSlider/wiki/Navigation-Options , "Slideshow":https://github.com/ProLoser/AnythingSlider/wiki/Slideshow-Options , "Callbacks & Events":https://github.com/ProLoser/AnythingSlider/wiki/Callbacks-and-Events , "Video":https://github.com/ProLoser/AnythingSlider/wiki/Video , "Interactivity & Misc":https://github.com/ProLoser/AnythingSlider/wiki/Interactivity-and-Miscellaneous-Options ) "Change":https://github.com/ProLoser/AnythingSlider/wiki/Change-Log | "Credits":https://github.com/ProLoser/AnythingSlider/wiki/Credits
 <hr>
 
+h3. Version 1.7
+
+* Removed @width@ and @height@ options. These are now set in the css. Enhancement suggested in "issue #125":https://github.com/ProLoser/AnythingSlider/issues/125.
+* Removed @maxOverallWidth@ option.
+** This option was in place to ensure that the slider did not exceed Opera's 32766 pixel maximum width restriction.
+** Added @.anythingBase { max-width: 32766px; }@ to the css.
+* Removed @clickArrows@ and replaced it with @clickForwardArrow@ &amp; @clickBackArrow@ to allow for jQuery Mobile users to add "swipeLeft" &amp; "swipeRight".
+* Changed @autoPlay@:
+** Split @autoPlay@ functionality, so that setting the new @buildStartStop@ option to @true@ will now build the start stop button.
+** Now, when @autoPlay@ is @true@, the slideshow will now start automatically. Default set to @false@.
+* Added @appendFowardTo@ &amp; @appendBackTo@ to indicate where to append the forward &amp; back arrows. Enhancement suggested by "issue #129":https://github.com/ProLoser/AnythingSlider/issues/129.
+* Added @appendNavigationTo@ &amp; @appendStartStopTo@ to indicate where to append the navigation tabs &amp; start-stop button.
+* Added @enableArrows@ option. When false, the arrows are visible, but not clickable.
+* Added @enableStartStop@ option. When false, the start-stop button is visible, but not clickable.
+* Added @autoPlayDelayed@ option. When @true@ clicking to start the slide show will not immediately advance the slider. Enhancement suggested in "issue #125":https://github.com/ProLoser/AnythingSlider/issues/125.
+* Fixed @autoPlayLocked@ true from starting the slideshow if the slideshow button is off (@buildStartStop@). Fix for "issue #126":https://github.com/ProLoser/AnythingSlider/issues/126.
+* Fixed Fx extension not completing the FX out animation when @animationTime@ option is a very small number. Fix for "issue #130":https://github.com/ProLoser/AnythingSlider/issues/130.
+* Fixed running slideshow from making the slider active. It will still active when the user interacts with the slider.
+* Fixed video source tags - removed unnecessary closing slash.
+* Fixed a bug where multiple "activePage" classes were applied.
+
+h3. Version 1.6.2
+
+* Fixed broken callbacks. Introduced in version 1.6.1 - Oops!
+
+h3. Version 1.6.1
+
+* Added @changeBy@ which sets how many panels to go forward or back by when the slideshow is active or when using the navigation arrows.
+* Rewrote the code that brings a focused link into view. This new code should be less problematic.
+
 h3. Version 1.6
 
 * Added the Video extension
