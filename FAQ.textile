@@ -13,7 +13,7 @@ h2. How do I prevent image flickering on page initialization?
 
 This "flickering" is called the Flash Of Unstyled Content (or FOUC) and is common when css/js is kicking in during the initial page load of some websites. There are two methods you can use to prevent this:
 
-h3. *Method 1* ("Demo":http://jsfiddle.net/Mottie/pbbYP/464/)
+h3. *Method 1* ("Demo":http://jsfiddle.net/Mottie/Cm479/13/)
 
 bq. Set the width, height and overflow of the UL in the css. The width and height should match the initial slider width and height. Best for those with javascript disabled. Here is an example, adjust the css width and height to match your dimensions:
 CSS
@@ -28,7 +28,7 @@ HTML
 </ul>
 ```
 
-h3. *Method 2* ("Demo":http://jsfiddle.net/Mottie/pbbYP/464/)
+h3. *Method 2* ("Demo":http://jsfiddle.net/Mottie/Cm479/14/)
 
 bq. Hide all but the first slide. AnythingSlider will automatically show the other slides because each LI gets the "panel" class which has "display: block". This is not an optimal solution for those with javascript disabled. Here is an example:
 CSS
@@ -50,7 +50,7 @@ Each slider automatically sets itself as active (keyboard navigation controls it
 
 ```javascript
 $(window).load(function(){
-  $('#slider1').makeActive(); // only works in version 1.6.1+
+  $('#slider').data('AnythingSlider').makeActive(); // only works in version 1.6.1+
 });
 ```
 
@@ -64,7 +64,7 @@ $(window).load(function(){
 
 h2. How do I make one slide last longer during the slideshow?
 
-Here is a "demo":http://jsfiddle.net/Mottie/uLpbj/19/. This code sets a "base" slideshow delay time, then adds additional time for the specific slides you choose in the "slideTimes" object. I used a very short slideshow time to make the differences more obvious.
+Here is a "demo":http://jsfiddle.net/Mottie/Cm479/15/. This code sets a "base" slideshow delay time, then adds additional time for the specific slides you choose in the "slideTimes" object. I used a very short slideshow time to make the differences more obvious.
 
 ```javascript
 // *** Vary slideshow time ***
@@ -74,7 +74,7 @@ var baseSlideShowTime = 500, // time in milliseconds
       5 : 500   // slide 5 = baseSlideShowTime + 1/2 second
     };
 
-$('#slider1').anythingSlider({
+$('#slider').anythingSlider({
   delay: baseSlideShowTime,
   onSlideComplete : function(slider){
     // make current slide last longer in the slideshow
@@ -88,7 +88,7 @@ $('#slider1').anythingSlider({
 });
 ```
 
-Here is a "demo":http://jsfiddle.net/Mottie/wJGv8/4/ of another version provided by "Pubmem":http://pubmem.wordpress.com/ ("source":http://wowmotty.blogspot.com/2010/09/anythingslider.html?showComment=1308497287425#c6760234874839537754)
+Here is a "demo":http://jsfiddle.net/Mottie/Cm479/16/ of another version provided by "Pubmem":http://pubmem.wordpress.com/ ("source":http://wowmotty.blogspot.com/2010/09/anythingslider.html?showComment=1308497287425#c6760234874839537754)
 
 ```javascript
 // *** Vary slideshow time ***
@@ -100,8 +100,8 @@ var slideShowDelay = 10000, // fallback
     5 : 5000
   };
 
-$('#slider1').anythingSlider({
-  startStopped: false,
+$('#slider').anythingSlider({
+  autoPlay : true,
   delay: slideTimes[1],
   onSlideComplete : function(slider){
     slider.clearTimer(true); // stop slideshow
@@ -118,24 +118,29 @@ $('#slider1').anythingSlider({
 
 h2. How do I automatically pause HTML5 video when that slide isn't showing?
 
-I set up a "demo here":http://jsfiddle.net/uLpbj/10/. Basically it uses the slide init and complete callbacks to pause or play the video. What it doesn't do is pause the slideshow until the video has completed. That would require some coding changes inside the plugin, which I don't plan on doing any time soon. Here is the code to add:
+I set up a "demo here":http://jsfiddle.net/Mottie/Cm479/17/. Basically it uses the slide init and complete callbacks to pause or play the video. What it doesn't do is pause the slideshow until the video has completed. That would require some coding changes inside the plugin, which I don't plan on doing any time soon. Here is the code to add:
 
 ```javascript
-$('#slider1').anythingSlider({
-  onSlideInit: function(e, slider) {
-    var vid = slider.$lastPage.find('video');
-    if (vid.length) {
-      vid[0].pause();
+$('#slider').anythingSlider({
+    // pause video when out of view
+    onSlideInit: function(e, slider) {
+        var vid = slider.$lastPage.find('video');
+        if (vid.length && typeof(vid[0].pause) !== 'undefined') {
+            vid[0].pause();
+        }
+    },
+    // continue playing video if already started
+    onSlideComplete: function(slider) {
+        var vid = slider.$currentPage.find('video');
+        if (vid.length && typeof(vid[0].pause) !== 'undefined' && vid[0].paused && vid[0].currentTime > 0 && !vid[0].ended) {
+            vid[0].play();
+        }
+    },
+    // pause slideshow if video is playing
+    isVideoPlaying : function(slider){
+        var vid = slider.$currentPage.find('video');
+        return (vid.length && typeof(vid[0].pause) !== 'undefined' && !vid[0].paused && !vid[0].ended) ? true : false;
     }
-  },
-  onSlideComplete: function(slider) {
-    var vid = slider.$currentPage.find('video');
-    if (vid.length) {
-      if (vid[0].paused && !vid[0].ended) {
-        vid[0].play();
-      }
-    }
-  }
 });
 ```
 
@@ -146,8 +151,7 @@ h2. How do I get the slider to play through my slides, then return to the first 
 You'll need the AnythingSlider version 1.5.10 or newer to get this to work because of a bug in older versions. Include the following options when initializing the script 
 
 ```javascript
-$('#slider1').anythingSlider({
-  width      : 800,   // Override the default CSS width
+$('#slider').anythingSlider({
   stopAtEnd  : true,  // If true & the slideshow is active, the slideshow will stop on the last page.
   onShowStop : function(e, slider){
     setTimeout(function(){
