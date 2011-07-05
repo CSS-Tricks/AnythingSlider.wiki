@@ -2,25 +2,25 @@ Wiki: "Home":https://github.com/ProLoser/AnythingSlider/wiki | "FAQ":https://git
 <hr>
 This wiki page will go through each option in detail. Each option includes the default setting:
 
-h3. Slideshow options
+h3. Slideshow & Time options
 
-* @enablePlay : true@
- ** If true, the play/stop link will function normally. Clicking on it will toggle the slideshow on or off.
- ** If false, the play/stop link will still be visible, but not clickable. Adjust the CSS as desired to change the link behaviour when disabled.
- ** Added in case you want to have a slider set up to auto play it's contents but disallow user interaction.
+**Slideshow**
 
-* @autoPlay : true@
- ** If true, the slideshow play/stop link will be added allowing user interaction to start or stop a slideshow.
- ** If false, the slideshow functionality will not be available as it is not added to the slider.
+* @autoPlay : false@
+ ** *Changed function & default to @false@ in Version 1.7*.
+ ** If true, the slideshow will immediately begin playing after AnythingSlider has completed initialization.
+ ** If false, the slideshow will not start automatically.
+ ** Before version 1.7, this option had @buildStartStop@ functionality included; which builds the slideshow start-stop link.
 
 * @autoPlayLocked : false@
  ** If true, the slideshow will continue playing even if the user clicks on a forward/back arrow or selects a panel with the navigation. The start/stop button will still stop the slideshow.
  ** If false, the slideshow will stop when the user interacts with slider.
+ ** If @autoPlay@ is @false@ this option will be set as @false@.
 
-* @startStopped : false@
- ** This option only works if @autoPlay@ is set to true.
- ** If false, the slider will initialize with the slideshow stopped.
- ** If true, the slider will initialize with the slideshow playing.
+* @autoPlayDelayed : false@
+ ** *New in Version 1.7*.
+ ** If true, when the user clicks the start-stop link, the slideshow will wait the defined @delay@ time before starting the slideshow
+ ** If false, when the user clicks the start-stop link to start a slideshow, the slider will immediately advance to the next slide.
 
 * @pauseOnHover : true@
  ** If true, moving the mouse over the slider will pause the slideshow. Once the mouse is moved away from the slider, the slideshow will resume.
@@ -34,15 +34,7 @@ h3. Slideshow options
  ** If false, a slideshow will play through the slides from left-to-right.
  ** If true, a slideshow will play though the slides in a right-to-left direction.
 
-* @startText : "Start"@
- ** This option contains the play/stop link's text while it is stopped.
- ** This text is only seen in the default theme. In the other available themes, this text is hidden using a negative text-indent.
- ** The link text is replaced by the value of @stopText@ when the slideshow is active.
-
-* @stopText : "Stop"@
- ** This option contains the play/stop link's text while it is playing.
- ** This text is only seen in the default theme. In the other available themes, this text is hidden using a negative text-indent.
- ** The link text is replaced by the value of @startText@ when the slideshow is stopped.
+**Times**
 
 * @delay : 3000@
  ** This is the time in milliseconds (3000 = 3 seconds) between slideshow transitions while the slideshow is active (i.e. the slideshow changes every 3 seconds).
@@ -56,8 +48,15 @@ h3. Slideshow options
  ** This is the time im milliseconds (600 = .6 seconds) that it takes for the slider to move from one slide to another.
  ** This value must be a number and reasonably fast to make the sliding animation visible.
 
-* @easing : "swing"@
- ** This value determines how the panel is brought into view.
- ** Any value other than "linear" or "swing" requires the jquery easing plugin to be loaded.
+***
+
+**Deprecated**
+
+* @startStopped : false@
+ ** This option was removed in version 1.7. @autoPlay@ was modified to replace this option.
+ ** This option only works if @autoPlay@ is set to true.
+ ** If false, the slider will initialize with the slideshow stopped.
+ ** If true, the slider will initialize with the slideshow playing.
+
 
 <br><hr>Wiki: "Home":https://github.com/ProLoser/AnythingSlider/wiki | "FAQ":https://github.com/ProLoser/AnythingSlider/wiki/FAQ | "Setup":https://github.com/ProLoser/AnythingSlider/wiki/Setup | "Usage":https://github.com/ProLoser/AnythingSlider/wiki/Usage ( "Appearance":https://github.com/ProLoser/AnythingSlider/wiki/Appearance-Options , "Navigation":https://github.com/ProLoser/AnythingSlider/wiki/Navigation-Options , "Slideshow":https://github.com/ProLoser/AnythingSlider/wiki/Slideshow-Options , "Callbacks & Events":https://github.com/ProLoser/AnythingSlider/wiki/Callbacks-and-Events , "Video":https://github.com/ProLoser/AnythingSlider/wiki/Video , "Interactivity & Misc":https://github.com/ProLoser/AnythingSlider/wiki/Interactivity-and-Miscellaneous-Options ) "Change":https://github.com/ProLoser/AnythingSlider/wiki/Change-Log | "Credits":https://github.com/ProLoser/AnythingSlider/wiki/Credits
