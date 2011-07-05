@@ -23,21 +23,21 @@ This new AnythingSlider is an attempt at bringing together the functionality of 
 * [FX extension](http://proloser.github.com/AnythingSlider/demos.html) (Special FX)
 
 ###**Appearance**
-* [External Captions](http://jsfiddle.net/Mottie/pbbYP/343/)
-* [Fade Transition](http://jsfiddle.net/Mottie/JMgeC/369/) (using FX extension, see the [post](http://css-tricks.com/forums/discussion/5071/anything-slider-help-change-animation-to-fade/) asking about it)
-* [Multiple slides](http://jsfiddle.net/Mottie/S8Je5/1/)
+* [External Captions](http://jsfiddle.net/Mottie/Cm479/1/)
+* [Fade Transition](http://jsfiddle.net/Mottie/Cm479/2/) (using FX extension, see the [post](http://css-tricks.com/forums/discussion/5071/anything-slider-help-change-animation-to-fade/) asking about it)
+* [Multiple slides](http://jsfiddle.net/Mottie/Cm479/3/)
 
 ###**Functionality**
-* [Activate/Deactive](http://jsfiddle.net/Mottie/JMgeC/346/) (see [issue #85](https://github.com/ProLoser/AnythingSlider/issues/85))
-* [Add Mobile Swipe](http://jsfiddle.net/Mottie/pbbYP/360/) (Not tested: Include [jQuery Mobile](http://jquerymobile.com/ for swipe support)).
-* [Lazy Image Loading](http://jsfiddle.net/Mottie/pbbYP/1727/) - Images in the cloned panels are allowed to load, but the other out-of-view images aren't loaded until the panel comes into view.
-* [Resizable Accordion](http://jsfiddle.net/Mottie/uVN7J/10/) - Resize AnythingSlider height to match accordion height.
+* [Activate/Deactive](http://jsfiddle.net/Mottie/Cm479/4/) (see [issue #85](https://github.com/ProLoser/AnythingSlider/issues/85))
+* [Add Mobile Swipe](http://jsfiddle.net/Mottie/Cm479/5/) (Not tested: Include [jQuery Mobile](http://jquerymobile.com/ for swipe support)).
+* [Lazy Image Loading](http://jsfiddle.net/Mottie/Cm479/6/) - Images in the cloned panels are allowed to load, but the other out-of-view images aren't loaded until the panel comes into view.
+* [Resizable Accordion](http://jsfiddle.net/Mottie/Cm479/7/) - Resize AnythingSlider height to match accordion height.
 
 ###**Navigation**
-* [Custom, External navigation controls](http://jsfiddle.net/pbbYP/654/)
-* [Moving navigation controls](http://jsfiddle.net/Mottie/pbbYP/73/) using the "appendControlsTo" option
-* [Add Prev & Next buttons](http://jsfiddle.net/Mottie/pbbYP/417/) with the navigation controls
-* Greyscale thumbnails, using [css](http://jsfiddle.net/Mottie/JMgeC/412/) or the "slideComplete" [callback](http://jsfiddle.net/Mottie/JMgeC/424/) (see [issue #86](https://github.com/ProLoser/AnythingSlider/issues/86))
+* [Custom, External navigation controls](http://jsfiddle.net/Mottie/Cm479/8/)
+* [Moving navigation controls](http://jsfiddle.net/Mottie/Cm479/9/) using the "appendControlsTo" option
+* [Add Prev & Next buttons](http://jsfiddle.net/Mottie/Cm479/10/) with the navigation controls
+* Greyscale thumbnails, using [css](http://jsfiddle.net/Mottie/Cm479/11/) or the "slideComplete" [callback](http://jsfiddle.net/Mottie/Cm479/12/) (see [issue #86](https://github.com/ProLoser/AnythingSlider/issues/86))
 
 ##**Features**
 
