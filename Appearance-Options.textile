@@ -1,21 +1,15 @@
 Wiki: "Home":https://github.com/ProLoser/AnythingSlider/wiki | "FAQ":https://github.com/ProLoser/AnythingSlider/wiki/FAQ | "Setup":https://github.com/ProLoser/AnythingSlider/wiki/Setup | "Usage":https://github.com/ProLoser/AnythingSlider/wiki/Usage ( "Appearance":https://github.com/ProLoser/AnythingSlider/wiki/Appearance-Options , "Navigation":https://github.com/ProLoser/AnythingSlider/wiki/Navigation-Options , "Slideshow":https://github.com/ProLoser/AnythingSlider/wiki/Slideshow-Options , "Callbacks & Events":https://github.com/ProLoser/AnythingSlider/wiki/Callbacks-and-Events , "Video":https://github.com/ProLoser/AnythingSlider/wiki/Video , "Interactivity & Misc":https://github.com/ProLoser/AnythingSlider/wiki/Interactivity-and-Miscellaneous-Options ) "Change":https://github.com/ProLoser/AnythingSlider/wiki/Change-Log | "Credits":https://github.com/ProLoser/AnythingSlider/wiki/Credits
 <hr>
-This wiki page will go through each option in detail. Each option includes the default setting:
 
 h3. Appearance Options
 
-* @width : null@
- ** When set to @null@, AnythingSlider assumes you want to keep the width of the slider as set in the CSS ( e.g. in the anythingslider.css file you will see @div.anythingSlider { width: 700px }@ ).
- ** If any value is added to this option, it will override the default CSS width.
- ** When adding a value to this option, use a number @700@ or include pixels @700px@. The script is not set up to work with percentages.
- ** Note the width-to-height ratio is kept around 16:9 (wide screen aspect ratio) for the demo's pictures, but you can use any ratio you desire.
+**General**
 
-
-* @height : null@
- ** When set to @null@, AnythingSlider assumes you want to keep the height of the slider as set in the CSS ( e.g. in the anythingslider.css file you will see @div.anythingSlider { height: 390px }@ ).
- ** If any value is added to this option, it will override the default CSS height.
- ** When adding a value to this option, use a number @390@ or include pixels @390px@. The script is not set up to work with percentages.
- ** Note the width-to-height ratio is kept around 16:9 (wide screen aspect ratio) for the demo's pictures, but you can use any ratio you desire.
+* @theme : 'default'@
+ ** Modify this option with the desired theme name. Use one of the included themes or make your own.
+ ** The theme name should not include any spaces and should match the class name used in the theme css file.
+ ** For example, to use the "theme-metallic.css" theme, change this option to "metallic".
+ ** If you examine a theme css file, you will see that every reference to an anythingSlider class includes the theme name (e.g. the "metallic" theme targets the anythingSlider wrapper like this: "div.anythingSlider-metallic"), which is why it is important that the theme name does not include spaces.
 
 * @expand : false@
  ** When false:
@@ -48,6 +42,95 @@ h3. Appearance Options
  ** Updated the playground with this option. Check it this "demo":http://jsfiddle.net/Mottie/S8Je5/1/ with two slides showing!
  ** Thanks to "caseybecking":https://github.com/caseybecking for the idea. And a ton more thanks to "Poebel":https://github.com/poebel for sharing the code to do this.
 
+* @easing : "swing"@
+ ** This value determines how the panel is brought into view.
+ ** Any value other than "linear" or "swing" requires the jquery easing plugin to be loaded.
+
+**Build Compenents**
+
+* @buildArrows : true@
+ ** When true, the script will add the forward and backward arrow buttons and functionality.
+ ** The positioning of these arrows is set in the css.
+
+* @buildNavigation : true@
+ ** When true, the script will build a list of links that control each panel. Clicking on the link will change the slider to the appropriately named panel.
+ ** If false, no links are added.
+ ** While the script builds these navigation links, it checks the @navigationFormatter@ for a function that will name each link. Please see the @navigationFormatter@ section for code examples.
+
+* @buildStartStop: true@
+ ** *New in Version 1.7*.
+ ** When true, the script will build the start-stop button used to control the slideshow. 
+ ** If false, no start-stop button is created and the slideshow functionality is disabled.
+ ** This was originally combined with the @autoPlay@ option.
+
+**Appending Components**
+
+* @appendForwardTo: null@
+ ** *New in Version 1.7*.
+ ** If the script finds an HTML element in place of @null@ (jQuery Object, selector or HTMLNode), it will attach the forward arrow link to that element.
+ ** HTML element examples: <code>$('#forward')</code> or <code>'#forward'</code>.
+ ** Please note that the default CSS will not apply to this external arrow, so you will have to add CSS as desired to style this panel.
+ ** The @toggleArrows@ will still be applied to this link, so adjust the settings as desired.
+
+* @appendBackTo: null@
+ ** *New in Version 1.7*.
+ ** If the script finds an HTML element in place of @null@ (jQuery Object, selector or HTMLNode), it will attach the forward arrow link to that element.
+ ** HTML element examples: <code>$('#back')</code> or <code>'#back'</code>.
+ ** Please note that the default CSS will not apply to this external arrow, so you will have to add CSS as desired to style this panel.
+ ** The @toggleArrows@ will still be applied to this link, so adjust the settings as desired.
+
+* @appendControlsTo : null@
+ ** If the script finds an HTML element in place of @null@ (jQuery Object, selector or HTMLNode), it will attach the slider controls to that element.
+ ** HTML element examples: <code>$('#controls')</code>, <code>'#controls'</code> or <code>'.sliderControl'</code>.
+ ** The slider control panel includes the navigation links and slideshow play/stop link.
+ ** Please note that the default CSS will not apply to this external control panel, so you will have to add CSS as desired to style this panel.
+ ** The @toggleControls@ will still be applied to this external panel, so adjust the settings as desired.
+
+* @appendNavigationTo : null@
+ ** *New in Version 1.7*.
+ ** If the script finds an HTML element in place of @null@ (jQuery Object, selector or HTMLNode), it will attach the navigation links to that element.
+ ** HTML element examples: <code>$('#nav')</code>, <code>'#nav'</code> or <code>'.nav'</code>.
+ ** Please note that the default CSS will not apply to this external control panel, so you will have to add CSS as desired to style this panel.
+ ** The @toggleControls@ will not be applied to these links.
+
+* @appendStartStopTo : null@
+ ** *New in Version 1.7*.
+ ** If the script finds an HTML element in place of @null@ (jQuery Object, selector or HTMLNode), it will attach the slideshow start-stop link to that element.
+ ** HTML element examples: <code>$('#play')</code>, <code>'#play'</code> or <code>'.play'</code>.
+ ** Please note that the default CSS will not apply to this external control panel, so you will have to add CSS as desired to style this panel.
+ ** The @toggleControls@ will not be applied to this link.
+
+**Toggle Controls**
+
+* @toggleArrows : false@
+ ** When true, the navigation arrows will slide out from the center when hovering the mouse over the slider and hide when not hovering.
+ ** If false, the navigation arrows will not move. It's false by default because the metallic arrow theme looks odd when sliding out as it appears to wrap the slider.
+
+* @toggleControls : false@
+ ** If false, the control panel (navigation + play/stop button) will remain in place (location set in the CSS).
+ ** If true, the control panel will slide into view when the mouse has hovered over the slider, and hide when not hovered.
+ ** Also when true, the panel will also slide into view breifly then back out while the slideshow is playing to show which panel is currently being displayed.
+
+**Control Text**
+
+* @startText : "Start"@
+ ** This option contains the play/stop link's text while it is stopped.
+ ** This text is only seen in the default theme. In the other available themes, this text is hidden using a negative text-indent.
+ ** The link text is replaced by the value of @stopText@ when the slideshow is active.
+
+* @stopText : "Stop"@
+ ** This option contains the play/stop link's text while it is playing.
+ ** This text is only seen in the default theme. In the other available themes, this text is hidden using a negative text-indent.
+ ** The link text is replaced by the value of @startText@ when the slideshow is stopped.
+
+* @forwardText : "&raquo;"@
+ ** Text added to the forward arrow button (&raquo;).
+ ** This text is not seen in any of the included themes as the text is shifted out of view using a negaitve text-indent and adding a background image of the arrow.
+
+* @backText : "&laquo;"@
+ ** Text added to the back arrow button (&laquo;).
+ ** This text is not seen in any of the included themes as the text is shifted out of view using a negaitve text-indent and adding a background image of the arrow.
+
 * @tooltipClass : 'tooltip'@
  ** Navigation links in the default theme have text within them. The @navigationFormatter@ can be used to vary this text.
  ** If you use any of the other available themes, this text becomes hidden using a negative text indent (@text-indent: -9999px@).
@@ -55,10 +138,22 @@ h3. Appearance Options
  ** If you have a tooltip plugin that targets this class, a styled tooltip will appear instead of the default browser tooltip.
  ** This tooltip class will also be applied to the start/stop button.
 
-* @theme : 'default'@
- ** Modify this option with the desired theme name. Use one of the included themes or make your own.
- ** The theme name should not include any spaces and should match the class name used in the theme css file.
- ** For example, to use the "theme-metallic.css" theme, change this option to "metallic".
- ** If you examine a theme css file, you will see that every reference to an anythingSlider class includes the theme name (e.g. the "metallic" theme targets the anythingSlider wrapper like this: "div.anythingSlider-metallic"), which is why it is important that the theme name does not include spaces.
+***
+
+**Deprecated**
+
+* @width : null@
+ ** *Removed in Version 1.7 - Width set in the CSS*.
+ ** When set to @null@, AnythingSlider assumes you want to keep the width of the slider as set in the CSS ( e.g. in the anythingslider.css file you will see @div.anythingSlider { width: 700px }@ ).
+ ** If any value is added to this option, it will override the default CSS width.
+ ** When adding a value to this option, use a number @700@ or include pixels @700px@. The script is not set up to work with percentages.
+ ** Note the width-to-height ratio is kept around 16:9 (wide screen aspect ratio) for the demo's pictures, but you can use any ratio you desire.
+
+* @height : null@
+ ** *Removed in Version 1.7 - Height set in the CSS*.
+ ** When set to @null@, AnythingSlider assumes you want to keep the height of the slider as set in the CSS ( e.g. in the anythingslider.css file you will see @div.anythingSlider { height: 390px }@ ).
+ ** If any value is added to this option, it will override the default CSS height.
+ ** When adding a value to this option, use a number @390@ or include pixels @390px@. The script is not set up to work with percentages.
+ ** Note the width-to-height ratio is kept around 16:9 (wide screen aspect ratio) for the demo's pictures, but you can use any ratio you desire.
 
 <br><hr>Wiki: "Home":https://github.com/ProLoser/AnythingSlider/wiki | "FAQ":https://github.com/ProLoser/AnythingSlider/wiki/FAQ | "Setup":https://github.com/ProLoser/AnythingSlider/wiki/Setup | "Usage":https://github.com/ProLoser/AnythingSlider/wiki/Usage ( "Appearance":https://github.com/ProLoser/AnythingSlider/wiki/Appearance-Options , "Navigation":https://github.com/ProLoser/AnythingSlider/wiki/Navigation-Options , "Slideshow":https://github.com/ProLoser/AnythingSlider/wiki/Slideshow-Options , "Callbacks & Events":https://github.com/ProLoser/AnythingSlider/wiki/Callbacks-and-Events , "Video":https://github.com/ProLoser/AnythingSlider/wiki/Video , "Interactivity & Misc":https://github.com/ProLoser/AnythingSlider/wiki/Interactivity-and-Miscellaneous-Options ) "Change":https://github.com/ProLoser/AnythingSlider/wiki/Change-Log | "Credits":https://github.com/ProLoser/AnythingSlider/wiki/Credits
