@@ -13,7 +13,8 @@ h3. Main Contributors:
 h3. Other contributors (github):
 * "armitage":https://github.com/armitage
 * "betzster":https://github.com/betzster
-* Jason Herbert
+* "helmer":https://github.com/helmer
+* Herbert, Jason
 * "kalasoft":https://github.com/kalasoft
 * "mediaupstream":https://github.com/mediaupstream
 * "midu":https://github.com/midu
