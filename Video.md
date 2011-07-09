@@ -39,7 +39,97 @@ By default, the video extension works with HTML5, Vimeo and YouTube videos but p
 
 ##**JW Player**
 
-* Coming Soon!
+I set up a [demo here](http://jsfiddle.net/Cm479/265/) showing you how to control a JW Player video. The code will use the slide init and complete callbacks to pause or play the video. It will also pause the slideshow while the video is playing.
+
+But first, you need to add the video containers to the slider
+
+```html
+<ul id="slider">
+  <li><div id="container1"></div></li>
+  <li><div id="container2"></div></li>  
+</ul>
+```
+
+Then define the flash player, a list of videos you want to add and set up the videos. You could also add the videos using SWFObject ([docs](http://www.longtailvideo.com/support/jw-player/jw-player-for-flash-v5/12540/javascript-api-reference#GettingStarted)), but this example still needs the list of videos (at least the container IDs in an array):
+
+```javascript
+// Make a list of videos first
+// ***********************
+// ** please use your own copy of JW Player and not the one listed below **
+var flashplayer = "http://player.longtailvideo.com/player.swf",
+    videos = [];
+
+// add videos as follows: videos.push([ id, file, image, height, width ]);
+videos.push([
+  "container1",
+  "http://content.bitsontherun.com/videos/nPripu9l-60830.mp4",
+  "http://content.bitsontherun.com/thumbs/nPripu9l-480.jpg",
+  300,
+  200
+]);
+
+// using the same video for demo purposes ( because I'm lazy :P )
+videos.push([
+  "container2",
+  "http://content.bitsontherun.com/videos/nPripu9l-60830.mp4",
+  "http://content.bitsontherun.com/thumbs/nPripu9l-480.jpg",
+  300,
+  200
+]);
+
+// Set up players
+$.each(videos, function(i, v) {
+  jwplayer(v[0]).setup({
+    file: v[1],
+    flashplayer: flashplayer,
+    image: v[2],
+    height: v[3],
+    width: v[4]
+  });
+});
+```
+
+Finally, we can set up AnythingSlider using this code:
+
+```javascript
+// Set up AnythingSlider
+$('#slider').anythingSlider({
+  // pause all videos when changing slides
+  onSlideInit: function(e, slider) {
+    if (jwplayer) {
+      $.each(videos, function(i) {
+        jwplayer(i).pause(true);
+      });
+    }
+  },
+  // Only play a paused video when a slide comes into view
+  onSlideComplete: function(slider) {
+    if (jwplayer) {
+      $.each(videos, function(i, v) {
+        // find ID in panel - if there are two videos in the same panel, both will start playing!
+        if (slider.$currentPage.find('#' + v[0]).length && jwplayer(v[0]).getState() === 'PAUSED') {
+          jwplayer(v[0]).play();
+        }
+      });
+    }
+  },
+  // *********** Video ***********
+  // this DOES NOTHING because JW player is set up outside of AnythingSlider, use SWFObject if you need to
+  addWmodeToObject: "opaque",
+  // return true if video is playing or false if not
+  isVideoPlaying: function(slider) {
+    if (jwplayer) {
+      // jwplayer object is wrapped in #{id}_wrapper
+      var vid = slider.$currentPage.find('[id$=_wrapper]'),
+      jwid = (vid.length) ? vid.attr('id').replace(/_wrapper/, '') : '';
+      if (vid.find('#' + jwid).length && jwplayer(jwid).getState() === 'PLAYING') {
+        return true;
+      }
+    }
+    return false;
+  }
+});
+```
 
 ##**Flow Player**
 
