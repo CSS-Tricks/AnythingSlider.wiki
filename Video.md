@@ -41,7 +41,13 @@ By default, the video extension works with HTML5, Vimeo and YouTube videos but p
 
 I set up a [demo here](http://jsfiddle.net/Cm479/265/) showing you how to control a JW Player video. The code will use the slide init and complete callbacks to pause or play the video. It will also pause the slideshow while the video is playing.
 
-But first, you need to add the video containers to the slider
+But first, make sure you load in the jwplayer javascript in the head of your document and have a copy of the player.swf on your site - [download both from here](http://www.longtailvideo.com/players/jw-flv-player/).
+
+```html
+<script src="jwplayer/jwplayer.js"></script>
+```
+
+Now set up the video containers in the slider
 
 ```html
 <ul id="slider">
@@ -50,13 +56,12 @@ But first, you need to add the video containers to the slider
 </ul>
 ```
 
-Then define the flash player, a list of videos you want to add and set up the videos. You could also add the videos using SWFObject ([docs](http://www.longtailvideo.com/support/jw-player/jw-player-for-flash-v5/12540/javascript-api-reference#GettingStarted)), but this example still needs the list of videos (at least the container IDs in an array):
+Then define the flash player url, a list of videos you want to add and set them up. You could also add the videos using SWFObject ([docs](http://www.longtailvideo.com/support/jw-player/jw-player-for-flash-v5/12540/javascript-api-reference#GettingStarted)), but this example still needs the list of videos (at least the container IDs in an array):
 
 ```javascript
 // Make a list of videos first
 // ***********************
-// ** please use your own copy of JW Player and not the one listed below **
-var flashplayer = "http://player.longtailvideo.com/player.swf",
+var flashplayer = "jwplayer/player.swf",
     videos = [];
 
 // add videos as follows: videos.push([ id, file, image, height, width ]);
