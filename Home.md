@@ -12,6 +12,12 @@ This new AnythingSlider is an attempt at bringing together the functionality of 
 * [Original AnythingSlider](http://css-tricks.com/anythingslider-jquery-plugin/)
 * [AnythingSlider v1.4](http://css-tricks.com/anythingslider-1-4/)
 
+##**CMS Plugins for AnythingSlider**:
+* [Moving Type](http://plugins.movabletype.org/anythingslider/)
+* WordPress: [Free](http://webdevnews.com.ar/go/18272/WordPress_%E2%80%BA_AnythingSlider_for_WordPress_%C2%AB_WordPress_Plugins) & [Licensed](http://codecanyon.net/item/wordpress-anything-slider-banner-manager/229507)
+* [Joomla Module](http://www.dnote.nl/index.php?option=com_content&view=article&id=40&Itemid=33) (Last updated 6/2010; for AnythingSlider v1.2.1)
+
+
 ##**Demos**
 
 ###**Main Demos**
