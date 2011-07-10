@@ -37,6 +37,10 @@ If you include the video extension script in the header of your page, it is set 
 
 By default, the video extension works with HTML5, Vimeo and YouTube videos but please refer to the compatibility table on the [video demo page](http://proloser.github.com/AnythingSlider/) for supported formats and other problems.
 
+##**Add a player to the video extension**
+
+* Coming Soon!
+
 ##**JW Player**
 
 I set up a [demo here](http://jsfiddle.net/Cm479/265/) showing you how to control a JW Player video. The code will use the slide init and complete callbacks to pause or play the video. It will also pause the slideshow while the video is playing.
@@ -138,24 +142,81 @@ $('#slider').anythingSlider({
 
 ##**Flow Player**
 
-* You can stop a slideshow if a flowplayer video is started using this code:
+I set up a [demo here](http://jsfiddle.net/Mottie/Cm479/340/) showing you how to control a Flowplayer video. The code will use the slide init and complete callbacks to pause or play the video. It will also pause the slideshow while the video is playing.
+
+But first, make sure you have the flowplayer.swf and flowplayer-3.2.6.min.js on your server. Then load in the Flowplayer javascript api script in the head of your document - [download both from here](http://flowplayer.org/download/index.html).
+
+```html
+<script src="flowplayer/flowplayer-3.2.6.min.js"></script>
+```
+
+Now set up the videos in the slider
+
+```html
+<ul id="slider">
+  <li><a class="flowplayer" href="myvideo1.flv"></a></li>
+  <li><a class="flowplayer" href="myvideo2.flv"></a></li>
+</ul>
+```
+
+Then initialize the player:
+
 ```javascript
-$f("vid", "flowplayer-3.2.1.swf", {
- clip: {
-  autoPlay: false,
-  autoBuffering: true,
-  onStart: function(clip) {
-   $('#slider').data('AnythingSlider').startStop(false);
+// Set up players
+// ***********************
+flowplayer('a.flowplayer', 'flowplayer/flowplayer-3.2.7.swf', {
+  clip: {
+    autoPlay: false
   }
- }
 });
 ```
 
-* More Coming Soon!
+Finally, we can set up AnythingSlider using this code:
 
-##**Add a player to the video extension**
+```javascript
+// Set up AnythingSlider
+$('#slider').anythingSlider({
 
-* Coming Soon!
+  // pause all videos when changing slides
+  onSlideInit: function(e, slider) {
+    if ($f) {
+      $f("*").each(function() {
+        if (this.isPlaying()) {
+          this.pause();
+        }
+      });
+    }
+  },
+
+  // Only play a paused video when a slide comes into view
+  onSlideComplete: function(slider) {
+    if ($f) {
+      slider.$currentPage.find('.flowplayer').flowplayer().each(function() {
+        if (this.isPaused()) {
+          this.play();
+        }
+      });
+    }
+  },
+
+  // *********** Video ***********
+  // this DOES NOTHING because flowplayer is set up outside of AnythingSlider
+  addWmodeToObject: "opaque",
+
+  // return true if video is playing or false if not
+  isVideoPlaying: function(slider) {
+    var playing = false;
+    if ($f) {
+      slider.$currentPage.find('.flowplayer').flowplayer().each(function() {
+        if (this.isPlaying()) {
+          playing = true;
+        }
+      });
+    }
+    return playing;
+  }
+});
+```
 
 ##**Controlling HTML5 video without the video extension**
 
