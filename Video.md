@@ -37,10 +37,6 @@ If you include the video extension script in the header of your page, it is set 
 
 By default, the video extension works with HTML5, Vimeo and YouTube videos but please refer to the compatibility table on the [video demo page](http://proloser.github.com/AnythingSlider/) for supported formats and other problems.
 
-##**Add a player to the video extension**
-
-* Coming Soon!
-
 ##**JW Player**
 
 I set up a [demo here](http://jsfiddle.net/Cm479/265/) showing you how to control a JW Player video. The code will use the slide init and complete callbacks to pause or play the video. It will also pause the slideshow while the video is playing.
@@ -247,5 +243,9 @@ $('#slider').anythingSlider({
 ```
 
 *Note*: the `onSlideComplete` callback is the only callback without an event "e" variable available.
+
+##**Add a player to the video extension**
+
+* Coming Soon!
 
 Wiki: [Home](https://github.com/ProLoser/AnythingSlider/wiki) | [FAQ](https://github.com/ProLoser/AnythingSlider/wiki/FAQ) | [Setup](https://github.com/ProLoser/AnythingSlider/wiki/Setup) | [Usage](https://github.com/ProLoser/AnythingSlider/wiki/Usage) ( [Appearance](https://github.com/ProLoser/AnythingSlider/wiki/Appearance-Options) , [Navigation](https://github.com/ProLoser/AnythingSlider/wiki/Navigation-Options) , [Slideshow](https://github.com/ProLoser/AnythingSlider/wiki/Slideshow-Options) , [Callbacks & Events](https://github.com/ProLoser/AnythingSlider/wiki/Callbacks-and-Events) , [Video](https://github.com/ProLoser/AnythingSlider/wiki/Video) , [Interactivity & Misc](https://github.com/ProLoser/AnythingSlider/wiki/Interactivity-and-Miscellaneous-Options) ) [Change](https://github.com/ProLoser/AnythingSlider/wiki/Change-Log) | [Credits](https://github.com/ProLoser/AnythingSlider/wiki/Credits)
