@@ -1,18 +1,18 @@
-Wiki: "Home":https://github.com/ProLoser/AnythingSlider/wiki | "FAQ":https://github.com/ProLoser/AnythingSlider/wiki/FAQ | "Setup":https://github.com/ProLoser/AnythingSlider/wiki/Setup | "Usage":https://github.com/ProLoser/AnythingSlider/wiki/Usage ( "Appearance":https://github.com/ProLoser/AnythingSlider/wiki/Appearance-Options , "Navigation":https://github.com/ProLoser/AnythingSlider/wiki/Navigation-Options , "Slideshow":https://github.com/ProLoser/AnythingSlider/wiki/Slideshow-Options , "Callbacks & Events":https://github.com/ProLoser/AnythingSlider/wiki/Callbacks-and-Events , "Video":https://github.com/ProLoser/AnythingSlider/wiki/Video , "Interactivity & Misc":https://github.com/ProLoser/AnythingSlider/wiki/Interactivity-and-Miscellaneous-Options ) "Change":https://github.com/ProLoser/AnythingSlider/wiki/Change-Log | "Credits":https://github.com/ProLoser/AnythingSlider/wiki/Credits
+Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](Appearance-Options) , [Navigation](Navigation-Options) , [Slideshow](Slideshow-Options) , [Callbacks & Events](Callbacks-and-Events) , [[Video]] , [Interactivity & Misc](Interactivity-and-Miscellaneous-Options) ) [Change](Change-Log) | [[Credits]]
 
-***
-**Sections**
-# Default Options
-# Setup – Standard Page
-# Setup – Movable Type
-# Setup – Wordpress
-# Using jQuery 1.3.2
+##**Sections**
 
-h2. Default Options
+1. Default Options
+2. Setup – Standard Page
+3. Setup – Movable Type
+4. Setup – Wordpress
+5. Using jQuery 1.3.2
+
+##**Default Options**
 
 ```javascript
 $('#slider').anythingSlider({
-  // ** Appearance **
+  // Appearance
   theme               : "default", // Theme name
   expand              : false,     // If true, the entire slider will expand to fit the parent element
   resizeContents      : true,      // If true, solitary images/objects in the panel will expand to fit the viewport
@@ -88,9 +88,9 @@ $('#slider').anythingSlider({
 });
 ```
 
-h2. Setup - Standard Page
+##**Setup - Standard Page**
 
-h3. Add the following inside the <code><head></head></code> of your page. Note: AnythingSlider requires jQuery 1.4+ to work properly.
+### Add the following inside the `<head></head>` of your page. Note: AnythingSlider requires jQuery 1.4+ to work properly.
 
 ```html
 <!-- jQuery (required) -->
@@ -129,7 +129,7 @@ $(function(){
 </script>
 ```
 
-h3. Example HTML
+### Example HTML
 
 ```html
  <ul id="slider">
@@ -147,6 +147,7 @@ h3. Example HTML
   </li>
  </ul>
 ```
+
 or in AnythingSlider version 1.5.19+ this HTML will work:
 
 ```html
@@ -157,22 +158,25 @@ or in AnythingSlider version 1.5.19+ this HTML will work:
 </div>
 ```
 
-h2. Setup - Movable Type
+##**Setup - Movable Type**
 
-* Ken Edwards ("meancode":https://github.com/meancode) made a plugin to make it easy to install and use AnythingSlider!
-* Follow the Installation and plugin setup sections in the "mt-plugin-anythingslider":https://github.com/meancode/mt-plugin-anythingslider readme.
+* Ken Edwards ([meancode](https://github.com/meancode)) made a plugin to make it easy to install and use AnythingSlider!
+* Follow the Installation and plugin setup sections in the [mt-plugin-anythingslider](https://github.com/meancode/mt-plugin-anythingslider) readme.
 
-h2. Setup - Wordpress
+##**Setup - Wordpress**
 
-* Jacob Dubail ("jacobdubail":https://github.com/jacobdubail/AnythingSlider-for-WordPress on github) has made a plugin to make installing AnythingSlider easy in WordPress!
+* Jacob Dubail ([jacobdubail](https://github.com/jacobdubail/AnythingSlider-for-WordPress) on github) has made a plugin to make installing AnythingSlider easy in WordPress!
 * Intallation:
-** You can install AnythingSlider for WordPress directly from the WordPress admin panel.
-*** Visit the Plugins/Add New page and search for 'AnythingSlider for WordPress'.
-*** Click to automatically install.
-*** Once installed and activated visit the AnythingSlider admin page (Settings/AnythingSlider) to customize the global AnythingSlider settings.
-** If you're old school, you can "download the plugin":http://wordpress.org/extend/plugins/anythingslider-for-wordpress/installation/, upload the files into the wp-content/plugins directory of your server via FTP, and then visit the Plugins page of the admin panel to activate it.
 
-h2. Using jQuery 1.3.2
+  * You can install AnythingSlider for WordPress directly from the WordPress admin panel.
+
+    * Visit the Plugins/Add New page and search for 'AnythingSlider for WordPress'.
+    * Click to automatically install.
+    * Once installed and activated visit the AnythingSlider admin page (Settings/AnythingSlider) to customize the global AnythingSlider settings.
+
+  * If you're old school, you can [download the plugin](http://wordpress.org/extend/plugins/anythingslider-for-wordpress/installation/), upload the files into the wp-content/plugins directory of your server via FTP, and then visit the Plugins page of the admin panel to activate it.
+
+##**Using jQuery 1.3.2**
 
 * By default, AnythingSlider was written to work with jQuery version 1.4+. But if you must use jQuery 1.3.2, then open the "jquery.anythingslider.js" file in an editor and uncomment out the last section.
 
@@ -190,4 +194,5 @@ h2. Using jQuery 1.3.2
  }
 ```
 
-<br><hr>Wiki: "Home":https://github.com/ProLoser/AnythingSlider/wiki | "FAQ":https://github.com/ProLoser/AnythingSlider/wiki/FAQ | "Setup":https://github.com/ProLoser/AnythingSlider/wiki/Setup | "Usage":https://github.com/ProLoser/AnythingSlider/wiki/Usage ( "Appearance":https://github.com/ProLoser/AnythingSlider/wiki/Appearance-Options , "Navigation":https://github.com/ProLoser/AnythingSlider/wiki/Navigation-Options , "Slideshow":https://github.com/ProLoser/AnythingSlider/wiki/Slideshow-Options , "Callbacks & Events":https://github.com/ProLoser/AnythingSlider/wiki/Callbacks-and-Events , "Video":https://github.com/ProLoser/AnythingSlider/wiki/Video , "Interactivity & Misc":https://github.com/ProLoser/AnythingSlider/wiki/Interactivity-and-Miscellaneous-Options ) "Change":https://github.com/ProLoser/AnythingSlider/wiki/Change-Log | "Credits":https://github.com/ProLoser/AnythingSlider/wiki/Credits
+***
+Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](Appearance-Options) , [Navigation](Navigation-Options) , [Slideshow](Slideshow-Options) , [Callbacks & Events](Callbacks-and-Events) , [[Video]] , [Interactivity & Misc](Interactivity-and-Miscellaneous-Options) ) [Change](Change-Log) | [[Credits]]
