@@ -1,7 +1,6 @@
 Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](Appearance-Options) , [Navigation](Navigation-Options) , [Slideshow](Slideshow-Options) , [Callbacks & Events](Callbacks-and-Events) , [[Video]] , [Interactivity & Misc](Interactivity-and-Miscellaneous-Options) ) [Change](Change-Log) | [[Credits]]
 
-***
-**List of FAQ**
+##**List of FAQ**
 
 * How do I prevent image flickering on page initialization?
 * I have multiple sliders, how do I make sure a specific one is active?
