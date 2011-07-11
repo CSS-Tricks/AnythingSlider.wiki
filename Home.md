@@ -1,4 +1,4 @@
-Wiki: [Home](https://github.com/ProLoser/AnythingSlider/wiki) | [FAQ](https://github.com/ProLoser/AnythingSlider/wiki/FAQ) | [Setup](https://github.com/ProLoser/AnythingSlider/wiki/Setup) | [Usage](https://github.com/ProLoser/AnythingSlider/wiki/Usage) ( [Appearance](https://github.com/ProLoser/AnythingSlider/wiki/Appearance-Options) , [Navigation](https://github.com/ProLoser/AnythingSlider/wiki/Navigation-Options) , [Slideshow](https://github.com/ProLoser/AnythingSlider/wiki/Slideshow-Options) , [Callbacks & Events](https://github.com/ProLoser/AnythingSlider/wiki/Callbacks-and-Events) , [Video](https://github.com/ProLoser/AnythingSlider/wiki/Video) , [Interactivity & Misc](https://github.com/ProLoser/AnythingSlider/wiki/Interactivity-and-Miscellaneous-Options) ) [Change](https://github.com/ProLoser/AnythingSlider/wiki/Change-Log) | [Credits](https://github.com/ProLoser/AnythingSlider/wiki/Credits)
+Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](Appearance-Options) , [Navigation](Navigation-Options) , [Slideshow](Slideshow-Options) , [Callbacks & Events](Callbacks-and-Events) , [[Video]] , [Interactivity & Misc](Interactivity-and-Miscellaneous-Options) ) [Change](Change-Log) | [[Credits]]
 
 ##**AnythingSlider jQuery Plugin**
 
@@ -16,7 +16,6 @@ This new AnythingSlider is an attempt at bringing together the functionality of 
 * [Moving Type](http://plugins.movabletype.org/anythingslider/)
 * WordPress: [Free](http://webdevnews.com.ar/go/18272/WordPress_%E2%80%BA_AnythingSlider_for_WordPress_%C2%AB_WordPress_Plugins) & [Licensed](http://codecanyon.net/item/wordpress-anything-slider-banner-manager/229507)
 * [Joomla Module](http://www.dnote.nl/index.php?option=com_content&view=article&id=40&Itemid=33) (Last updated 6/2010; for AnythingSlider v1.2.1)
-
 
 ##**Demos**
 
@@ -65,8 +64,8 @@ This new AnythingSlider is an attempt at bringing together the functionality of 
 * Pauses slideshow on hover (optional).
 * Optionally play the slideshow once through, stopping on the last page.
 * Extend the script by binding to custom events.
-* Optional FX extension to add animation to panels elements as they scroll into and out of view. See the [demo page](http://proloser.github.com/AnythingSlider/demos.html).
-* Optional Video extension allows video to pauses playing when not in view and resumes when in view (if files are hosted on the web). This currently works for YouTube, Vimeo and HTML5 video. **New in version 1.6!**
+* Optional *FX extension* to add animation to panels elements as they scroll into and out of view. See the [demo page](http://proloser.github.com/AnythingSlider/demos.html).
+* Optional *Video extension* allows video to pauses playing when not in view and resumes when in view (if files are hosted on the web). Support for YouTube, Vimeo, HTML5 video, JW Player and Flowplayer. **New in version 1.6!**
 * Works with jQuery 1.4+, but can be made to work with jQuery v1.3.2 by uncommenting code (in the non-minified version).
 
 ##**Known Problems**
@@ -79,4 +78,4 @@ This new AnythingSlider is an attempt at bringing together the functionality of 
      * Set your `infiniteSlides` option to `false` - no slides are cloned.
 
 ***
-Wiki: [Home](https://github.com/ProLoser/AnythingSlider/wiki) | [FAQ](https://github.com/ProLoser/AnythingSlider/wiki/FAQ) | [Setup](https://github.com/ProLoser/AnythingSlider/wiki/Setup) | [Usage](https://github.com/ProLoser/AnythingSlider/wiki/Usage) ( [Appearance](https://github.com/ProLoser/AnythingSlider/wiki/Appearance-Options) , [Navigation](https://github.com/ProLoser/AnythingSlider/wiki/Navigation-Options) , [Slideshow](https://github.com/ProLoser/AnythingSlider/wiki/Slideshow-Options) , [Callbacks & Events](https://github.com/ProLoser/AnythingSlider/wiki/Callbacks-and-Events) , [Video](https://github.com/ProLoser/AnythingSlider/wiki/Video) , [Interactivity & Misc](https://github.com/ProLoser/AnythingSlider/wiki/Interactivity-and-Miscellaneous-Options) ) [Change](https://github.com/ProLoser/AnythingSlider/wiki/Change-Log) | [Credits](https://github.com/ProLoser/AnythingSlider/wiki/Credits)
+Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](Appearance-Options) , [Navigation](Navigation-Options) , [Slideshow](Slideshow-Options) , [Callbacks & Events](Callbacks-and-Events) , [[Video]] , [Interactivity & Misc](Interactivity-and-Miscellaneous-Options) ) [Change](Change-Log) | [[Credits]]
