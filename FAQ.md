@@ -6,6 +6,7 @@ Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](Appearance-Optio
 * I have multiple sliders, how do I make sure a specific one is active?
 * How do I make one slide last longer during the slideshow?
 * How do I get the slider to play through my slides, then return to the first one and stop?
+* Why does my AnythingSlider malfunction after X number of slides (past 10,000 pixels from the start)?
 * AnythingSlider is starting from the last panel instead of the first. How do I fix it?
 
 ##**How do I prevent image flickering on page initialization?**
@@ -142,6 +143,10 @@ $('#slider').anythingSlider({
 ```
 
 Basically this script sets the `stopAtEnd` option to stop the slideshow at the end. The script also uses the `onShowStop` callback function to work, but this callback occurs as soon as the slider starts animating to the last slide. So we'll need to set a timer to give the user time to read or look at the last slide (5000 milliseconds in the example above; adjust as needed). Lastly, inside the timer we need to check to make sure the slider is on the last page, in case the user moved away from it or stopped the slideshow early.
+
+##**Why does my AnythingSlider malfunction after X number of slides (past 10,000 pixels from the start)?**
+
+There was a [bug in jQuery](http://bugs.jquery.com/ticket/7193) prior to version 1.5 that never returned a negative left value of more than 10,000 pixels. So for a short time the plugin was changed to use `scrollLeft` instead of `left` to bypass this issue, but that also had problems (see the next FAQ entry). So, if you have this issue (brought up in [issue #97](https://github.com/ProLoser/AnythingSlider/issues/97)), please upgrade to the newest jQuery and AnythingSlider versions. 
 
 ##**AnythingSlider is starting from the last panel instead of the first. How do I fix it?**
 
