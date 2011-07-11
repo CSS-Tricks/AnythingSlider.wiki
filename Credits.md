@@ -1,0 +1,29 @@
+Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](Appearance-Options) , [Navigation](Navigation-Options) , [Slideshow](Slideshow-Options) , [Callbacks & Events](Callbacks-and-Events) , [[Video]] , [Interactivity & Misc](Interactivity-and-Miscellaneous-Options) ) [Change](Change-Log) | [[Credits]]
+
+##Main Contributors:
+* [Chris Coyier](https://github.com/chriscoyier) (chriscoyier) - original slider.
+* [Remy Sharp](http://jqueryfordesigners.com/automatic-infinite-carousel/) - basis for this slider.
+* [Doug Neiner](https://github.com/dcneiner) (dcneiner) - Converted slider to a jQuery plugin.
+* [Dean Sofer](http://github.com/ProLoser) (ProLoser) - Hosts the latest version of the slider.
+* [Rob Garrison](https://github.com/Mottie) (Mottie) - FX & Video extensions
+* [Ken Edwards](https://github.com/meancode) (meancode) - AnythingSlider for MovingType plugin
+* [Jacob Dubail](https://github.com/jacobdubail) (jacobdubail) - AnythingSlider for Wordpress plugin
+
+##Other contributors (github):
+* [armitage](https://github.com/armitage)
+* [betzster](https://github.com/betzster)
+* [helmer](https://github.com/helmer)
+* Herbert, Jason
+* [kalasoft](https://github.com/kalasoft)
+* [mediaupstream](https://github.com/mediaupstream)
+* [midu](https://github.com/midu)
+* [Poebel](https://github.com/poebel)
+
+##AnythingSlider in the Wild:
+* [IconShock](http://www.iconshock.com/)
+* [Impact Theatre](http://impacttheatre.com/)
+* [International Student Volunteers](http://www.isvonline.org/)
+* [Must-see Brazil](http://brasilimperdivel.tur.br/)
+
+***
+Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](Appearance-Options) , [Navigation](Navigation-Options) , [Slideshow](Slideshow-Options) , [Callbacks & Events](Callbacks-and-Events) , [[Video]] , [Interactivity & Misc](Interactivity-and-Miscellaneous-Options) ) [Change](Change-Log) | [[Credits]]
