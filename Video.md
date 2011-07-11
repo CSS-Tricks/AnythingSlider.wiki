@@ -1,4 +1,4 @@
-Wiki: [Home](https://github.com/ProLoser/AnythingSlider/wiki) | [FAQ](https://github.com/ProLoser/AnythingSlider/wiki/FAQ) | [Setup](https://github.com/ProLoser/AnythingSlider/wiki/Setup) | [Usage](https://github.com/ProLoser/AnythingSlider/wiki/Usage) ( [Appearance](https://github.com/ProLoser/AnythingSlider/wiki/Appearance-Options) , [Navigation](https://github.com/ProLoser/AnythingSlider/wiki/Navigation-Options) , [Slideshow](https://github.com/ProLoser/AnythingSlider/wiki/Slideshow-Options) , [Callbacks & Events](https://github.com/ProLoser/AnythingSlider/wiki/Callbacks-and-Events) , [Video](https://github.com/ProLoser/AnythingSlider/wiki/Video) , [Interactivity & Misc](https://github.com/ProLoser/AnythingSlider/wiki/Interactivity-and-Miscellaneous-Options) ) [Change](https://github.com/ProLoser/AnythingSlider/wiki/Change-Log) | [Credits](https://github.com/ProLoser/AnythingSlider/wiki/Credits)
+Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](Appearance-Options) , [Navigation](Navigation-Options) , [Slideshow](Slideshow-Options) , [Callbacks & Events](Callbacks-and-Events) , [[Video]] , [Interactivity & Misc](Interactivity-and-Miscellaneous-Options) ) [Change](Change-Log) | [[Credits]]
 ##**Sections**
 
 1. Video options
@@ -248,4 +248,5 @@ $('#slider').anythingSlider({
 
 * Coming Soon!
 
-Wiki: [Home](https://github.com/ProLoser/AnythingSlider/wiki) | [FAQ](https://github.com/ProLoser/AnythingSlider/wiki/FAQ) | [Setup](https://github.com/ProLoser/AnythingSlider/wiki/Setup) | [Usage](https://github.com/ProLoser/AnythingSlider/wiki/Usage) ( [Appearance](https://github.com/ProLoser/AnythingSlider/wiki/Appearance-Options) , [Navigation](https://github.com/ProLoser/AnythingSlider/wiki/Navigation-Options) , [Slideshow](https://github.com/ProLoser/AnythingSlider/wiki/Slideshow-Options) , [Callbacks & Events](https://github.com/ProLoser/AnythingSlider/wiki/Callbacks-and-Events) , [Video](https://github.com/ProLoser/AnythingSlider/wiki/Video) , [Interactivity & Misc](https://github.com/ProLoser/AnythingSlider/wiki/Interactivity-and-Miscellaneous-Options) ) [Change](https://github.com/ProLoser/AnythingSlider/wiki/Change-Log) | [Credits](https://github.com/ProLoser/AnythingSlider/wiki/Credits)
+***
+Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](Appearance-Options) , [Navigation](Navigation-Options) , [Slideshow](Slideshow-Options) , [Callbacks & Events](Callbacks-and-Events) , [[Video]] , [Interactivity & Misc](Interactivity-and-Miscellaneous-Options) ) [Change](Change-Log) | [[Credits]]
