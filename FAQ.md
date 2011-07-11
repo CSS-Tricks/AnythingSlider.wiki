@@ -1,24 +1,27 @@
-Wiki: "Home":https://github.com/ProLoser/AnythingSlider/wiki | "FAQ":https://github.com/ProLoser/AnythingSlider/wiki/FAQ | "Setup":https://github.com/ProLoser/AnythingSlider/wiki/Setup | "Usage":https://github.com/ProLoser/AnythingSlider/wiki/Usage ( "Appearance":https://github.com/ProLoser/AnythingSlider/wiki/Appearance-Options , "Navigation":https://github.com/ProLoser/AnythingSlider/wiki/Navigation-Options , "Slideshow":https://github.com/ProLoser/AnythingSlider/wiki/Slideshow-Options , "Callbacks & Events":https://github.com/ProLoser/AnythingSlider/wiki/Callbacks-and-Events , "Video":https://github.com/ProLoser/AnythingSlider/wiki/Video , "Interactivity & Misc":https://github.com/ProLoser/AnythingSlider/wiki/Interactivity-and-Miscellaneous-Options ) "Change":https://github.com/ProLoser/AnythingSlider/wiki/Change-Log | "Credits":https://github.com/ProLoser/AnythingSlider/wiki/Credits
+Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](Appearance-Options) , [Navigation](Navigation-Options) , [Slideshow](Slideshow-Options) , [Callbacks & Events](Callbacks-and-Events) , [[Video]] , [Interactivity & Misc](Interactivity-and-Miscellaneous-Options) ) [Change](Change-Log) | [[Credits]]
 
 ***
 **List of FAQ**
-# How do I prevent image flickering on page initialization?
-# I have multiple sliders, how do I make sure a specific one is active?
-# How do I make one slide last longer during the slideshow?
-# How do I get the slider to play through my slides, then return to the first one and stop?
-# AnythingSlider is starting from the last panel instead of the first. How do I fix it?
 
-h2. How do I prevent image flickering on page initialization?
+* How do I prevent image flickering on page initialization?
+* I have multiple sliders, how do I make sure a specific one is active?
+* How do I make one slide last longer during the slideshow?
+* How do I get the slider to play through my slides, then return to the first one and stop?
+* AnythingSlider is starting from the last panel instead of the first. How do I fix it?
+
+##**How do I prevent image flickering on page initialization?**
 
 This "flickering" is called the Flash Of Unstyled Content (or FOUC) and is common when css/js is kicking in during the initial page load of some websites. There are two methods you can use to prevent this:
 
-h3. *Method 1* ("Demo":http://jsfiddle.net/Mottie/Cm479/13/)
+### *Method 1* ([Demo](http://jsfiddle.net/Mottie/Cm479/13/))
 
-bq. Set the width, height and overflow of the UL in the css. The width and height should match the initial slider width and height. Best for those with javascript disabled. Here is an example, adjust the css width and height to match your dimensions:
+Set the width, height and overflow of the UL in the css. The width and height should match the initial slider width and height. Best for those with javascript disabled. Here is an example, adjust the css width and height to match your dimensions:
+
 CSS
 ```css
 #slider { height: 200px; width: 300px; overflow-y: auto; overflow-x: hidden }
 ```
+
 HTML
 ```html
 <ul id="slider">
@@ -27,13 +30,15 @@ HTML
 </ul>
 ```
 
-h3. *Method 2* ("Demo":http://jsfiddle.net/Mottie/Cm479/14/)
+### *Method 2* ([Demo](http://jsfiddle.net/Mottie/Cm479/14/))
 
-bq. Hide all but the first slide. AnythingSlider will automatically show the other slides because each LI gets the "panel" class which has "display: block". This is not an optimal solution for those with javascript disabled. Here is an example:
+Hide all but the first slide. AnythingSlider will automatically show the other slides because each LI gets the "panel" class which has "display: block". This is not an optimal solution for those with javascript disabled. Here is an example:
+
 CSS
 ```css
 .hide { display: none; }
 ```
+
 HTML
 ```html
 <ul id="slider">
@@ -43,16 +48,18 @@ HTML
 </ul>
 ```
 
-h2. I have multiple sliders, how do I make sure a specific one is active?
+##**I have multiple sliders, how do I make sure a specific one is active?**
 
 Each slider automatically sets itself as active (keyboard navigation controls it) when it is initialized. So the best method would be to add a snippet of code once the window has loaded, which is after all the sliders have been initialized.
 
+### *Version 1.6.1+ only*
 ```javascript
 $(window).load(function(){
   $('#slider').data('AnythingSlider').makeActive(); // only works in version 1.6.1+
 });
 ```
 
+### *Version 1.6 and older*
 ```javascript
 $(window).load(function(){
   // Use the following with AnythingSlider versions 1.6 and older
@@ -61,9 +68,11 @@ $(window).load(function(){
 });
 ```
 
-h2. How do I make one slide last longer during the slideshow?
+##**How do I make one slide last longer during the slideshow?**
 
-Here is a "demo":http://jsfiddle.net/Mottie/Cm479/15/. This code sets a "base" slideshow delay time, then adds additional time for the specific slides you choose in the "slideTimes" object. I used a very short slideshow time to make the differences more obvious.
+### *Method 1* ([Demo](http://jsfiddle.net/Mottie/Cm479/15/))
+
+This code sets a "base" slideshow delay time, then adds additional time for the specific slides you choose in the "slideTimes" object. I used a very short slideshow time to make the differences more obvious.
 
 ```javascript
 // *** Vary slideshow time ***
@@ -87,7 +96,9 @@ $('#slider').anythingSlider({
 });
 ```
 
-Here is a "demo":http://jsfiddle.net/Mottie/Cm479/16/ of another version provided by "Pubmem":http://pubmem.wordpress.com/ ("source":http://wowmotty.blogspot.com/2010/09/anythingslider.html?showComment=1308497287425#c6760234874839537754)
+### *Method 2* ([Demo](http://jsfiddle.net/Mottie/Cm479/16/))
+
+Here is another version provided by [Pubmem](http://pubmem.wordpress.com/) ([source](http://wowmotty.blogspot.com/2010/09/anythingslider.html?showComment=1308497287425#c6760234874839537754))
 
 ```javascript
 // *** Vary slideshow time ***
@@ -115,7 +126,7 @@ $('#slider').anythingSlider({
 });
 ```
 
-h2. How do I get the slider to play through my slides, then return to the first one and stop?
+##**How do I get the slider to play through my slides, then return to the first one and stop?**
 
 You'll need the AnythingSlider version 1.5.10 or newer to get this to work because of a bug in older versions. Include the following options when initializing the script 
 
@@ -124,6 +135,7 @@ $('#slider').anythingSlider({
   stopAtEnd  : true,  // If true & the slideshow is active, the slideshow will stop on the last page.
   onShowStop : function(e, slider){
     setTimeout(function(){
+      // only go to the first page if the last page is visible
       if (slider.currentPage === slider.pages) { slider.gotoPage(1); }
     }, slider.options.delay);
   }
@@ -132,11 +144,10 @@ $('#slider').anythingSlider({
 
 Basically this script sets the `stopAtEnd` option to stop the slideshow at the end. The script also uses the `onShowStop` callback function to work, but this callback occurs as soon as the slider starts animating to the last slide. So we'll need to set a timer to give the user time to read or look at the last slide (5000 milliseconds in the example above; adjust as needed). Lastly, inside the timer we need to check to make sure the slider is on the last page, in case the user moved away from it or stopped the slideshow early.
 
-h2. AnythingSlider is starting from the last panel instead of the first. How do I fix it?
+##**AnythingSlider is starting from the last panel instead of the first. How do I fix it?**
 
 Update AnythingSlider to version 1.5.13+ to fix this issue! This problem was happening because older versions of AnythingSlider used `scrollLeft` to position the slides in the view port. When the slider was hidden, as it would be in a popup, in a tab or inside an accordion, the `scrollLeft` value could not be set and it defaulted to zero, the position of the last slide clone.
 
 
 ***
-
-Wiki: "Home":https://github.com/ProLoser/AnythingSlider/wiki | "FAQ":https://github.com/ProLoser/AnythingSlider/wiki/FAQ | "Setup":https://github.com/ProLoser/AnythingSlider/wiki/Setup | "Usage":https://github.com/ProLoser/AnythingSlider/wiki/Usage ( "Appearance":https://github.com/ProLoser/AnythingSlider/wiki/Appearance-Options , "Navigation":https://github.com/ProLoser/AnythingSlider/wiki/Navigation-Options , "Slideshow":https://github.com/ProLoser/AnythingSlider/wiki/Slideshow-Options , "Callbacks & Events":https://github.com/ProLoser/AnythingSlider/wiki/Callbacks-and-Events , "Video":https://github.com/ProLoser/AnythingSlider/wiki/Video , "Interactivity & Misc":https://github.com/ProLoser/AnythingSlider/wiki/Interactivity-and-Miscellaneous-Options ) "Change":https://github.com/ProLoser/AnythingSlider/wiki/Change-Log | "Credits":https://github.com/ProLoser/AnythingSlider/wiki/Credits
+Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](Appearance-Options) , [Navigation](Navigation-Options) , [Slideshow](Slideshow-Options) , [Callbacks & Events](Callbacks-and-Events) , [[Video]] , [Interactivity & Misc](Interactivity-and-Miscellaneous-Options) ) [Change](Change-Log) | [[Credits]]
