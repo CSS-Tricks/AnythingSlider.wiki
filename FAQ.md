@@ -6,6 +6,7 @@ Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](Appearance-Optio
 * I have multiple sliders, how do I make sure a specific one is active?
 * How do I make one slide last longer during the slideshow?
 * How do I get the slider to play through my slides, then return to the first one and stop?
+* Why doesn't AnythingSlider show my images in Chrome and Safari?
 * Why does my AnythingSlider malfunction after X number of slides (past 10,000 pixels from the start)?
 * AnythingSlider is starting from the last panel instead of the first. How do I fix it?
 
@@ -143,6 +144,10 @@ $('#slider').anythingSlider({
 ```
 
 Basically this script sets the `stopAtEnd` option to stop the slideshow at the end. The script also uses the `onShowStop` callback function to work, but this callback occurs as soon as the slider starts animating to the last slide. So we'll need to set a timer to give the user time to read or look at the last slide (5000 milliseconds in the example above; adjust as needed). Lastly, inside the timer we need to check to make sure the slider is on the last page, in case the user moved away from it or stopped the slideshow early.
+
+##**Why doesn't AnythingSlider show my images in Chrome and Safari?**
+
+When this problem occurs the slider in Chrome and Safari ends up only showing the arrow buttons and a collapsed border. This happens because those browsers initialize too fast, so that the images haven't even started loading. You can fix this by (1) defining all of your image dimensions inline or in the css, or (2) by using `$(window).load(function(){...})` instead of `$(document).ready(function(){...})`.
 
 ##**Why does my AnythingSlider malfunction after X number of slides (past 10,000 pixels from the start)?**
 
