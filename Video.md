@@ -15,11 +15,11 @@ Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](Appearance-Optio
  * If this option is true and the slideshow is actively playing and a supported video is playing, the slideshow will pause until the video has completed.
  * If false, the slideshow will continue to run even if a video is playing.
  * It may be possible to add this functionality for other video types, but they must have a javascript API to pass information from the video player to javascript.
-
+<br><br>
 * `addWmodeToObject : "opaque"`
  * If your slider has an embedded object, the script will automatically add a wmode parameter with this setting
  * Change this option to `"transparent"` if you have images or elements that overlap the video.
-
+<br><br>
 * `isVideoPlaying : function(base){ return false; }`
  * This function gets replaced by the video extension, but you can add your own custom function if you aren't using the video extension and want to pause the slideshow under certain conditions.
  * The function must return true if the video is playing. When it does the slideshow pause.
