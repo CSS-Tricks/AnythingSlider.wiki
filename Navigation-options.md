@@ -7,18 +7,18 @@ Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](Appearance-Optio
   * When true, the forward and back arrows will work as they should. Clicking on an arrow will change the slideshow position as set by the `changeBy` value.
   * When false, the arrow buttons will be visible, but not clickable. Adjust the CSS as desired to change the hover/active color of the link.
   * Added in case you are striving to be an evil genius and you like teasing the monkeys.
-
+<br><br>
 * `enableNavigation : true`
   * When true, the navigation links will work as they should and clicking on an enabled navigaiton link will stop a running slideshow.
   * If false, the navigation links will be visible, but not clickable. Adjust the CSS as desired to change the hover/active color of the link.
   * This option was added to allow users to see the navigation links and see which panel the slider is currently on, but not allow the user to click and change the panel.
-
+<br><br>
 * `enableStartStop : true`
   * *Renamed from `enablePlay` in Version 1.7*.
   * If true, the play/stop link will function normally. Clicking on it will toggle the slideshow on or off.
   * If false, the play/stop link will still be visible, but not clickable. Adjust the CSS as desired to change the link behaviour when disabled.
   * Added in case you want to have a slider set up to auto play it's contents but disallow user interaction.
-
+<br><br>
 * `enableKeyboard : true`
   * When this option is true, the active slider (highlighted in color) will change panels when using left and right arrow keys.
   * When false, the keyboard is ignored for this slider - this does not apply to all AnythingSliders on a page, only the one with which you set this option.
@@ -31,14 +31,14 @@ Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](Appearance-Optio
   * This value must be a number (without quotes around it) to work properly.
   * This value is on a one-based index - the first panel is 1, second is 2, etc.
   * If the value is not in the range of the number of panels, it will default to 1.
-
+<br><br>
 * `changeBy : 1`
   * Set this value to the amount to go forward or backward when changing panels.
   * This value is applied to the forward and back arrows as well as the slideshow.
   * This value must be a number (without quotes around it) to work properly.
   * This value is on a one-based index - the first panel is 1, second is 2, etc.
   * Any non-integer values will be rounded down
-
+<br><br>
 * `hashTags : true`
   * This option is a flag that either enables (when true) the script to recognize and add hash tags in the browser URL. If false, the script ignores all hash tags and does not update the browser URL.
   * A browser hash tag is basically anything after the hash mark in the browser location window (e.g. in "http://proloser.github.com/AnythingSlider/#&panel1-2&panel2-3" the hash from this URL is "&panel1-2&panel2-3"). You can translate this into the first slider will show the second panel and the second slider will show the third panel.
@@ -46,14 +46,14 @@ Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](Appearance-Optio
   * The hash values are not set when clicking on the navigation arrows or using keyboard controls to change slides. This was done intentionally.
   * The resulting url is kept in the browser history, but using the brower forward and back button will not update the slider until the page is reloaded.
   * Hash tags are also useful for bookmarking.
-
+<br><br>
 * `infiniteSlides : true`
   * When this option is true, the Anythingslider acts like an infinite slider.
   * When false, the slides stop at the first and last panel, even the slideshow.
   * The first and last panels are no longer cloned when this option is false. Hidden blank panels were added instead.
   * When the slider is on the first or last panel, the slider will display a &quot;rewind&quot; effect if the `stopAtEnd` option is false.
   * When the slider is on the first or last panel and the `stopAtEnd` option is true, the back and forward arrow keys (respectively) will have a &quot;disabled&quot; class applied - modified in the css.
-
+<br><br>
 * `navigationFormatter : null`
   * If the script finds a function in place of `null` it will use this function to determine what text to add to a link.
   * The function will fit these specifications:
