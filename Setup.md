@@ -167,13 +167,10 @@ or in AnythingSlider version 1.5.19+ this HTML will work:
 
 * Jacob Dubail ([jacobdubail](https://github.com/jacobdubail/AnythingSlider-for-WordPress) on github) has made a plugin to make installing AnythingSlider easy in WordPress!
 * Intallation:
-
   * You can install AnythingSlider for WordPress directly from the WordPress admin panel.
-
     * Visit the Plugins/Add New page and search for 'AnythingSlider for WordPress'.
     * Click to automatically install.
     * Once installed and activated visit the AnythingSlider admin page (Settings/AnythingSlider) to customize the global AnythingSlider settings.
-
   * If you're old school, you can [download the plugin](http://wordpress.org/extend/plugins/anythingslider-for-wordpress/installation/), upload the files into the wp-content/plugins directory of your server via FTP, and then visit the Plugins page of the admin panel to activate it.
 
 ##**Using jQuery 1.3.2**
@@ -193,6 +190,8 @@ or in AnythingSlider version 1.5.19+ this HTML will work:
   });
  }
 ```
+
+* Also note that jQuery versions older than 1.5 have an issue with sliders wider than 10,000 pixels (see the [[FAQ]] for more details).
 
 ***
 Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](Appearance-Options) , [Navigation](Navigation-Options) , [Slideshow](Slideshow-Options) , [Callbacks & Events](Callbacks-and-Events) , [[Video]] , [Interactivity & Misc](Interactivity-and-Miscellaneous-Options) ) [Change](Change-Log) | [[Credits]]
