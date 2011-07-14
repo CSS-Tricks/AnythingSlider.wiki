@@ -168,14 +168,13 @@ $('#slider1')
   '.panel' : [ 'fade', 1000, 'easeOutCirc' ] // target the entire panel
  });
 ```
-The above code will fade out the current panel and fade in the next. But it does require some extra CSS to set the opacity of all panels to zero, otherwise the fading animation won't occur until the second time through the panels.
+  The above code will fade out the current panel and fade in the next. But it does require some extra CSS to set the opacity of all panels to zero, otherwise the fading animation won't occur until the second time through the panels.
 ```html
 <style type="text/css">
  #slider1 .panel { opacity: 0; }
  #slider1 .panel.activePage { opacity: 1; } /* make sure active panel is visible */
 </style>
 ```
-
 It's not ideal, but it does make it possible to have a fade transition between slides, just not a crossfade transition.
 
 ###Version 1.5.7.4
@@ -192,6 +191,7 @@ It's not ideal, but it does make it possible to have a fade transition between s
 * Adjusted Portfolio css theme to not hide the control bar.
 
 ###Version 1.5.7.1
+
 * Added css to fix RTL pages breaking the slider - fix for [issue #57](https://github.com/ProLoser/AnythingSlider/issues/57).
 * Added `overflow:hidden` to the anythingslider wrapper to prevent Opera and Safari from adding a horizontal scrollbar.
 
@@ -203,7 +203,6 @@ It's not ideal, but it does make it possible to have a fade transition between s
   * The first and last panels are no longer cloned when this option is false. Blank panels were added in place.
   * When the slider is on the first or last panel, the slider will display a &quot;rewind&quot; effect if the `stopAtEnd` option is false.
   * When the slider is on the first or last panel and the `stopAtEnd` option is true, the back and forward arrow keys (respectively) will have a &quot;disabled&quot; class applied - modified in the css.
-
 * Replace appropriate code to make AnythingSlider backwards compatible with jQuery 1.3.2, but you'll need to uncomment out the portion at the end. You'll have to add it manually to the minified version. Sort of fix for [issue #38](https://github.com/ProLoser/AnythingSlider/issues/38).
 * Removed callback functions set to &quot;null&quot; in the default options to reduce the file size. The callbacks will still work.
 * Modified bits of the code to appease the JSLint gods.
