@@ -6,7 +6,7 @@ Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](Appearance-Optio
 2. Setup – Standard Page
 3. Setup – Movable Type
 4. Setup – Wordpress
-5. Using jQuery 1.3.2
+5. Using jQuery 1.3.2 - No longer supported!
 
 ##**Default Options**
 
@@ -50,6 +50,7 @@ $('#slider').anythingSlider({
   hashTags            : true,      // Should links change the hashtag in the URL?
   infiniteSlides      : true,      // if false, the slider will not wrap & not clone any panels
   navigationFormatter : null,      // Details at the top of the file on this use (advanced use)
+  navigationSize      : false,     // Set this to the maximum number of visible navigation tabs; false to disable
 
   // Slideshow options
   autoPlay            : false,     // If true, the slideshow will start running; replaces "startStopped" option
@@ -175,11 +176,13 @@ or in AnythingSlider version 1.5.19+ this HTML will work:
 
 ##**Using jQuery 1.3.2**
 
-* By default, AnythingSlider was written to work with jQuery version 1.4+. But if you must use jQuery 1.3.2, then open the "jquery.anythingslider.js" file in an editor and uncomment out the last section.
+* AnythingSlider version 1.7.5 **no longer supports jQuery 1.3.2**. So if your site uses 1.3.2, you'll have to download an older version. The current minimum jQuery version is 1.4.2, but please use the newest version as there are still some known problems with versions 1.5 and older.
+* <del>By default, AnythingSlider was written to work with jQuery version 1.4+. But if you must use jQuery 1.3.2, then open the "jquery.anythingslider.js" file in an editor and uncomment out the last section.</del>
 
 ```javascript
-/* AnythingSlider works with works with jQuery 1.4+, but you can uncomment the code below to make it
-   work with jQuery 1.3.2. You'll have to manually add the code below to the minified copy if needed */
+/* AnythingSlider works with works with jQuery 1.4+, but you can add the code below to AnythingSlider
+   versions older than 1.7.2 to make the code work with jQuery 1.3.2. You'll have to manually add the
+   code below to the minified copy if needed */
  // Copied from jQuery 1.4.4 to make AnythingSlider backwards compatible to jQuery 1.3.2
  if (typeof jQuery.fn.delay === 'undefined') {
   jQuery.fn.extend({
