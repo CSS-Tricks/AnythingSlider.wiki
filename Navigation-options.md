@@ -110,6 +110,28 @@ Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](Appearance-Optio
   }
  });
 ```
+<br>
+* `navigationSize : false`
+  * Set this to the maximum number of visible navigation tabs.
+  * Set it to `false` to disable this option.
+  * This value must be a number (without quotes around it) to work properly.
+  * Clicking on the left and right arrows surrounding the navigation tabs will scroll the navigation window by this number.
+  * The text added to the left and right arrows is from the `forwardText` and `backText` option.
+  * Arrow styling is found in the css as `.anythingNavWindow`
+  * To scroll the navigation window to a specific navigation tab (set to the left side of the window), use this function:
+```javascript
+// Change the # to make that navigation tab viewable (left side of the window)
+$('#slider').data('AnythingSlider').navWindow(4);
+```
+or if you want to have the current navigation tab always in view when changing slides, add this to the initialization code:
+```javascript
+$('#slider').anythingSlider({
+  onSlideComplete: function(slider) {
+    slider.navWindow( slider.currentPage );
+  },
+});
+```
+
 
 ***
 Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](Appearance-Options) , [Navigation](Navigation-Options) , [Slideshow](Slideshow-Options) , [Callbacks & Events](Callbacks-and-Events) , [[Video]] , [Interactivity & Misc](Interactivity-and-Miscellaneous-Options) ) [Change](Change-Log) | [[Credits]]
