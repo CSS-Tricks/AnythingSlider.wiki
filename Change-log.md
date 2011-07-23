@@ -5,7 +5,7 @@ Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](Appearance-Optio
 ###Version 1.7.5
 
 * Added `navigationSize` option
-  * See the second slider on the main demo page for an example
+  * See the second slider on the [main demo page](http://proloser.github.com/AnythingSlider/) for an example
   * To enable, set this option to the desired number of visible navigation tabs.
   * Set to false when not enabled.
   * Forward and back arrows are set by the value of the `backText` and `forwardText` options (also used by the main arrows)
