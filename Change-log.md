@@ -2,6 +2,21 @@ Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](Appearance-Optio
 
 ***
 
+###Version 1.7.5
+
+* Added `navigationSize` option
+  * See the second slider on the main demo page for an example
+  * To enable, set this option to the desired number of visible navigation tabs.
+  * Set to false when not enabled.
+  * Forward and back arrows are set by the value of the `backText` and `forwardText` options (also used by the main arrows)
+  * Updated CSS styling for all provided themes.
+* Fixed a problem that broke the slideshow auto play function when `resumeOnVideoEnd` is `false`.
+* Updated the FX extension:
+  * Fixed a bug were the FX weren't applied to elements in the next slide. Fix for [issue #147](https://github.com/ProLoser/AnythingSlider/issues/147).
+  * Removed all code that hid or made elements have visibility hidden; no longer needed because each panel has overflow hidden applied.
+* Modified theme images and stylesheets. Each theme now uses one image sprite. The construction theme navigation images were made smaller as well, but yeah, I know it's still fugly.</li>
+* Removed backward compatibility to jQuery version 1.3.2, the oldest version now supported is 1.4.2. Ideally, use the latest version of jQuery because the [known issues](https://github.com/ProLoser/AnythingSlider/wiki) with jQuery versions older than 1.5 still exist.
+
 ###Version 1.7.4
 
 * Fixed appendFowardTo to `appendForwardTo`. Thanks to Helmer!
