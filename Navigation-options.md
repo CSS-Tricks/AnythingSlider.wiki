@@ -112,6 +112,7 @@ Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](Appearance-Optio
 ```
 <br>
 * `navigationSize : false`
+  * New in version 1.7.5.
   * Set this to the maximum number of visible navigation tabs.
   * Set it to `false` to disable this option.
   * This value must be a number (without quotes around it) to work properly.
