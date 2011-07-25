@@ -6,6 +6,7 @@ Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](Appearance-Optio
 * I have multiple sliders, how do I make sure a specific one is active?
 * How do I make one slide last longer during the slideshow?
 * How do I get the slider to play through my slides, then return to the first one and stop?
+* Why aren't the contents of my slider showing properly, or why are the dimensions of my slider off?
 * Why doesn't AnythingSlider show my images in Chrome and Safari?
 * Why does my AnythingSlider malfunction after X number of slides (past 10,000 pixels from the start)?
 * AnythingSlider is starting from the last panel instead of the first. How do I fix it?
@@ -144,6 +145,23 @@ $('#slider').anythingSlider({
 ```
 
 Basically this script sets the `stopAtEnd` option to stop the slideshow at the end. The script also uses the `onShowStop` callback function to work, but this callback occurs as soon as the slider starts animating to the last slide. So we'll need to set a timer to give the user time to read or look at the last slide (5000 milliseconds in the example above; adjust as needed). Lastly, inside the timer we need to check to make sure the slider is on the last page, in case the user moved away from it or stopped the slideshow early.
+
+##**Why are the contents of my slider showing properly? Why are the dimensions of my slider off?**
+
+This problem is mostly likely due to version 1.7+ now requiring the width and height of the slider to be set in the CSS.
+
+```css
+#slider { width: 500px; height: 300px; }
+```
+
+Additionally, if the `resizeContents` option is set to `false`, each panel dimension needs to be set as well.
+
+```css
+#slider, #slider li { width: 500px; height: 300px; } 
+/* Define any differently sized panels */
+#slider li.panel2 { width: 300px; height: 250px; }
+#slider li.panel5 { width: 400px; height: 200px; }
+```
 
 ##**Why doesn't AnythingSlider show my images in Chrome and Safari?**
 
