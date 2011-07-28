@@ -31,6 +31,7 @@ This new AnythingSlider is an attempt at bringing together the functionality of 
 * [External Captions](http://jsfiddle.net/Mottie/Cm479/1/)
 * [Fade Transition](http://jsfiddle.net/Mottie/Cm479/2/) (using FX extension, see the [post](http://css-tricks.com/forums/discussion/5071/anything-slider-help-change-animation-to-fade/) asking about it)
 * [Multiple slides](http://jsfiddle.net/Mottie/Cm479/3/)
+* [Expanding](http://jsfiddle.net/Mottie/Cm479/1431/) width &amp; height
 
 ###**Functionality**
 * [Activate/Deactive](http://jsfiddle.net/Mottie/Cm479/4/) (see [issue #85](https://github.com/ProLoser/AnythingSlider/issues/85))
