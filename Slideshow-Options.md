@@ -25,6 +25,7 @@ Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](Appearance-Optio
 * `stopAtEnd : false`
   * If false, a slideshow will continue to loop through all the slides indefinitely. If the `infiniteSlides` option is also false, the slideshow will rewind to the first slide.
   * If true, a slideshow will cycle through all of the slides once. Then stop the slideshow on the last panel. This also works, as expected, when the `infiniteSlides` option is false.
+  * When the `stopAtEnd` option is true and `infiniteSlides` is false and the slider is on the first or last panel, the back and forward arrow keys (respectively) will have a &quot;disabled&quot; class applied - modifiable in the css. This allows you to hide or fade out the back arrow when on the first panel and the forward arrow when on the last panel.
 <br><br>
 * `playRtl : false`
   * If false, a slideshow will play through the slides from left-to-right.
