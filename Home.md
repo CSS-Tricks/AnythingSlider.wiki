@@ -45,6 +45,7 @@ This new AnythingSlider is an attempt at bringing together the functionality of 
 * [Moving navigation controls](http://jsfiddle.net/Mottie/Cm479/9/) using the "appendControlsTo" option
 * [Add Prev & Next buttons](http://jsfiddle.net/Mottie/Cm479/10/) with the navigation controls
 * Greyscale thumbnails, using [css](http://jsfiddle.net/Mottie/Cm479/11/) or the "slideComplete" [callback](http://jsfiddle.net/Mottie/Cm479/12/) (see [issue #86](https://github.com/ProLoser/AnythingSlider/issues/86))
+* [Hiding the arrow buttons](http://jsfiddle.net/Mottie/Cm479/1507/) when on the first or last slide.
 
 ##**Features**
 
