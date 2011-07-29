@@ -56,7 +56,7 @@ Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](Appearance-Optio
   * When false, the slides stop at the first and last panel, even the slideshow.
   * The first and last panels are no longer cloned when this option is false. Hidden blank panels were added instead.
   * When the slider is on the first or last panel, the slider will display a &quot;rewind&quot; effect if the `stopAtEnd` option is false.
-  * When the slider is on the first or last panel and the `stopAtEnd` option is true, the back and forward arrow keys (respectively) will have a &quot;disabled&quot; class applied - modified in the css.
+  * When the slider is on the first or last panel and the `stopAtEnd` option is true, the back and forward arrow keys (respectively) will have a &quot;disabled&quot; class applied - modified in the css. This allows you to hide or fade out the back arrow when on the first panel and the forward arrow when on the last panel.
 <br><br>
 * `navigationFormatter : null`
   * If the script finds a function in place of `null` it will use this function to determine what text to add to a link.
