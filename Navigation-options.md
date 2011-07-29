@@ -40,12 +40,16 @@ Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](Appearance-Optio
   * Any non-integer values will be rounded down
 <br><br>
 * `hashTags : true`
-  * This option is a flag that either enables (when true) the script to recognize and add hash tags in the browser URL. If false, the script ignores all hash tags and does not update the browser URL.
+  * This option is a flag that either enables (when true) the script to recognize and add hash tags in the browser URL. If false, the script ignores the hash tags and does not update the browser URL.
   * A browser hash tag is basically anything after the hash mark in the browser location window (e.g. in "http://proloser.github.com/AnythingSlider/#&panel1-2&panel2-3" the hash from this URL is "&panel1-2&panel2-3"). You can translate this into the first slider will show the second panel and the second slider will show the third panel.
   * These hash values are set when clicking on any of the navigation links.
   * The hash values are not set when clicking on the navigation arrows or using keyboard controls to change slides. This was done intentionally.
   * The resulting url is kept in the browser history, but using the brower forward and back button will not update the slider until the page is reloaded.
   * Hash tags are also useful for bookmarking.
+  * **New in version 1.7.6**
+     * If the hash points to an ID that is inside the slider, that slide will now be visible on page load, this will work even without the `hashTags` option enabled. For example, the following link [demos.html#quote2](http://proloser.github.com/AnythingSlider/demos.html#quote2) will go to the FX demo page with the Quote#2 panel inside of Demo #2 in view and at the top of the page.
+     * The ID hash will work when other panels are included in the hash ([demos.html#quote2&panel3-3](http://proloser.github.com/AnythingSlider/demos.html#quote2&panel3-3)), but the page will not scroll that slider into view; the browser will not bring it into view because the hash is not an ID.
+     * The "panelx-#" hash will override the above id hash, so this link [demos.html#quote2&panel2-2](http://proloser.github.com/AnythingSlider/demos.html#quote2&panel2-2) will show the first quote panel in demo 2, but the page will not scroll the slider into view.
 <br><br>
 * `infiniteSlides : true`
   * When this option is true, the Anythingslider acts like an infinite slider.
