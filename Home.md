@@ -67,7 +67,7 @@ This new AnythingSlider is an attempt at bringing together the functionality of 
 * Extend the script by binding to custom events.
 * Optional *FX extension* to add animation to panels elements as they scroll into and out of view. See the [demo page](http://proloser.github.com/AnythingSlider/demos.html).
 * Optional *Video extension* allows video to pauses playing when not in view and resumes when in view (if files are hosted on the web). Support for YouTube, Vimeo, HTML5 video, JW Player and Flowplayer. **New in version 1.6!**
-* Works with jQuery 1.4+, but can be made to work with jQuery v1.3.2 by uncommenting code (in the non-minified version).
+* Works with jQuery 1.4.2+.
 
 ##**Known Problems**
 
