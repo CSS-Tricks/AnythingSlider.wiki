@@ -2,6 +2,15 @@ Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](Appearance-Optio
 
 ***
 
+###Version 1.7.6
+
+* Modified the FX extension to trigger an intro effect which occurs immediately after the slider has initialized. Discussed in [issue #130](https://github.com/ProLoser/AnythingSlider/issues/130).
+* Modified the hash tag functionality
+  * If the hash points to an ID that is inside the slider, that slide will now be visible on page load, this will work even without the `hashTags` option enabled. For example, the following link [demos.html#quote2](http://proloser.github.com/AnythingSlider/demos.html#quote2) will go to the FX demo page with the Quote#2 panel inside of Demo #2 in view and at the top of the page.
+  * The ID hash will work when other panels are included in the hash ([demos.html#quote2&panel3-3](http://proloser.github.com/AnythingSlider/demos.html#quote2&panel3-3)), but the page will not scroll that slider into view; the browser will not bring it into view because the hash is not an ID.
+  * The "panelx-#" hash will override the above id hash, so this link [demos.html#quote2&panel2-2](http://proloser.github.com/AnythingSlider/demos.html#quote2&panel2-2) will show the first quote panel in demo 2, but the page will not scroll the slider into view.
+* Reversed the order that the arrows are appended so that the previous arrow is first in the HTML. Fix for [issue #153](https://github.com/ProLoser/AnythingSlider/issues/153).
+
 ###Version 1.7.5
 
 * Added `navigationSize` option
