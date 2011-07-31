@@ -24,6 +24,7 @@ Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](Appearance-Optio
 * [Impact Theatre](http://impacttheatre.com/)
 * [International Student Volunteers](http://www.isvonline.org/)
 * [Must-see Brazil](http://brasilimperdivel.tur.br/)
+* [Studio Elkasim](http://www.elkasim.net/)
 
 ***
 Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](Appearance-Options) , [Navigation](Navigation-Options) , [Slideshow](Slideshow-Options) , [Callbacks & Events](Callbacks-and-Events) , [[Video]] , [Interactivity & Misc](Interactivity-and-Miscellaneous-Options) ) [Change](Change-Log) | [[Credits]]
