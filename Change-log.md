@@ -2,6 +2,27 @@ Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](Appearance-Optio
 
 ***
 
+###Version 1.7.8
+
+* Added `delayBeforeAnimate` option
+  * This value is the amount of time to pause the slider before animating to the targeted slide.
+  * Used if you want users to see the "out" effects applied by the FX extension.
+  * Default value is zero.
+
+###Version 1.7.7.1
+
+* Added `stopRepeat` option to the FX extension.
+  * When true, the FX will not repeat when clicking on the current navigation tab.
+  * When false (default setting), the FX will animate on any navigation tab.
+  * Change the option as follows: `$('#slider').anythingSlider(options).anythingSliderFx( effects, { stopRepeat: true });`
+
+###Version 1.7.7
+
+* Fixed a problem where the slider would rewind if `changeBy` was a string.
+* Updated the FX extension
+  * Fix problems with "bottom" and "right" effects not working.
+  * The fx are now stored so they can be updated and/or modified dynamically.
+
 ###Version 1.7.6
 
 * Modified the FX extension to trigger an intro effect which occurs immediately after the slider has initialized. Discussed in [issue #130](https://github.com/ProLoser/AnythingSlider/issues/130).
