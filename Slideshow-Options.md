@@ -44,6 +44,11 @@ Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](Appearance-Optio
 * `animationTime : 600`
   * This is the time im milliseconds (600 = .6 seconds) that it takes for the slider to move from one slide to another.
   * This value must be a number and reasonably fast to make the sliding animation visible.
+<br><br>
+* `delayBeforeAnimate  : 0`
+  * This is the time in millisconds that the slider pauses before going to the desired slide
+  * Used if you want your "out" FX to show.
+  * Don't set it too high (more than 500) because the delay is VERY noticeable.
 
 ##**Deprecated**
 
