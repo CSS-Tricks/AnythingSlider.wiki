@@ -1,6 +1,10 @@
-Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](Appearance-Options) , [Navigation](Navigation-Options) , [Slideshow](Slideshow-Options) , [Callbacks & Events](Callbacks-and-Events) , [[Video]], [[FX]] , [Interactivity & Misc](Interactivity-and-Miscellaneous-Options) ) [Change](Change-Log) | [[Credits]]
+Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](Appearance-Options) , [Navigation](Navigation-options) , [Slideshow](Slideshow-Options) , [Callbacks & Events](Callbacks-and-Events) , [[Video]], [[FX]] , [Interactivity & Misc](Interactivity-and-Miscellaneous-Options) ) [Change](Change-log) | [[Credits]]
 
 ***
+
+###Version 1.7.10
+
+* Fixed a problem where setting the `animationTime` to zero would not trigger any callbacks, thus preventing the FX extension from working.
 
 ###Version 1.7.9
 
@@ -451,4 +455,4 @@ $('#slider').anythingSlider(4, function(slider){
 * First version
 
 ***
-Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](Appearance-Options) , [Navigation](Navigation-Options) , [Slideshow](Slideshow-Options) , [Callbacks & Events](Callbacks-and-Events) , [[Video]], [[FX]] , [Interactivity & Misc](Interactivity-and-Miscellaneous-Options) ) [Change](Change-Log) | [[Credits]]
+Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](Appearance-Options) , [Navigation](Navigation-options) , [Slideshow](Slideshow-Options) , [Callbacks & Events](Callbacks-and-Events) , [[Video]], [[FX]] , [Interactivity & Misc](Interactivity-and-Miscellaneous-Options) ) [Change](Change-log) | [[Credits]]
