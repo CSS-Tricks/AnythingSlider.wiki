@@ -1,6 +1,26 @@
-Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](Appearance-Options) , [Navigation](Navigation-Options) , [Slideshow](Slideshow-Options) , [Callbacks & Events](Callbacks-and-Events) , [[Video]] , [Interactivity & Misc](Interactivity-and-Miscellaneous-Options) ) [Change](Change-Log) | [[Credits]]
+Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](Appearance-Options) , [Navigation](Navigation-Options) , [Slideshow](Slideshow-Options) , [Callbacks & Events](Callbacks-and-Events) , [[Video]], [[FX]] , [Interactivity & Misc](Interactivity-and-Miscellaneous-Options) ) [Change](Change-Log) | [[Credits]]
 
 ***
+
+###Version 1.7.9
+
+* Added `vertical` option
+  * When true, all of the content in the slider will scroll vertically.
+  * Included up &amp; down keyboard keys to navigate, but only when the vertical option is true.
+  * The `showMultiple` option does not currently work when the content is vertical. I may fix this in future versions.
+  * Thanks to Caroline-Elisa for the suggestion - in [issue #166](https://github.com/ProLoser/AnythingSlider/issues/166).
+* AnythingSlider will now accept an ID or classname to target a specific panel in the slider. Callbacks can also be included. Here is an example:
+
+    ```javascript
+// original method
+$('#slider').anythingSlider(4);
+// additional method
+$('#slider').anythingSlider('#quotes');
+```
+
+* Updated FX extension
+  * Fixed a problem with the "expand" effect in the FX extension where the height would not change in some browsers.
+  * Added `outFxBind` and `inFxBind` options which set which AnythingSlider callbacks are used. This might be more useful if binding FX on slide begin so the element is already animating when the slide comes into view.
 
 ###Version 1.7.8
 
@@ -431,4 +451,4 @@ $('#slider').anythingSlider(4, function(slider){
 * First version
 
 ***
-Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](Appearance-Options) , [Navigation](Navigation-Options) , [Slideshow](Slideshow-Options) , [Callbacks & Events](Callbacks-and-Events) , [[Video]] , [Interactivity & Misc](Interactivity-and-Miscellaneous-Options) ) [Change](Change-Log) | [[Credits]]
+Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](Appearance-Options) , [Navigation](Navigation-Options) , [Slideshow](Slideshow-Options) , [Callbacks & Events](Callbacks-and-Events) , [[Video]], [[FX]] , [Interactivity & Misc](Interactivity-and-Miscellaneous-Options) ) [Change](Change-Log) | [[Credits]]
