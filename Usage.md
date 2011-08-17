@@ -42,6 +42,21 @@ $("#slide-jump").click(function(){
 ```
 
 ###*Targeting an object inside the slide*
+
+** **NOTE**: As of version 1.7.9, you can now directly target the element inside the slider
+
+```javascript
+// target #info1 element inside the slider (can be the panel itself or any element inside
+$('#slider').anythingSlider('#info1');
+
+// callbacks are allowed
+$('#slider').anythingSlider('.info:eq(2)', function(){
+  alert('Now showing the third info slide!'); // eq() has zero-based index
+});
+```
+
+** Use this method for AnythingSlider versions before 1.7.9.
+
 ```javascript
 // This snippet will allow you to navigate to a panel using an ID or
 // unique class inside the slider instead of using the page number
