@@ -1,4 +1,4 @@
-Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](wiki/Appearance-Options) , [Navigation](wiki/Navigation-Options) , [Slideshow](wiki/Slideshow-Options) , [Callbacks & Events](wiki/Callbacks-and-Events) , [[Video]] , [Interactivity & Misc](wiki/Interactivity-and-Miscellaneous-Options) ) [Change](wiki/Change-Log) | [[Credits]]
+Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](Appearance-Options) , [Navigation](Navigation-Options) , [Slideshow](Slideshow-Options) , [Callbacks & Events](Callbacks-and-Events) , [[Video]], [[FX]] , [Interactivity & Misc](Interactivity-and-Miscellaneous-Options) ) [Change](Change-Log) | [[Credits]]
 
 ##**AnythingSlider jQuery Plugin**
 
@@ -82,4 +82,4 @@ This new AnythingSlider is an attempt at bringing together the functionality of 
      * Set your `infiniteSlides` option to `false` - no slides are cloned.
 
 ***
-Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](wiki/Appearance-Options) , [Navigation](wiki/Navigation-Options) , [Slideshow](wiki/Slideshow-Options) , [Callbacks & Events](wiki/Callbacks-and-Events) , [[Video]] , [Interactivity & Misc](wiki/Interactivity-and-Miscellaneous-Options) ) [Change](wiki/Change-Log) | [[Credits]]
+Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](Appearance-Options) , [Navigation](Navigation-Options) , [Slideshow](Slideshow-Options) , [Callbacks & Events](Callbacks-and-Events) , [[Video]], [[FX]] , [Interactivity & Misc](Interactivity-and-Miscellaneous-Options) ) [Change](Change-Log) | [[Credits]]
