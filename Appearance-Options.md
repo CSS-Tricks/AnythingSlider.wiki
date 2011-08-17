@@ -30,6 +30,13 @@ Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](Appearance-Optio
      * If you want each panel to vary in size, then you can set these sizes in the CSS. Look in the `page.css` file under "Set slider2 panel sizes". Also, each panel (li) will have a `panel` class by default, but to target specific panels, you will need to add these classes manually as it is in the slider#2 demo.
      * Images in the panel will not be resized, so if the panel dimensions do not match the image size, the image will be cropped.
 <br><br>
+* `vertical : false`
+  * Setting this option to `true` will switch the slides from their usual horizontal scrolling, to vertical scrolling.
+  * The up and down keyboard arrows are enabled when this option is true.
+  * The scrolling is applied to ALL of the slides. I think it would be a mess to mix the scrolling; but if that is what you want then I'd suggest checking out this pure [css3 3d slider](http://hakim.se/experiments/css3-3d-slideshow) by Hakim - sadly, it is currently only supported by webkit browsers.
+  * Another problem is that the `showMultiple` option doesn't currently work with more than one panel, so this limit is applied.
+  * Thanks to [Caroline-Elisa](https://github.com/Caroline-Elisa) for suggesting this enhancement.
+<br><br>
 * `showMultiple : false`
   * Set this value to a number greater than one and it will show that many slides at once, set it to false to only show one.
   * When set to a number, AnythingSlider will show that number of slides within the view port.
