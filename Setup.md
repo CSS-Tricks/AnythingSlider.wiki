@@ -16,6 +16,7 @@ $('#slider').anythingSlider({
   theme               : "default", // Theme name
   expand              : false,     // If true, the entire slider will expand to fit the parent element
   resizeContents      : true,      // If true, solitary images/objects in the panel will expand to fit the viewport
+  vertical            : false,     // If true, all panels will slide vertically; they slide horizontally otherwise
   showMultiple        : false,     // Set this value to a number and it will show that many slides at once
   easing              : "swing",   // Anything other than "linear" or "swing" requires the easing plugin or jQuery UI
 
