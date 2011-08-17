@@ -1,4 +1,4 @@
-Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](Appearance-Options) , [Navigation](Navigation-Options) , [Slideshow](Slideshow-Options) , [Callbacks & Events](Callbacks-and-Events) , [[Video]] , [Interactivity & Misc](Interactivity-and-Miscellaneous-Options) ) [Change](Change-Log) | [[Credits]]
+Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](Appearance-Options) , [Navigation](Navigation-Options) , [Slideshow](Slideshow-Options) , [Callbacks & Events](Callbacks-and-Events) , [[Video]], [[FX]] , [Interactivity & Misc](Interactivity-and-Miscellaneous-Options) ) [Change](Change-Log) | [[Credits]]
 ##**Sections**
 
 1. Video options
@@ -10,21 +10,21 @@ Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](Appearance-Optio
 
 ##**Video Options**
 
-* `resumeOnVideoEnd : true`
- * This option works on videos supported by the video extension and for videos contained inside the slider.
- * If this option is true and the slideshow is actively playing and a supported video is playing, the slideshow will pause until the video has completed.
- * If false, the slideshow will continue to run even if a video is playing.
- * It may be possible to add this functionality for other video types, but they must have a javascript API to pass information from the video player to javascript.
-<br><br>
-* `addWmodeToObject : "opaque"`
- * If your slider has an embedded object, the script will automatically add a wmode parameter with this setting
- * Change this option to `"transparent"` if you have images or elements that overlap the video.
-<br><br>
-* `isVideoPlaying : function(base){ return false; }`
- * This function gets replaced by the video extension, but you can add your own custom function if you aren't using the video extension and want to pause the slideshow under certain conditions.
- * The function must return true if the video is playing. When it does the slideshow pause.
- * The function must return false before the slideshow will continue to play.
- * This function is called at an interval that is half of the `delay` option value (e.g. if `delay` is `3000`, the interval will be `1500` milliseconds).
+###resumeOnVideoEnd (true)
+* This option works on videos supported by the video extension and for videos contained inside the slider.
+* If this option is true and the slideshow is actively playing and a supported video is playing, the slideshow will pause until the video has completed.
+* If false, the slideshow will continue to run even if a video is playing.
+* It may be possible to add this functionality for other video types, but they must have a javascript API to pass information from the video player to javascript.
+
+###addWmodeToObject ("opaque")
+* If your slider has an embedded object, the script will automatically add a wmode parameter with this setting
+* Change this option to `"transparent"` if you have images or elements that overlap the video.
+
+###isVideoPlaying (function(base){ return false; })
+* This function gets replaced by the video extension, but you can add your own custom function if you aren't using the video extension and want to pause the slideshow under certain conditions.
+* The function must return true if the video is playing. When it does the slideshow pause.
+* The function must return false before the slideshow will continue to play.
+* This function is called at an interval that is half of the `delay` option value (e.g. if `delay` is `3000`, the interval will be `1500` milliseconds).
 
 ##**Using the Video Extension**
 
@@ -249,4 +249,4 @@ $('#slider').anythingSlider({
 * Coming Soon!
 
 ***
-Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](Appearance-Options) , [Navigation](Navigation-Options) , [Slideshow](Slideshow-Options) , [Callbacks & Events](Callbacks-and-Events) , [[Video]] , [Interactivity & Misc](Interactivity-and-Miscellaneous-Options) ) [Change](Change-Log) | [[Credits]]
+Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](Appearance-Options) , [Navigation](Navigation-Options) , [Slideshow](Slideshow-Options) , [Callbacks & Events](Callbacks-and-Events) , [[Video]], [[FX]] , [Interactivity & Misc](Interactivity-and-Miscellaneous-Options) ) [Change](Change-Log) | [[Credits]]
