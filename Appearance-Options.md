@@ -1,4 +1,4 @@
-Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](Appearance-Options) , [Navigation](Navigation-options) , [Slideshow](Slideshow-Options) , [Callbacks & Events](Callbacks-and-Events) , [[Video]], [[FX]] , [Interactivity & Misc](Interactivity-and-Miscellaneous-Options) ) [Change](Change-log) | [[Credits]]
+Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](Appearance-Options) , [Navigation](Navigation-options) , [Slideshow](Slideshow-Options) , [Callbacks](Callbacks-and-Events) , [[Video]], [[FX]] , [Interactivity](Interactivity-and-Miscellaneous-Options) ) | [[Themes]] | [Change](Change-log) | [[Credits]]
 
 ##**General**
 
@@ -159,4 +159,4 @@ Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](Appearance-Optio
 * Note the width-to-height ratio is kept around 16:9 (wide screen aspect ratio) for the demo's pictures, but you can use any ratio you desire.
 
 ***
-Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](Appearance-Options) , [Navigation](Navigation-options) , [Slideshow](Slideshow-Options) , [Callbacks & Events](Callbacks-and-Events) , [[Video]], [[FX]] , [Interactivity & Misc](Interactivity-and-Miscellaneous-Options) ) [Change](Change-log) | [[Credits]]
+Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](Appearance-Options) , [Navigation](Navigation-options) , [Slideshow](Slideshow-Options) , [Callbacks](Callbacks-and-Events) , [[Video]], [[FX]] , [Interactivity](Interactivity-and-Miscellaneous-Options) ) | [[Themes]] | [Change](Change-log) | [[Credits]]
