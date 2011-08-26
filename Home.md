@@ -1,4 +1,4 @@
-Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](Appearance-Options) , [Navigation](Navigation-options) , [Slideshow](Slideshow-Options) , [Callbacks & Events](Callbacks-and-Events) , [[Video]], [[FX]] , [Interactivity & Misc](Interactivity-and-Miscellaneous-Options) ) [Change](Change-log) | [[Credits]]
+Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](Appearance-Options) , [Navigation](Navigation-options) , [Slideshow](Slideshow-Options) , [Callbacks](Callbacks-and-Events) , [[Video]], [[FX]] , [Interactivity](Interactivity-and-Miscellaneous-Options) ) | [[Themes]] | [Change](Change-log) | [[Credits]]
 
 ##**AnythingSlider jQuery Plugin**
 
@@ -75,12 +75,12 @@ This new AnythingSlider is an attempt at bringing together the functionality of 
 
 ##**Known Problems**
 
-* Adding a video into the first or last slide will cause an error in IE8. 
+* Adding flash or video into the first or last slide will cause an error in IE8. 
  * This problem is due to a problem with jQuery v1.5+ and does not occur in older jQuery versions - [bug report](http://bugs.jquery.com/ticket/9587)
  * To get around this problem you have a few options:
-     * Don't have a video object in the first or last slide. If using YouTube or Vimeo, switch to the new iframe format.
+     * Don't have an `<object>` in the first or last slide. If using YouTube or Vimeo, switch to the new iframe format.
      * Use jQuery 1.4.4 or older - the error doesn't occur.
      * Set your `infiniteSlides` option to `false` - no slides are cloned.
 
 ***
-Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](Appearance-Options) , [Navigation](Navigation-options) , [Slideshow](Slideshow-Options) , [Callbacks & Events](Callbacks-and-Events) , [[Video]], [[FX]] , [Interactivity & Misc](Interactivity-and-Miscellaneous-Options) ) [Change](Change-log) | [[Credits]]
+Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](Appearance-Options) , [Navigation](Navigation-options) , [Slideshow](Slideshow-Options) , [Callbacks](Callbacks-and-Events) , [[Video]], [[FX]] , [Interactivity](Interactivity-and-Miscellaneous-Options) ) | [[Themes]] | [Change](Change-log) | [[Credits]]
