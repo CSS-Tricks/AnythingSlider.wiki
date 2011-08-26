@@ -1,6 +1,17 @@
-Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](Appearance-Options) , [Navigation](Navigation-options) , [Slideshow](Slideshow-Options) , [Callbacks & Events](Callbacks-and-Events) , [[Video]], [[FX]] , [Interactivity & Misc](Interactivity-and-Miscellaneous-Options) ) [Change](Change-log) | [[Credits]]
+Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](Appearance-Options) , [Navigation](Navigation-options) , [Slideshow](Slideshow-Options) , [Callbacks](Callbacks-and-Events) , [[Video]], [[FX]] , [Interactivity](Interactivity-and-Miscellaneous-Options) ) | [[Themes]] | [Change](Change-log) | [[Credits]]
 
 ***
+
+###Version 1.7.11
+
+* Fixed a problem with the "fade" fx. See [issue #171](https://github.com/ProLoser/AnythingSlider/issues/171).
+  * In older versions, the size parameter was ignored; but with the changes in 1.7.11, it became required and now follows the same format as all of the other effects.
+  * The value is actually an opacity to use and must be included if adding a time or easing effect.
+
+     ```javascript
+// '.selector' : [ 'fade', 'opacity', 'time', 'easing' ]
+'.selector' : [ 'fade', '', 500, 'easeInOutCirc' ] // opacity number between 0 and 1 (default is 1, so using '' will set the value to 1)
+```
 
 ###Version 1.7.10
 
@@ -455,4 +466,4 @@ $('#slider').anythingSlider(4, function(slider){
 * First version
 
 ***
-Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](Appearance-Options) , [Navigation](Navigation-options) , [Slideshow](Slideshow-Options) , [Callbacks & Events](Callbacks-and-Events) , [[Video]], [[FX]] , [Interactivity & Misc](Interactivity-and-Miscellaneous-Options) ) [Change](Change-log) | [[Credits]]
+Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](Appearance-Options) , [Navigation](Navigation-options) , [Slideshow](Slideshow-Options) , [Callbacks](Callbacks-and-Events) , [[Video]], [[FX]] , [Interactivity](Interactivity-and-Miscellaneous-Options) ) | [[Themes]] | [Change](Change-log) | [[Credits]]
