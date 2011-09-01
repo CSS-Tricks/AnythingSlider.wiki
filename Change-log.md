@@ -2,16 +2,51 @@ Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](Appearance-Optio
 
 ***
 
-###Version 1.7.11
+###Version 1.7.11.3
 
-* Fixed a problem with the "fade" fx. See [issue #171](https://github.com/ProLoser/AnythingSlider/issues/171).
+* Updated the FX extension
+
+  * When the `animationTime` is set to zero, the "fade" out effect occurred immediately. The fx extension has been updated to use the default time instead.
+  * Updated the <a href="http://jsfiddle.net/Mottie/Cm479/2144/">fade FX demo</a> to use `delayBeforeAnimate` to allow the current image to fade out before transitioning.
+
+###Version 1.7.11.2
+
+* Added a local copy of jQuery with fallback.
+
+###Version 1.7.11.1
+
+* Fixed a problem with the "fade" fx. See <a href="https://github.com/ProLoser/AnythingSlider/issues/171">issue #171</a>.
   * In older versions, the size parameter was ignored; but with the changes in 1.7.11, it became required and now follows the same format as all of the other effects.
   * The value is actually an opacity to use and must be included if adding a time or easing effect.
 
-     ```javascript
+    ```javascript
 // '.selector' : [ 'fade', 'opacity', 'time', 'easing' ]
 '.selector' : [ 'fade', '', 500, 'easeInOutCirc' ] // opacity number between 0 and 1 (default is 1, so using '' will set the value to 1)
 ```
+
+###Version 1.7.11
+
+* Updated the FX extension:
+  * Added <code>grow</code> option that allows for growing text - like in the movies! *popcorn*
+  * Allow ability to set multiple sizes for the grow and expand fx by simply separating the two values with a comma. If only one value is present, the fx will use that value (left side of the comma) as described below.
+
+    ```javascript
+// '.selector' : [ 'effect(s)', 'distance/size', 'time', 'easing' ]
+'.selector' : [ 'grow', '24px, 80px' ]   // 'original text size, fx size'
+'.selector' : [ 'expand', '10%, 100%' ], // 'fx size, original size'
+```
+
+  * The difference between grow and expand is that grow changes the font size whereas expand changes the width and height.
+  * Added ability to set the <code>fade</code> ending opacity.
+
+    ```javascript
+// '.selector' : [ 'effect(s)', 'distance/size', 'time', 'easing' ]
+'.selector' : [ 'fade', '0.8' ] // opacity number between 0 and 1
+```
+
+  * Changed the intro fx from being initialized immediately to occurring when the page has finished loading.
+
+* Fixed a problem that occurs when <code>resizeContents</code> is false and the slide content has padding and/or margins.
 
 ###Version 1.7.10
 
