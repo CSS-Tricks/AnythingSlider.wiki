@@ -1,6 +1,8 @@
 Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](Appearance-Options) , [Navigation](Navigation-options) , [Slideshow](Slideshow-Options) , [Callbacks](Callbacks-and-Events) , [[Video]], [[FX]] , [Interactivity](Interactivity-and-Miscellaneous-Options) ) | [[Themes]] | [Change](Change-log) | [[Credits]]
 
-AnythingSlider comes with six included themes, but it should be relatively easy to modify a theme or create your own. You can find [additional themes here](http://mottie.github.com/AnythingSlider-Themes/). This page will cover the elements and classes that are added to every AnythingSlider
+* AnythingSlider comes with six included themes, but it should be relatively easy to modify a theme or create your own.
+* You can find [additional themes here](http://mottie.github.com/AnythingSlider-Themes/).
+* This page will cover the elements and classes that are added to every AnythingSlider
 
 Starting this with basic markup:
 
