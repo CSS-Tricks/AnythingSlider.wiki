@@ -36,7 +36,8 @@ This new AnythingSlider is an attempt at bringing together the functionality of 
 
 ###**Functionality**
 * [Activate/Deactive](http://jsfiddle.net/Mottie/Cm479/4/) (see [issue #85](https://github.com/ProLoser/AnythingSlider/issues/85))
-* [Add Mobile Swipe](http://jsfiddle.net/Mottie/Cm479/5/) (Not tested: Include [jQuery Mobile](http://jquerymobile.com/ for swipe support)).
+* [Swipe Support](http://jsfiddle.net/Mottie/Cm479/5/) - Arrows only, using jQuery Mobile ([jQuery Mobile](http://jquerymobile.com/ for swipe support)).
+* [Swipe Support](http://jsfiddle.net/Mottie/VM8XG/1506/) - Entire slider window, done without using jQuery Mobile.
 * [Flickr Feed to AnythingSlider](http://jsfiddle.net/Cm479/248/) - Thanks to [Jamy & TheDoc](http://css-tricks.com/forums/discussion/12725/anythingslider-json-flickr-addition-ie-not-joining-the-party).
 * [Lazy Image Loading](http://jsfiddle.net/Mottie/Cm479/6/) - Images in cloned panels are allowed to load, but the other unseen images aren't loaded until the panel comes into view.
 * [Resizable Accordion](http://jsfiddle.net/Mottie/Cm479/7/) - Resize AnythingSlider height to match accordion height.
