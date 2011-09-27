@@ -1,6 +1,19 @@
 Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](Appearance-Options) , [Navigation](Navigation-options) , [Slideshow](Slideshow-Options) , [Callbacks](Callbacks-and-Events) , [[Video]], [[FX]] , [Interactivity](Interactivity-and-Miscellaneous-Options) ) | [[Themes]] | [Change](Change-log) | [[Credits]]
 
 ***
+###Version 1.7.12
+
+* Clicking links inside of a slide when mulitple slides are showing will no longer change the slider. Fix for [issue #187](https://github.com/ProLoser/AnythingSlider/issues/187).
+* Updated how the navigation width was calculated when <code>navigationSize</code> is set so the [new tabs-light and tabs-dark themes](https://github.com/Mottie/AnythingSlider-Themes) tab widths are calculated a bit more accurately - but it's still not perfect.
+
+###Version 1.7.11.5
+
+* Updated the AnythingSlider css file to restore the overflow setting after the slider has initialized. Fix for [issue #183](https://github.com/ProLoser/AnythingSlider/issues/183). Thanks sawmac!
+* This fixes a problem created in the previous update.
+
+###Version 1.7.11.4
+
+* Updated the AnythingSlider css file to include the flash of unstyled content (FOUC) method 1 from the [FAQ page](https://github.com/ProLoser/AnythingSlider/wiki/FAQ).
 
 ###Version 1.7.11.3
 
@@ -19,9 +32,10 @@ Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](Appearance-Optio
   * In older versions, the size parameter was ignored; but with the changes in 1.7.11, it became required and now follows the same format as all of the other effects.
   * The value is actually an opacity to use and must be included if adding a time or easing effect.
 
-    ```javascript
-// '.selector' : [ 'fade', 'opacity', 'time', 'easing' ]
-'.selector' : [ 'fade', '', 500, 'easeInOutCirc' ] // opacity number between 0 and 1 (default is 1, so using '' will set the value to 1)
+        ```javascript
+        // '.selector' : [ 'fade', 'opacity', 'time', 'easing' ]
+        // opacity number between 0 and 1 (default is 1, so using '' will set the value to 1)
+        '.selector' : [ 'fade', '', 500, 'easeInOutCirc' ]
 ```
 
 ###Version 1.7.11
@@ -30,18 +44,18 @@ Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](Appearance-Optio
   * Added <code>grow</code> option that allows for growing text - like in the movies! *popcorn*
   * Allow ability to set multiple sizes for the grow and expand fx by simply separating the two values with a comma. If only one value is present, the fx will use that value (left side of the comma) as described below.
 
-    ```javascript
-// '.selector' : [ 'effect(s)', 'distance/size', 'time', 'easing' ]
-'.selector' : [ 'grow', '24px, 80px' ]   // 'original text size, fx size'
-'.selector' : [ 'expand', '10%, 100%' ], // 'fx size, original size'
+        ```javascript
+        // '.selector' : [ 'effect(s)', 'distance/size', 'time', 'easing' ]
+        '.selector' : [ 'grow', '24px, 80px' ]   // 'original text size, fx size'
+        '.selector' : [ 'expand', '10%, 100%' ], // 'fx size, original size'
 ```
 
   * The difference between grow and expand is that grow changes the font size whereas expand changes the width and height.
   * Added ability to set the <code>fade</code> ending opacity.
 
-    ```javascript
-// '.selector' : [ 'effect(s)', 'distance/size', 'time', 'easing' ]
-'.selector' : [ 'fade', '0.8' ] // opacity number between 0 and 1
+        ```javascript
+        // '.selector' : [ 'effect(s)', 'distance/size', 'time', 'easing' ]
+        '.selector' : [ 'fade', '0.8' ] // opacity number between 0 and 1
 ```
 
   * Changed the intro fx from being initialized immediately to occurring when the page has finished loading.
@@ -185,12 +199,12 @@ $('#slider').anythingSlider('#quotes');
   * This prevents the plugin from appending the stylesheet to the head of the document and overriding the IE stylesheet.
 * Changed the plugin so that an unordered list is no longer mandatory. The plugin will now look for the immediate children of the slider element. So this is now possible:
 
-```html
-<div id="slider">
-  <div><!-- slide content --></div>
-  <div><!-- slide content --></div>
-  <div><!-- slide content --></div>
-</div>
+    ```html
+    <div id="slider">
+      <div><!-- slide content --></div>
+      <div><!-- slide content --></div>
+      <div><!-- slide content --></div>
+    </div>
 ```
 
 * The method to initialize and control the slider hasn't changed.
@@ -274,23 +288,27 @@ $('#slider').anythingSlider('#quotes');
 * Fixed easing on the first slide. Fix for [issue #61](https://github.com/ProLoser/AnythingSlider/issues/61).
 * `currentPage` now shows the correct number during events. Fix for [issue #69](https://github.com/ProLoser/AnythingSlider/issues/69).
 * Fixed a minor problem with the FX extension fade. Regular base FX expect a size to be the second parameter, and since there is no size for 'fade' it now uses the second parameter for time. So, now this is possible:
-```javascript
-$('#slider1')
- .anythingSlider({
-  animationTime : 0
- })
- .anythingSliderFx({
-  '.panel' : [ 'fade', 1000, 'easeOutCirc' ] // target the entire panel
- });
+
+    ```javascript
+    $('#slider1')
+     .anythingSlider({
+      animationTime : 0
+     })
+     .anythingSliderFx({
+      '.panel' : [ 'fade', 1000, 'easeOutCirc' ] // target the entire panel
+     });
 ```
-  The above code will fade out the current panel and fade in the next. But it does require some extra CSS to set the opacity of all panels to zero, otherwise the fading animation won't occur until the second time through the panels.
-```html
-<style type="text/css">
- #slider1 .panel { opacity: 0; }
- #slider1 .panel.activePage { opacity: 1; } /* make sure active panel is visible */
-</style>
+
+    The above code will fade out the current panel and fade in the next. But it does require some extra CSS to set the opacity of all panels to zero, otherwise the fading animation won't occur until the second time through the panels.
+
+    ```html
+    <style type="text/css">
+     #slider1 .panel { opacity: 0; }
+     #slider1 .panel.activePage { opacity: 1; } /* make sure active panel is visible */
+    </style>
 ```
-It's not ideal, but it does make it possible to have a fade transition between slides, just not a crossfade transition.
+
+    It's not ideal, but it does make it possible to have a fade transition between slides, just not a crossfade transition.
 
 ###Version 1.5.7.4
 
@@ -343,11 +361,11 @@ It's not ideal, but it does make it possible to have a fade transition between s
 ###Version 1.5.6.3
 * Added a callback function to the external slider controller, so this is now possible:
 
- ```javascript
-$('#slider').anythingSlider(4, function(slider){
- // "slider" is the same object used in the other callbacks and event triggers
- alert('Now on page ' + slider.currentPage);
-});
+    ```javascript
+    $('#slider').anythingSlider(4, function(slider){
+     // "slider" is the same object used in the other callbacks and event triggers
+     alert('Now on page ' + slider.currentPage);
+    });
 ```
 
 ###Version 1.5.6.2
