@@ -67,60 +67,60 @@ Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](Appearance-Optio
 * Here are a few examples:
   * Just return "Panel #" plus the panel number:
 
-    ```javascript
- $('#slider1').anythingSlider({
-  navigationFormatter : function(index, panel){
-   return " Panel #" + index; // This would have each tab with the text 'Panel #X' where X = index
-  }
- });
+        ```javascript
+        $('#slider1').anythingSlider({
+          navigationFormatter : function(index, panel){
+            return " Panel #" + index; // This would have each tab with the text 'Panel #X' where X = index
+          }
+        });
 ```
 
   * Return the tab name from an indexed array:
 
-    ```javascript
- $('#slider2').anythingSlider({
-  navigationFormatter : function(index, panel){ // Format navigation labels with text
-   return ['Recipe', 'Quote', 'Image', 'Quote #2', 'Image #2'][index - 1];
-  }
- });
+        ```javascript
+        $('#slider2').anythingSlider({
+          navigationFormatter : function(index, panel){ // Format navigation labels with text
+            return ['Recipe', 'Quote', 'Image', 'Quote #2', 'Image #2'][index - 1];
+          }
+        });
 ```
 
   * Return thumbnail image HTML:
 
-    ```javascript
- $('#slider1').anythingSlider({
-  navigationFormatter : function(i, panel){
-   return '<img src="images/th-slide-' + ['civil-1', 'env-1', 'civil-2', 'env-2'][i-1] + '.jpg">';
-  }
- });
+        ```javascript
+        $('#slider1').anythingSlider({
+          navigationFormatter : function(i, panel){
+            return '<img src="images/th-slide-' + ['civil-1', 'env-1', 'civil-2', 'env-2'][i-1] + '.jpg">';
+          }
+        });
 ```
 
   * Return the text from a header inside the panel. Given this HTML:
 
-     ```html
- <ul id="slider1">
-  <li><h2>Title1</h2><div class="text">Put anything you want here</div></li>
-  <li><h2>Image</h2><img src="image1.jpg" /></li>
-  <li>
-   <div class="list">
-    <h2>Title2</h2>
-    <ul>
-     <li>List item #1</li>
-     <li>List item #2</li>
-    </ul>
-   </div>
-  </li>
- </ul>
+        ```html
+        <ul id="slider1">
+          <li><h2>Title1</h2><div class="text">Put anything you want here</div></li>
+          <li><h2>Image</h2><img src="image1.jpg" /></li>
+          <li>
+            <div class="list">
+              <h2>Title2</h2>
+              <ul>
+                <li>List item #1</li>
+                <li>List item #2</li>
+              </ul>
+            </div>
+          </li>
+        </ul>
 ```
 
-    This is the navigationFormatter to match it. The formatter will return the text from inside the H2 tag and add it as the link text:
+        This is the navigationFormatter to match it. The formatter will return the text from inside the H2 tag and add it as the link text:
 
-    ```javascript
- $('#slider1').anythingSlider({
-  navigationFormatter : function(i, panel){
-   return panel.find('h2').text();
-  }
- });
+        ```javascript
+        $('#slider1').anythingSlider({
+          navigationFormatter : function(i, panel){
+            return panel.find('h2').text();
+          }
+        });
 ```
 
 ###navigationSize (false)
@@ -134,18 +134,18 @@ Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](Appearance-Optio
 * To scroll the navigation window to a specific navigation tab (set to the left side of the window), use this function:
 
     ```javascript
-// Change the # to make that navigation tab viewable (left side of the window)
-$('#slider').data('AnythingSlider').navWindow(4);
+    // Change the # to make that navigation tab viewable (left side of the window)
+    $('#slider').data('AnythingSlider').navWindow(4);
 ```
 
     or if you want to have the current navigation tab always in view when changing slides, add this to the initialization code:
 
     ```javascript
-$('#slider').anythingSlider({
-  onSlideComplete: function(slider) {
-    slider.navWindow( slider.currentPage );
-  },
-});
+    $('#slider').anythingSlider({
+      onSlideComplete: function(slider) {
+        slider.navWindow( slider.currentPage );
+      },
+    });
 ```
 
 ***
