@@ -4,7 +4,7 @@ Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](Appearance-Optio
 * You can find [additional themes here](http://mottie.github.com/AnythingSlider-Themes/).
 * This page will cover the elements and classes that are added to every AnythingSlider
 
-Starting this with basic markup:
+Starting this with basic markup (note the UL & LI's can be replaced by any HTML tags, e.g. div):
 
 ```html
 <ul id="slider">
