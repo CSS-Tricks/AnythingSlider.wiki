@@ -15,7 +15,7 @@ Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](Appearance-Optio
 
 This "flickering" is called the Flash Of Unstyled Content (or FOUC) and is common when css/js is kicking in during the initial page load of some websites. There are two methods you can use to prevent this:
 
-### *Method 1* ([Demo](http://jsfiddle.net/Mottie/Cm479/13/))
+### *Method 1* ([Demo](http://jsfiddle.net/Mottie/Cm479/13/)) - Added to Version 1.7.11.5+
 
 Set the width, height and overflow of the UL in the css. The width and height should match the initial slider width and height. Best for those with javascript disabled. Here is an example, adjust the css width and height to match your dimensions:
 
