@@ -25,6 +25,7 @@ Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](Appearance-Optio
 * [International Student Volunteers](http://www.isvonline.org/)
 * [Must-see Brazil](http://brasilimperdivel.tur.br/)
 * [Studio Elkasim](http://www.elkasim.net/)
+* [Chevrolet](http://www.chevrolet.com/)
 
 ***
 Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](Appearance-Options) , [Navigation](Navigation-options) , [Slideshow](Slideshow-Options) , [Callbacks](Callbacks-and-Events) , [[Video]], [[FX]] , [Interactivity](Interactivity-and-Miscellaneous-Options) ) | [[Themes]] | [Change](Change-log) | [[Credits]]
