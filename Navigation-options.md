@@ -73,7 +73,7 @@ Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](Appearance-Optio
             return " Panel #" + index; // This would have each tab with the text 'Panel #X' where X = index
           }
         });
-```
+        ```
 
   * Return the tab name from an indexed array:
 
@@ -83,7 +83,7 @@ Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](Appearance-Optio
             return ['Recipe', 'Quote', 'Image', 'Quote #2', 'Image #2'][index - 1];
           }
         });
-```
+        ```
 
   * Return thumbnail image HTML:
 
@@ -93,7 +93,7 @@ Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](Appearance-Optio
             return '<img src="images/th-slide-' + ['civil-1', 'env-1', 'civil-2', 'env-2'][i-1] + '.jpg">';
           }
         });
-```
+        ```
 
   * Return the text from a header inside the panel. Given this HTML:
 
@@ -111,7 +111,7 @@ Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](Appearance-Optio
             </div>
           </li>
         </ul>
-```
+        ```
 
         This is the navigationFormatter to match it. The formatter will return the text from inside the H2 tag and add it as the link text:
 
@@ -121,7 +121,7 @@ Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](Appearance-Optio
             return panel.find('h2').text();
           }
         });
-```
+        ```
 
 ###navigationSize (false)
 * New in version 1.7.5.
@@ -136,7 +136,7 @@ Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](Appearance-Optio
     ```javascript
     // Change the # to make that navigation tab viewable (left side of the window)
     $('#slider').data('AnythingSlider').navWindow(4);
-```
+    ```
 
     or if you want to have the current navigation tab always in view when changing slides, add this to the initialization code:
 
@@ -146,7 +146,7 @@ Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](Appearance-Optio
         slider.navWindow( slider.currentPage );
       },
     });
-```
+    ```
 
 ***
 Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](Appearance-Options) , [Navigation](Navigation-options) , [Slideshow](Slideshow-Options) , [Callbacks](Callbacks-and-Events) , [[Video]], [[FX]] , [Interactivity](Interactivity-and-Miscellaneous-Options) ) | [[Themes]] | [Change](Change-log) | [[Credits]]
