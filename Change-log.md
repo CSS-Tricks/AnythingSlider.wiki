@@ -36,7 +36,7 @@ Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](Appearance-Optio
         // '.selector' : [ 'fade', 'opacity', 'time', 'easing' ]
         // opacity number between 0 and 1 (default is 1, so using '' will set the value to 1)
         '.selector' : [ 'fade', '', 500, 'easeInOutCirc' ]
-```
+        ```
 
 ###Version 1.7.11
 
@@ -48,7 +48,7 @@ Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](Appearance-Optio
         // '.selector' : [ 'effect(s)', 'distance/size', 'time', 'easing' ]
         '.selector' : [ 'grow', '24px, 80px' ]   // 'original text size, fx size'
         '.selector' : [ 'expand', '10%, 100%' ], // 'fx size, original size'
-```
+        ```
 
   * The difference between grow and expand is that grow changes the font size whereas expand changes the width and height.
   * Added ability to set the <code>fade</code> ending opacity.
@@ -56,7 +56,7 @@ Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](Appearance-Optio
         ```javascript
         // '.selector' : [ 'effect(s)', 'distance/size', 'time', 'easing' ]
         '.selector' : [ 'fade', '0.8' ] // opacity number between 0 and 1
-```
+        ```
 
   * Changed the intro fx from being initialized immediately to occurring when the page has finished loading.
 
@@ -76,11 +76,11 @@ Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](Appearance-Optio
 * AnythingSlider will now accept an ID or classname to target a specific panel in the slider. Callbacks can also be included. Here is an example:
 
     ```javascript
-// original method
-$('#slider').anythingSlider(4);
-// additional method
-$('#slider').anythingSlider('#quotes');
-```
+    // original method
+    $('#slider').anythingSlider(4);
+    // additional method
+    $('#slider').anythingSlider('#quotes');
+    ```
 
 * Updated FX extension
   * Fixed a problem with the "expand" effect in the FX extension where the height would not change in some browsers.
@@ -205,7 +205,7 @@ $('#slider').anythingSlider('#quotes');
       <div><!-- slide content --></div>
       <div><!-- slide content --></div>
     </div>
-```
+    ```
 
 * The method to initialize and control the slider hasn't changed.
 
@@ -297,7 +297,7 @@ $('#slider').anythingSlider('#quotes');
      .anythingSliderFx({
       '.panel' : [ 'fade', 1000, 'easeOutCirc' ] // target the entire panel
      });
-```
+     ```
 
     The above code will fade out the current panel and fade in the next. But it does require some extra CSS to set the opacity of all panels to zero, otherwise the fading animation won't occur until the second time through the panels.
 
@@ -306,7 +306,7 @@ $('#slider').anythingSlider('#quotes');
      #slider1 .panel { opacity: 0; }
      #slider1 .panel.activePage { opacity: 1; } /* make sure active panel is visible */
     </style>
-```
+    ```
 
     It's not ideal, but it does make it possible to have a fade transition between slides, just not a crossfade transition.
 
@@ -366,7 +366,7 @@ $('#slider').anythingSlider('#quotes');
      // "slider" is the same object used in the other callbacks and event triggers
      alert('Now on page ' + slider.currentPage);
     });
-```
+    ```
 
 ###Version 1.5.6.2
 * Fixed a problem with the locked slide show - it should continue with all slides now after a user interacts with it.
