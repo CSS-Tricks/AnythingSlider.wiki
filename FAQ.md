@@ -8,7 +8,7 @@ Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](Appearance-Optio
 * How do I get the slider to play through my slides, then return to the first one and stop?
 * Why aren't the contents of my slider showing properly, or why are the dimensions of my slider off?
 * Why doesn't AnythingSlider show my images in Chrome and Safari?
-* Why does my AnythingSlider malfunction after X number of slides (past 10,000 pixels from the start)?
+* Why does my AnythingSlider malfunction after X number of slides (past 10,000 or 32,766 pixels from the start)?
 * AnythingSlider is starting from the last panel instead of the first. How do I fix it?
 
 ##**How do I prevent image flickering on page initialization?**
@@ -171,9 +171,16 @@ Additionally, if the `resizeContents` option is set to `false`, each panel dimen
 
 When this problem occurs the slider in Chrome and Safari ends up only showing the arrow buttons and a collapsed border. This happens because those browsers initialize too fast, so that the images haven't even started loading. You can fix this by (1) defining all of your image dimensions inline or in the css, or (2) by using `$(window).load(function(){...})` instead of `$(document).ready(function(){...})`.
 
-##**Why does my AnythingSlider malfunction after X number of slides (past 10,000 pixels from the start)?**
+##**Why does my AnythingSlider malfunction after X number of slides?**
 
-There was a [bug in jQuery](http://bugs.jquery.com/ticket/7193) prior to version 1.5 that never returned a negative left value of more than 10,000 pixels. So for a short time the plugin was changed to use `scrollLeft` instead of `left` to bypass this issue, but that also had problems (see the next FAQ entry). So, if you have this issue (brought up in [issue #97](https://github.com/ProLoser/AnythingSlider/issues/97)), please upgrade to the newest jQuery and AnythingSlider versions. 
+If the problem is when the slides are just past **10,000 pixels** from the start, then it is due to a [bug in jQuery](http://bugs.jquery.com/ticket/7193), which existed prior to version 1.5. It never returned a negative left value of more than 10,000 pixels. So for a short time the plugin was changed to use `scrollLeft` instead of `left` to bypass this issue, but that also had problems (see the next FAQ entry). So, if you have this issue (brought up in [issue #97](https://github.com/ProLoser/AnythingSlider/issues/97)), please upgrade to the newest jQuery and AnythingSlider versions. 
+
+If the problem occurs when the total width of all of your slides is over **32,766 pixels**, then it is because of Opera's total width restriction. Any slides that overflowing this width will wrap to the next line. The reason for this is due to a restriction imposed by Opera - try [this demo](http://jsfiddle.net/Mottie/Cm479/19/embedded/result/) in Opera to see what happens. If you don't care about this issue in Opera, then you can remove this restriction by removing [these lines](https://github.com/ProLoser/AnythingSlider/blob/master/css/anythingslider.css#L20) from the "anythingslider.css" file:
+
+```css
+/* Opera width restriction */
+.anythingBase { max-width: 32766px; }
+```
 
 ##**AnythingSlider is starting from the last panel instead of the first. How do I fix it?**
 
