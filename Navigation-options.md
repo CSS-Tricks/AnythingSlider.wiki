@@ -144,7 +144,7 @@ Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](Appearance-Optio
     $('#slider').anythingSlider({
       onSlideComplete: function(slider) {
         slider.navWindow( slider.currentPage );
-      },
+      }
     });
     ```
 
