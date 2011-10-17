@@ -78,10 +78,10 @@ This new AnythingSlider is an attempt at bringing together the functionality of 
 ##**Known Problems**
 
 * Adding flash or video into the first or last slide will cause an error in IE8. 
- * This problem is due to a problem with jQuery v1.5+ and does not occur in older jQuery versions - [bug report](http://bugs.jquery.com/ticket/9587)
+ * This problem is due to a problem with jQuery versions 1.5 to 1.6.2 - [bug report](http://bugs.jquery.com/ticket/9587)
  * To get around this problem you have a few options:
      * Don't have an `<object>` in the first or last slide. If using YouTube or Vimeo, switch to the new iframe format.
-     * Use jQuery 1.4.4 or older - the error doesn't occur.
+     * Use jQuery version 1.6.3+ - the error doesn't occur.
      * Set your `infiniteSlides` option to `false` - no slides are cloned.
 
 ***
