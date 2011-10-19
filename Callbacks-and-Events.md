@@ -57,9 +57,13 @@ Triggered event : `'slide_complete', function(event, slider){ ... }` (The 'slide
 * jQuery object of the AnythingSlider controls (includes navigation tabs and slideshow play/stop link).
 * This targets the controls even if they are appended elsewhere (see `appendControlsTo`).
 
+###slider.targetPage
+* Target page (non-cloned page) set before the slider animates.
+* This variable is available during "slide_init", "slide_begin" and "slide_complete" events.
+
 ###slider.$targetPage
 * jQuery object of the target page (non-cloned page).
-* This variable is available during "slide_init", "slide_begin" and "slide_complete" events.
+* This is the same page as defined in `slider.targetPage`.
 
 ###slider.currentPage
 * Currently displayed page/slide number.
@@ -75,10 +79,11 @@ Triggered event : `'slide_complete', function(event, slider){ ... }` (The 'slide
 
 ###slider.pages
 * Number of pages contained in the slider.
+* This does not include cloned pages.
 
 ###slider.playing
 * Is true if the slideshow is currently playing.
-* Is false when slideshow is paused, but true while youtube video is playing.
+* Is false when slideshow is paused, but true while videos are playing.
 
 ###slider.hovered
 * Is true if the slider was being hovered when the event occurred.
