@@ -52,6 +52,7 @@ This new AnythingSlider is an attempt at bringing together the functionality of 
 * [Hiding the arrow buttons](http://jsfiddle.net/Mottie/Cm479/1507/) when on the first or last slide.
 * [Custom Hash Tags](http://jsfiddle.net/Mottie/rWjrU/673/).
 * [Navigate using jQuery UI Slider](http://jsfiddle.net/Mottie/VM8XG/574/).
+* [Navigate using links inside the slider](http://jsfiddle.net/Mottie/VM8XG/2952/) - external links still work.
 
 ##**Features**
 
