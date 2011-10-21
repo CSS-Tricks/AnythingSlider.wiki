@@ -42,6 +42,7 @@ This new AnythingSlider is an attempt at bringing together the functionality of 
 * [Lazy Image Loading](http://jsfiddle.net/Mottie/Cm479/6/) - Images in cloned panels are allowed to load, but the other unseen images aren't loaded until the panel comes into view.
 * [Resizable Accordion](http://jsfiddle.net/Mottie/Cm479/2584/) - Resize AnythingSlider height to match accordion height.
 * [Embed a PDF file](http://jsfiddle.net/Mottie/VM8XG/2973/) - Using Google Docs Reader & embedding.
+* [Toggle Slideshow externally](http://jsfiddle.net/Mottie/VM8XG/2987/).
 
 ###**Navigation**
 * [Custom, External navigation controls](http://jsfiddle.net/Mottie/Cm479/8/)
