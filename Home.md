@@ -33,6 +33,7 @@ This new AnythingSlider is an attempt at bringing together the functionality of 
 * [Multiple slides](http://jsfiddle.net/Mottie/Cm479/3/)
 * [Expanding](http://jsfiddle.net/Mottie/Cm479/1431/) width &amp; height
 * [Vertical Scrolling](http://jsfiddle.net/Mottie/VM8XG/62/)
+* [One image span two slides](http://jsfiddle.net/Mottie/VM8XG/3384/)
 
 ###**Functionality**
 * [Activate/Deactive](http://jsfiddle.net/Mottie/Cm479/4/) (see [issue #85](https://github.com/ProLoser/AnythingSlider/issues/85))
