@@ -133,15 +133,29 @@ Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](Appearance-Optio
 * Arrow styling is found in the css as `.anythingNavWindow`
 * To scroll the navigation window to a specific navigation tab (set to the left side of the window), use this function:
 
+    **Scroll Navigation tabs AT ANY time**
+
     ```javascript
     // Change the # to make that navigation tab viewable (left side of the window)
     $('#slider').data('AnythingSlider').navWindow(4);
     ```
 
-    or if you want to have the current navigation tab always in view when changing slides, add this to the initialization code:
+    **Scroll Navigation tabs WHILE slide animates**
 
     ```javascript
     $('#slider').anythingSlider({
+      navigationSize : 5, // number of tabs to show
+      onSlideBegin: function(e, slider) {
+        slider.navWindow( slider.targetPage );
+      }
+    });
+    ```
+
+    **Scroll Navigation tabs AFTER slide completes**
+
+    ```javascript
+    $('#slider').anythingSlider({
+      navigationSize : 5, // number of tabs to show
       onSlideComplete: function(slider) {
         slider.navWindow( slider.currentPage );
       }
