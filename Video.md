@@ -17,6 +17,10 @@ Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](Appearance-Optio
 * If false, the slideshow will continue to run even if a video is playing.
 * It may be possible to add this functionality for other video types, but they must have a javascript API to pass information from the video player to javascript.
 
+###resumeOnVisible (true)
+* When true, the video will resume playing but only if it was previously paused; except for the known issue with YouTube iframes.
+* If false, the video remains paused when the video comes back into view.
+
 ###addWmodeToObject ("opaque")
 * If your slider has an embedded object, the script will automatically add a wmode parameter with this setting
 * Change this option to `"transparent"` if you have images or elements that overlap the video.
