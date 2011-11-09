@@ -1,6 +1,45 @@
 Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](Appearance-Options) , [Navigation](Navigation-options) , [Slideshow](Slideshow-Options) , [Callbacks](Callbacks-and-Events) , [[Video]], [[FX]] , [Interactivity](Interactivity-and-Miscellaneous-Options) ) | [[Themes]] | [Change](Change-log) | [[Credits]]
 
 ***
+
+###Version 1.7.16
+
+* Ok, I didn't like changing the video option as it was below, so I moved the option into the core plugin. The option is now called `resumeOnVisible`.
+
+###Version 1.7.15.1
+
+* Fixed an issue in the video extension where watching a related YouTube video in the slider would cause javascript errors.
+* Added another known issue with the video extension - Watching a related video breaks the ability if the slider to continue playing and pause the slideshow while playing these videos. This is because the iframe does not update the video URL and there is no way, that I know of, of determining which iframe is reporting a status change.
+* Added a video option named `resumeVideo` which when false, does not continue playing a paused video. Change this option as follows (inside of a document ready call and before the slider is initialized):
+
+    `$.anythingSliderVideoDefaults.resumeVideo = false;`
+
+###Version 1.7.15
+
+* Fixed an issue with calling the navigation window function which isn't initialized when the number of tabs shown equals the `navigationSize` value. Fix for [issue #209](https://github.com/ProLoser/AnythingSlider/issues/209).
+
+###Version 1.7.14
+
+* Attempted to fix an issue with adding slider content based on the error reported in [issue #207](https://github.com/ProLoser/AnythingSlider/issues/207).
+* Links in nested sliders should now work properly. Fix for [issue #208](https://github.com/ProLoser/AnythingSlider/issues/208).
+* Changed YouTube video status updating, to hopefully fix [issue #191](https://github.com/ProLoser/AnythingSlider/issues/191). But I noticed a few other problems in Safari, so I will address those soon.
+* Fixed a problem with setting the slider height if it was undefined, or set before the image completely loaded. This was introduced in v1.7.13.
+
+###Version 1.7.13
+
+* Updated the plugin so that if panel sizes aren't defined in the css, it will default to the slider size. This should fix the problem with the slider initializing with a zero width or height.
+* Added a "targetPage" callback variable which contains the targeted page number; "$targetPage" still contains the jQuery object of the targeted page. This can be used in event or callbacks:
+
+    ```javascript
+    $('#slider').bind('slide_begin', function(event, slider){
+      console.debug( 'The target page is #' + slider.targetPage );
+      console.debug( 'The title of the target page is: ' + slider.$targetPage.find('h1').text() );
+      // Do something else
+    });
+    ```
+
+    Note that the targetPage variable contains the correct page before the slider animates, whereas "slider.currentPage" contains the current slide and is not updated until after the animation completes. See the [Callback Arguments](https://github.com/ProLoser/AnythingSlider/wiki/Callbacks-and-Events) section in the wiki documents for a full list.
+
 ###Version 1.7.12
 
 * Clicking links inside of a slide when mulitple slides are showing will no longer change the slider. Fix for [issue #187](https://github.com/ProLoser/AnythingSlider/issues/187).
