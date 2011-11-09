@@ -1,4 +1,4 @@
-Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](Appearance-Options) , [Navigation](Navigation-options) , [Slideshow](Slideshow-Options) , [Callbacks](wiki/Callbacks-and-Events) , [[Video]], [[FX]] , [Interactivity](Interactivity-and-Miscellaneous-Options) ) | [[Themes]] | [Change](Change-log) | [[Credits]]
+Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](wiki/Appearance-Options) , [Navigation](wiki/Navigation-options) , [Slideshow](wiki/Slideshow-Options) , [Callbacks](wiki/Callbacks-and-Events) , [[Video]], [[FX]] , [Interactivity](wiki/Interactivity-and-Miscellaneous-Options) ) | [[Themes]] | [Change](wiki/Change-log) | [[Credits]]
 
 ##**AnythingSlider jQuery Plugin**
 
