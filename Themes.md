@@ -267,7 +267,7 @@ This is the AnythingSlider markup after the plugin has initialized (comments add
 * They were included to allow different styling to either end of the navigation links.
 * In the included themes, no styling is applied to this class.
 
-### panel#
+### panel&#35;
 * Each link inside of the LI of the thumbNav has a panel number class applied.
 * The number indicates which panel is visible in the slider (index starting from one).
 * In the included themes, these classes are not specifically targeted but the link is by using `div.anythingSlider-{theme} .anythingControls ul a`. This also allows targeting the links inside the anythingNavWindow to match the styling.
