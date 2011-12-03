@@ -14,7 +14,7 @@ This new AnythingSlider is an attempt at bringing together the functionality of 
 
 ##**CMS Plugins for AnythingSlider**:
 * [Movable Type](http://plugins.movabletype.org/anythingslider/)
-* WordPress: [Free](http://webdevnews.com.ar/go/18272/WordPress_%E2%80%BA_AnythingSlider_for_WordPress_%C2%AB_WordPress_Plugins) & [Licensed](http://codecanyon.net/item/wordpress-anything-slider-banner-manager/229507)
+* WordPress: [Free](http://wordpress.org/extend/plugins/anythingslider-for-wordpress/) & [Licensed](http://codecanyon.net/item/wordpress-anything-slider-banner-manager/229507)
 * [Joomla Module](http://www.dnote.nl/index.php?option=com_content&view=article&id=40&Itemid=33) (Last updated 6/2010; for AnythingSlider v1.2.1)
 
 ##**Demos**
