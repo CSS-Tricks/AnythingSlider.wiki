@@ -46,6 +46,7 @@ This new AnythingSlider is an attempt at bringing together the functionality of 
 * [Resizable Accordion](http://jsfiddle.net/Mottie/Cm479/2584/) - Resize AnythingSlider height to match accordion height.
 * [Embed a PDF file](http://jsfiddle.net/Mottie/VM8XG/2973/) - Using Google Docs Reader & embedding.
 * [Toggle Slideshow externally](http://jsfiddle.net/Mottie/VM8XG/2987/).
+* [Save last page using localStorage](http://jsfiddle.net/VM8XG/3945/).
 
 ###**Navigation**
 * [Custom, External navigation controls](http://jsfiddle.net/Mottie/Cm479/8/)
