@@ -145,6 +145,7 @@ $('#slider').anythingSlider({
 Examples are if you use "slider" in the callback function, e.g. function(slider){...}, or in the trigger function, e.g. function(e, slider){...} 
 
 * `slider.$items` - jQuery object of all pages, including cloned pages.
+* `slider.targetPage` - Target page number. Available for all slide events.
 * `slider.$targetPage` - jQuery object of the Target page.
 * `slider.currentPage` - Currently displayed page/slide number. Updated to target page number when the animation completes ("slide_complete" event).
 * `slider.$currentPage` - jQuery object of the current page, it does not update until the "slide_complete" event.
