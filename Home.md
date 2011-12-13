@@ -42,7 +42,7 @@ This new AnythingSlider is an attempt at bringing together the functionality of 
 * [Swipe Support](http://jsfiddle.net/Mottie/VM8XG/2284/) (non-video) - Use the entire slider window, done without using jQuery Mobile.
 * [Swipe Support for Video](http://jsfiddle.net/Mottie/VM8XG/3603/) - This code adds a transparent overlay on the video to allow swipes. Sadly, you can only start the video using the controls at the bottom.
 * [Flickr Feed to AnythingSlider](http://jsfiddle.net/Cm479/248/) - Thanks to [Jamy & TheDoc](http://css-tricks.com/forums/discussion/12725/anythingslider-json-flickr-addition-ie-not-joining-the-party).
-* [Lazy Image Loading](http://jsfiddle.net/Mottie/Cm479/6/) - Images in cloned panels are allowed to load, but the other unseen images aren't loaded until the panel comes into view.
+* Lazy Image Loading for [image tags](http://jsfiddle.net/Mottie/Cm479/6/) and [background images](http://jsfiddle.net/Cm479/3104/) - Images in cloned panels are allowed to load, but the other unseen images aren't loaded until the panel comes into view.
 * [Resizable Accordion](http://jsfiddle.net/Mottie/Cm479/2584/) - Resize AnythingSlider height to match accordion height.
 * [Embed a PDF file](http://jsfiddle.net/Mottie/VM8XG/2973/) - Using Google Docs Reader & embedding.
 * [Toggle Slideshow externally](http://jsfiddle.net/Mottie/VM8XG/2987/).
