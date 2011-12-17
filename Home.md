@@ -29,7 +29,9 @@ This new AnythingSlider is an attempt at bringing together the functionality of 
 
 ###**Appearance**
 * [External Captions](http://jsfiddle.net/Mottie/Cm479/1/)
-* [Fade Transition](http://jsfiddle.net/Mottie/Cm479/2970/) (using FX extension, see the [post](http://css-tricks.com/forums/discussion/5071/anything-slider-help-change-animation-to-fade/) asking about it) - updated formatting in version 1.7.11
+* Fade Transition:
+  * [with FX extension](http://jsfiddle.net/Mottie/Cm479/2970/) (see the [post](http://css-tricks.com/forums/discussion/5071/anything-slider-help-change-animation-to-fade/) asking about it) - formatting change in v1.7.11
+  * [without FX extension](http://jsfiddle.net/Mottie/aRyZ5/7/) (thanks [samf3](https://github.com/samf3)!) 
 * [Multiple slides](http://jsfiddle.net/Mottie/Cm479/3/)
 * [Expanding](http://jsfiddle.net/Mottie/Cm479/1431/) width &amp; height
 * [Vertical Scrolling](http://jsfiddle.net/Mottie/VM8XG/62/)
@@ -42,7 +44,9 @@ This new AnythingSlider is an attempt at bringing together the functionality of 
 * [Swipe Support](http://jsfiddle.net/Mottie/VM8XG/2284/) (non-video) - Use the entire slider window, done without using jQuery Mobile.
 * [Swipe Support for Video](http://jsfiddle.net/Mottie/VM8XG/3603/) - This code adds a transparent overlay on the video to allow swipes. Sadly, you can only start the video using the controls at the bottom.
 * [Flickr Feed to AnythingSlider](http://jsfiddle.net/Cm479/248/) - Thanks to [Jamy & TheDoc](http://css-tricks.com/forums/discussion/12725/anythingslider-json-flickr-addition-ie-not-joining-the-party).
-* Lazy Image Loading for [image tags](http://jsfiddle.net/Mottie/Cm479/6/) and [background images](http://jsfiddle.net/Cm479/3104/) - Images in cloned panels are allowed to load, but the other unseen images aren't loaded until the panel comes into view.
+* Lazy Image Loading - Images in cloned panels are allowed to load, but the other unseen images aren't loaded until the panel comes into view.
+  * [image tags](http://jsfiddle.net/Mottie/Cm479/6/) 
+  * [background images](http://jsfiddle.net/Cm479/3104/) 
 * [Resizable Accordion](http://jsfiddle.net/Mottie/Cm479/2584/) - Resize AnythingSlider height to match accordion height.
 * [Embed a PDF file](http://jsfiddle.net/Mottie/VM8XG/2973/) - Using Google Docs Reader & embedding.
 * [Toggle Slideshow externally](http://jsfiddle.net/Mottie/VM8XG/2987/).
@@ -53,7 +57,9 @@ This new AnythingSlider is an attempt at bringing together the functionality of 
 * [Moving navigation controls](http://jsfiddle.net/Mottie/Cm479/9/) using the "appendControlsTo" option
 * [One set of arrows controlling multiple sliders](http://jsfiddle.net/Mottie/rWjrU/15/)
 * [Add Prev & Next buttons](http://jsfiddle.net/Mottie/Cm479/10/) with the navigation controls
-* Greyscale thumbnails, using [css](http://jsfiddle.net/Mottie/Cm479/11/) or the "slideComplete" [callback](http://jsfiddle.net/Mottie/Cm479/12/) (see [issue #86](https://github.com/ProLoser/AnythingSlider/issues/86))
+* Greyscale thumbnails
+  * Using [css](http://jsfiddle.net/Mottie/Cm479/11/) only
+  * Using the "slideComplete" [callback](http://jsfiddle.net/Mottie/Cm479/12/) (see [issue #86](https://github.com/ProLoser/AnythingSlider/issues/86))
 * [Hiding the arrow buttons](http://jsfiddle.net/Mottie/Cm479/1507/) when on the first or last slide.
 * [Custom Hash Tags](http://jsfiddle.net/Mottie/rWjrU/673/).
 * [Navigate using jQuery UI Slider](http://jsfiddle.net/Mottie/VM8XG/574/).
