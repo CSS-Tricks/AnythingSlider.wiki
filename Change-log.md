@@ -2,6 +2,23 @@ Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](Appearance-Optio
 
 ***
 
+###Version 1.7.20
+
+* Fixed `targetPage` containing the incorrect page when `infiniteSlides` is `false`. Fix for [issue #233](https://github.com/ProLoser/AnythingSlider/issues/233).
+* Hopefully fixed the issue with IE8 and the navigation. Fix for issues [#206](https://github.com/ProLoser/AnythingSlider/issues/206) and [#182](https://github.com/ProLoser/AnythingSlider/issues/182).
+
+###Version 1.7.19
+
+* Added package.json file to register this plugin with the new jquery plugin page (in development).
+
+###Version 1.7.18
+
+* Another fix for [issue #216](https://github.com/ProLoser/AnythingSlider/issues/216). This time it ignores "#/" and "#!/" in the location hash.
+
+###Version 1.7.17
+
+* Fixed a problem with using [jQuery Address](http://www.asual.com/jquery/address/) plugin hash tags with this slider. Fix for [issue #216](https://github.com/ProLoser/AnythingSlider/issues/216).
+
 ###Version 1.7.16
 
 * Ok, I didn't like changing the video option as it was below, so I moved the option into the core plugin. The option is now called `resumeOnVisible`.
