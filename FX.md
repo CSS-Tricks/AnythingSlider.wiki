@@ -43,6 +43,8 @@ $('#slider')
     </ul>
     ```
 
+    Initialize the script
+
     ```javascript
     $('#slider')
       .anythingSlider({
