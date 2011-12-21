@@ -23,8 +23,39 @@ $('#slider')
     stopRepeat : false,   // When true, the FX will not repeat when clicking on the current navigation tab.
     outFxBind  : 'slide_init',    // When outFx animations are called
     inFxBind   : 'slide_complete' // When inFx animations are called
+    dataAnimate: 'data-animate'   // data attribute containing the animate.css class names to add for in and out fx
   });
 ```
+
+##**AnythingSlider FX using [animate.css](http://daneden.me/animate/) library**
+
+* As of AnythingSlider version 1.7.21, the FX extension was updated to allow using the animate.css library.
+* When setting up the slider, include the FX extension and the following inline data attribute. Inside the data attribute, the in animation and out animation inside separated by a comma.
+
+    ```html
+    <ul id="slider">
+      <!-- data-animate="IN animation, OUT animation" can be applied
+           to the panel or ANY element inside the panel -->
+      <li data-animate="rotateInDownLeft, rotateOutDownRight"> </li>
+      <li data-animate="rotateIn, rotateOut"> </li>
+      <li data-animate="flipInX, flipOutX"> </li>
+      <li data-animate="rotateInUpLeft, rotateOutUpRight"> </li>
+    </ul>
+    ```
+
+    ```javascript
+    $('#slider')
+      .anythingSlider({
+        animationTime      : 0,  // no jQuery animation - no sliding left/right
+        delayBeforeAnimate : 500 // add delay before switching so you can see the css3 animation
+      })
+      .anythingSliderFx(
+        {},    // no fx animation, it's all css baby!
+        {
+          dataAnimate: 'data-animate' // data attribute containing the in and out animation.css class names to use
+        }
+      );
+    ```
 
 ##**AnythingSlider FX Builder**
 
