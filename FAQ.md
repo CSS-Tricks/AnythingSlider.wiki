@@ -2,6 +2,7 @@ Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](Appearance-Optio
 
 ##**List of FAQ**
 
+* <a href="#jquery">Why do I see all of my slides vertically and nothing else?</a>
 * <a href="#fouc">How do I prevent image flickering on page initialization?</a>
 * <a href="#active">I have multiple sliders, how do I make sure a specific one is active?</a>
 * <a href="#delay">How do I make one slide last longer during the slideshow?</a>
@@ -10,6 +11,36 @@ Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](Appearance-Optio
 * <a href="#images">Why does AnythingSlider mess up in Chrome and Safari?</a>
 * <a href="#width">Why does my AnythingSlider malfunction after X number of slides (past 10,000 or 32,766 pixels from the start)?</a>
 * <a href="#last">AnythingSlider is starting from the last panel instead of the first. How do I fix it?</a>
+
+##**<a name="jquery">Why do I see all of my slides vertically and nothing else?</a>**
+
+This is what happens when there is a javascript error and the browser stops processing the code. There could be multiple reasons for this, but here are two very common problems:
+
+1. **Trailing commas**: In IE, if there is a trailing comma in the options it will cause a javascript error. Here is an example of what a trailing comma looks like (just remove it):
+
+    ```javascript
+    $('#slider').anythingSlider({
+      option1: 'value1',
+      option2: 'value2', // ** TRAILING COMMA ALERT! **
+    });
+    ```
+
+2. **Multiple Copies of jQuery**: If there are multiple copies of jQuery on a page, AnythingSlider may be loaded and associated with the first copy of jQuery. When a second copy of jQuery is loaded and a document ready function is called, the ready function is being called using the second copy of jQuery and therefore doesn't recognize the AnythingSlider plugin.
+
+    You can see this error in the javascript console saying something like "anythingSlider is not a function". In Chrome, press Ctrl-Shift-J to open the developer tools and go to the Console tab. In Firefox, you'll need the Firebug plugin to see this. In IE, press F12 and click on the console tab.
+
+    So, to fix this you can either remove the second copy of jQuery or assign a jQuery noConflict variable and call the plugin using that variable:
+
+    ```html
+    <script src="js/jquery-1.6.min.js"></script>
+    <script>
+    var jq = jQuery.noConflict();
+    jq(function(){
+      jq('#slider').anythingSlider();
+    });
+    </script>
+    <script src="js/jquery-1.4.min.js"></script>
+    ```
 
 ##**<a name="fouc">How do I prevent image flickering on page initialization?</a>**
 
