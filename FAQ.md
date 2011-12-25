@@ -7,7 +7,7 @@ Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](Appearance-Optio
 * <a href="#delay">How do I make one slide last longer during the slideshow?</a>
 * <a href="#restart">How do I get the slider to play through my slides, then return to the first one and stop?</a>
 * <a href="#dimensions">Why aren't the contents of my slider showing properly, or why are the dimensions of my slider off?</a>
-* <a href="#images">Why doesn't AnythingSlider show my images in Chrome and Safari?</a>
+* <a href="#images">Why does AnythingSlider mess up in Chrome and Safari?</a>
 * <a href="#width">Why does my AnythingSlider malfunction after X number of slides (past 10,000 or 32,766 pixels from the start)?</a>
 * <a href="#last">AnythingSlider is starting from the last panel instead of the first. How do I fix it?</a>
 
@@ -167,9 +167,24 @@ Additionally, if the `resizeContents` option is set to `false`, each panel dimen
 #slider li.panel5 { width: 400px; height: 200px; }
 ```
 
-##**<a name="images">Why doesn't AnythingSlider show my images in Chrome and Safari?</a>**
+##**<a name="images">Why does AnythingSlider mess up in Chrome and Safari?</a>**
 
-When this problem occurs the slider in Chrome and Safari ends up only showing the arrow buttons and a collapsed border. This happens because those browsers initialize too fast, so that the images haven't even started loading. You can fix this by (1) defining all of your image dimensions inline or in the css, or (2) by using `$(window).load(function(){...})` instead of `$(document).ready(function(){...})`.
+###Wrong Panel Height
+* When this problem occurs the slider in Chrome and Safari ends up only showing the arrow buttons and a collapsed border. This happens because those browsers initialize too fast, so that the images haven't even started loading. 
+* You can fix this by:
+    1. Define all of your image dimensions inline or in the css; or, 
+    2. Initialize the plugin inside of a `$(window).load(function(){...})` instead of `$(document).ready(function(){...})`.
+
+###Right-to-Left page problems
+Chrome & Safari also have issues when a page direction is set to right-to-left (RTL) direction. You can resolve this by either setting the `playRtl` option to `true` or using the following css (see issue #239):
+
+```css
+/* make AnythingSlider work properly on a right-to-left page */
+div.anythingSlider .anythingWindow {
+    direction: ltr;
+    unicode-bidi: bidi-override;
+}
+```
 
 ##**<a name="width">Why does my AnythingSlider malfunction after X number of slides?</a>**
 
