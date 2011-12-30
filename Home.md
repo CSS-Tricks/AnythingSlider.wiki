@@ -46,6 +46,7 @@ This new AnythingSlider is an attempt at bringing together the functionality of 
 * [Flickr Feed to AnythingSlider](http://jsfiddle.net/Cm479/248/) - Thanks to [Jamy & TheDoc](http://css-tricks.com/forums/discussion/12725/anythingslider-json-flickr-addition-ie-not-joining-the-party).
 * Lazy Image Loading - Images in cloned panels are allowed to load, but the other unseen images aren't loaded until the panel comes into view.
   * [image tags](http://jsfiddle.net/Mottie/Cm479/6/) 
+  * [image tags & preload next image](http://jsfiddle.net/Cm479/3196/)
   * [background images](http://jsfiddle.net/Cm479/3104/) 
 * [Resizable Accordion](http://jsfiddle.net/Mottie/Cm479/2584/) - Resize AnythingSlider height to match accordion height.
 * [Embed a PDF file](http://jsfiddle.net/Mottie/VM8XG/2973/) - Using Google Docs Reader & embedding.
