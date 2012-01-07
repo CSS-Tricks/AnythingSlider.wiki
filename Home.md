@@ -1,6 +1,6 @@
 Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](wiki/Appearance-Options) , [Navigation](wiki/Navigation-options) , [Slideshow](wiki/Slideshow-Options) , [Callbacks](wiki/Callbacks-and-Events) , [[Video]], [[FX]] , [Interactivity](wiki/Interactivity-and-Miscellaneous-Options) ) | [[Themes]] | [Change](wiki/Change-log) | [[Credits]]
 
-##**AnythingSlider jQuery Plugin**
+#**AnythingSlider jQuery Plugin**
 
 *Just what the world needs, another jQuery slider. YAWN.* I know, check this one out though, it’s got lots of cool features.
 
@@ -8,18 +8,18 @@ Here on CSS-Tricks, I’ve created a number of different sliders. Three, in fact
 
 This new AnythingSlider is an attempt at bringing together the functionality of all of those previous sliders and adding new features. In other words, to create a really “full featured” slider that could be widely useful. This is the first time (on CSS-Tricks) that one of these sliders is an actual plugin as well, which should make implementing it and customizing it much easier.
 
-##**Blog postings**:
+#**Blog postings**:
 * [Original AnythingSlider](http://css-tricks.com/anythingslider-jquery-plugin/)
 * [AnythingSlider v1.4](http://css-tricks.com/anythingslider-1-4/)
 
-##**CMS Plugins for AnythingSlider**:
+#**CMS Plugins for AnythingSlider**:
 * [Movable Type](http://plugins.movabletype.org/anythingslider/)
 * WordPress: [Free](http://wordpress.org/extend/plugins/anythingslider-for-wordpress/) & [Licensed](http://codecanyon.net/item/wordpress-anything-slider-banner-manager/229507)
 * [Joomla Module](http://www.dnote.nl/index.php?option=com_content&view=article&id=40&Itemid=33) (Last updated 6/2010; for AnythingSlider v1.2.1)
 
-##**Demos**
+#**Demos**
 
-###**Main Demos**
+##**Main Demos**
 
 * [Main](http://proloser.github.com/AnythingSlider/)
 * [Simple](http://proloser.github.com/AnythingSlider/simple.html) (basic setup)
@@ -27,7 +27,7 @@ This new AnythingSlider is an attempt at bringing together the functionality of 
 * [Video extension](http://proloser.github.com/AnythingSlider/video.html)
 * [FX extension](http://proloser.github.com/AnythingSlider/demos.html) (Special FX)
 
-###**Appearance**
+##**Appearance**
 * [External Captions](http://jsfiddle.net/Mottie/Cm479/1/)
 * Fade Transition:
   * [with FX extension](http://jsfiddle.net/Mottie/Cm479/2970/) (see the [post](http://css-tricks.com/forums/discussion/5071/anything-slider-help-change-animation-to-fade/) asking about it) - formatting change in v1.7.11
@@ -38,7 +38,7 @@ This new AnythingSlider is an attempt at bringing together the functionality of 
 * [One image span two slides](http://jsfiddle.net/Mottie/VM8XG/3384/)
 * [Centering a slider](http://jsfiddle.net/Mottie/VM8XG/3934/) (horizontally &amp; vertically; [css from here](http://css-tricks.com/14745-centering-in-the-unknown/))
 
-###**Functionality**
+##**Functionality**
 * [Activate/Deactive](http://jsfiddle.net/Mottie/Cm479/4/) (see [issue #85](https://github.com/ProLoser/AnythingSlider/issues/85))
 * [Swipe Support](http://jsfiddle.net/Mottie/Cm479/5/) - Swipe over the arrows only, using jQuery Mobile ([jQuery Mobile](http://jquerymobile.com/ for swipe support)).
 * [Swipe Support](http://jsfiddle.net/Mottie/VM8XG/2284/) (non-video) - Use the entire slider window, done without using jQuery Mobile.
@@ -53,7 +53,7 @@ This new AnythingSlider is an attempt at bringing together the functionality of 
 * [Toggle Slideshow externally](http://jsfiddle.net/Mottie/VM8XG/2987/).
 * [Save last page using localStorage](http://jsfiddle.net/VM8XG/3945/).
 
-###**Navigation**
+##**Navigation**
 * [Custom, External navigation controls](http://jsfiddle.net/Mottie/Cm479/8/)
 * [Moving navigation controls](http://jsfiddle.net/Mottie/Cm479/9/) using the "appendControlsTo" option
 * [One set of arrows controlling multiple sliders](http://jsfiddle.net/Mottie/rWjrU/15/)
@@ -67,7 +67,7 @@ This new AnythingSlider is an attempt at bringing together the functionality of 
 * [Navigate using links inside the slider](http://jsfiddle.net/Mottie/VM8XG/2952/) - external links still work.
 * [Stop tabs from changing slides](http://jsfiddle.net/Mottie/VM8XG/3604/) - done by adding `tabindex="-1"` to non-visible focusable elements.
 
-##**Features**
+#**Features**
 
 * Panels are HTML Content (can be anything).
 * Multiple AnythingSliders allowable per-page.
@@ -90,7 +90,7 @@ This new AnythingSlider is an attempt at bringing together the functionality of 
 * Optional *Video extension* allows video to pauses playing when not in view and resumes when in view (if files are hosted on the web). Support for YouTube, Vimeo, HTML5 video, JW Player and Flowplayer. **New in version 1.6!**
 * Works with jQuery 1.4.2+.
 
-##**Known Problems**
+#**Known Problems**
 
 * Adding flash or video into the first or last slide will cause an error in IE8. 
  * This problem is due to a problem with jQuery versions 1.5 to 1.6.2 - [bug report](http://bugs.jquery.com/ticket/9587)
