@@ -1,6 +1,6 @@
-Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](Appearance-Options) , [Navigation](Navigation-options) , [Slideshow](Slideshow-Options) , [Callbacks](Callbacks-and-Events) , [[Video]], [[FX]] , [Interactivity](Interactivity-and-Miscellaneous-Options) ) | [[Themes]] | [Change](Change-log) | [[Credits]]
+Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](https://github.com/ProLoser/AnythingSlider/wiki/Appearance-Options) , [Navigation](https://github.com/ProLoser/AnythingSlider/wiki/Navigation-options) , [Slideshow](https://github.com/ProLoser/AnythingSlider/wiki/Slideshow-Options) , [Callbacks](https://github.com/ProLoser/AnythingSlider/wiki/Callbacks-and-Events) , [[Video]], [[FX]] , [Interactivity](https://github.com/ProLoser/AnythingSlider/wiki/Interactivity-and-Miscellaneous-Options) ) | [[Themes]] | [Change](https://github.com/ProLoser/AnythingSlider/wiki/Change-log) | [[Credits]]
 
-##Main Contributors:
+#Main Contributors:
 * [Chris Coyier](https://github.com/chriscoyier) (chriscoyier) - original slider.
 * [Remy Sharp](http://jqueryfordesigners.com/automatic-infinite-carousel/) - basis for this slider.
 * [Doug Neiner](https://github.com/dcneiner) (dcneiner) - Converted slider to a jQuery plugin.
@@ -9,7 +9,7 @@ Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](Appearance-Optio
 * [Ken Edwards](https://github.com/meancode) (meancode) - AnythingSlider for MovingType plugin
 * [Jacob Dubail](https://github.com/jacobdubail) (jacobdubail) - AnythingSlider for Wordpress plugin
 
-##Other contributors (github):
+#Other contributors (github):
 * [armitage](https://github.com/armitage)
 * [betzster](https://github.com/betzster)
 * [helmer](https://github.com/helmer)
@@ -19,7 +19,7 @@ Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](Appearance-Optio
 * [midu](https://github.com/midu)
 * [Poebel](https://github.com/poebel)
 
-##AnythingSlider in the Wild:
+#AnythingSlider in the Wild:
 * [IconShock](http://www.iconshock.com/)
 * [Impact Theatre](http://impacttheatre.com/)
 * [International Student Volunteers](http://www.isvonline.org/)
@@ -29,4 +29,4 @@ Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](Appearance-Optio
 * [Web Lounge](http://www.weblounge.be/) - Nice use of FX!
 
 ***
-Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](Appearance-Options) , [Navigation](Navigation-options) , [Slideshow](Slideshow-Options) , [Callbacks](Callbacks-and-Events) , [[Video]], [[FX]] , [Interactivity](Interactivity-and-Miscellaneous-Options) ) | [[Themes]] | [Change](Change-log) | [[Credits]]
+Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](https://github.com/ProLoser/AnythingSlider/wiki/Appearance-Options) , [Navigation](https://github.com/ProLoser/AnythingSlider/wiki/Navigation-options) , [Slideshow](https://github.com/ProLoser/AnythingSlider/wiki/Slideshow-Options) , [Callbacks](https://github.com/ProLoser/AnythingSlider/wiki/Callbacks-and-Events) , [[Video]], [[FX]] , [Interactivity](https://github.com/ProLoser/AnythingSlider/wiki/Interactivity-and-Miscellaneous-Options) ) | [[Themes]] | [Change](https://github.com/ProLoser/AnythingSlider/wiki/Change-log) | [[Credits]]
