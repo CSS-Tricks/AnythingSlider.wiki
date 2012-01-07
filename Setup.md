@@ -1,4 +1,4 @@
-Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](Appearance-Options) , [Navigation](Navigation-options) , [Slideshow](Slideshow-Options) , [Callbacks](Callbacks-and-Events) , [[Video]], [[FX]] , [Interactivity](Interactivity-and-Miscellaneous-Options) ) | [[Themes]] | [Change](Change-log) | [[Credits]]
+Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](wiki/Appearance-Options) , [Navigation](wiki/Navigation-options) , [Slideshow](wiki/Slideshow-Options) , [Callbacks](wiki/Callbacks-and-Events) , [[Video]], [[FX]] , [Interactivity](wiki/Interactivity-and-Miscellaneous-Options) ) | [[Themes]] | [Change](wiki/Change-log) | [[Credits]]
 
 #**Sections**
 
@@ -200,4 +200,4 @@ or in AnythingSlider version 1.5.19+ this HTML will work:
 * Also note that jQuery versions older than 1.5 have an issue with sliders wider than 10,000 pixels (see the [[FAQ]] for more details).
 
 ***
-Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](Appearance-Options) , [Navigation](Navigation-options) , [Slideshow](Slideshow-Options) , [Callbacks](Callbacks-and-Events) , [[Video]], [[FX]] , [Interactivity](Interactivity-and-Miscellaneous-Options) ) | [[Themes]] | [Change](Change-log) | [[Credits]]
+Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](wiki/Appearance-Options) , [Navigation](wiki/Navigation-options) , [Slideshow](wiki/Slideshow-Options) , [Callbacks](wiki/Callbacks-and-Events) , [[Video]], [[FX]] , [Interactivity](wiki/Interactivity-and-Miscellaneous-Options) ) | [[Themes]] | [Change](wiki/Change-log) | [[Credits]]
