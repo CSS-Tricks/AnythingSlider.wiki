@@ -1,11 +1,11 @@
 Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](Appearance-Options) , [Navigation](Navigation-options) , [Slideshow](Slideshow-Options) , [Callbacks](Callbacks-and-Events) , [[Video]], [[FX]] , [Interactivity](Interactivity-and-Miscellaneous-Options) ) | [[Themes]] | [Change](Change-log) | [[Credits]]
 
-##**Sections**
+#**Sections**
 
 1. Default Options
 2. FX Builder (Bookmarklet)
 
-##**Default Options**
+#**Default Options**
 
 ```javascript
 $('#slider')
@@ -27,7 +27,7 @@ $('#slider')
   });
 ```
 
-##**AnythingSlider FX using [animate.css](http://daneden.me/animate/) library**
+#**AnythingSlider FX using [animate.css](http://daneden.me/animate/) library**
 
 * As of AnythingSlider version 1.7.21, the FX extension was updated to allow using the animate.css library.
 * When setting up the slider, include the FX extension and the following inline data attribute. Inside the data attribute, the in animation and out animation inside separated by a comma.
@@ -59,7 +59,7 @@ $('#slider')
       );
     ```
 
-##**AnythingSlider FX Builder**
+#**AnythingSlider FX Builder**
 
 * The bookmarklet on [this page](http://mottie.github.com/AnythingSlider-Fx-Builder/) allows you to run the FX builder on any of your pages that have AnythingSlider.
 * The builder allows you to try out and plan the specific effects (FX) you want to apply to your slider.
@@ -69,7 +69,7 @@ $('#slider')
 
 
 
-##**More Coming Soon...**
+#**More Coming Soon...**
 
 ***
 Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](Appearance-Options) , [Navigation](Navigation-options) , [Slideshow](Slideshow-Options) , [Callbacks](Callbacks-and-Events) , [[Video]], [[FX]] , [Interactivity](Interactivity-and-Miscellaneous-Options) ) | [[Themes]] | [Change](Change-log) | [[Credits]]
