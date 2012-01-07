@@ -2,10 +2,11 @@ Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](Appearance-Optio
 
 #**Sections**
 
-1. Default Options
-2. FX Builder (Bookmarklet)
+1. <a href="#options">Default Options</a>
+2. <a href="#animatecss">AnythingSlider FX using animate.css library</a>
+3. <a href="#builder">FX Builder</a> (Bookmarklet)
 
-#**Default Options**
+#**<a name="options">Default Options</a>**
 
 ```javascript
 $('#slider')
@@ -27,8 +28,9 @@ $('#slider')
   });
 ```
 
-#**AnythingSlider FX using [animate.css](http://daneden.me/animate/) library**
+#**<a name="animatecss">AnythingSlider FX using the animate.css library</a>**
 
+* Please refer to the [animate.css demo page](http://daneden.me/animate/) for a better idea of what's available.
 * As of AnythingSlider version 1.7.21, the FX extension was updated to allow using the animate.css library.
 * When setting up the slider, include the FX extension and the following inline data attribute. Inside the data attribute, the in animation and out animation inside separated by a comma.
 
@@ -59,7 +61,7 @@ $('#slider')
       );
     ```
 
-#**AnythingSlider FX Builder**
+#**<a name="builder">AnythingSlider FX Builder</a>**
 
 * The bookmarklet on [this page](http://mottie.github.com/AnythingSlider-Fx-Builder/) allows you to run the FX builder on any of your pages that have AnythingSlider.
 * The builder allows you to try out and plan the specific effects (FX) you want to apply to your slider.
@@ -67,9 +69,7 @@ $('#slider')
 * When building is complete, click the code button and the builder will output the actual FX code to paste inside of the anythingSliderFX options.
 * For more detailed instructions, look at this [readme file](https://github.com/Mottie/AnythingSlider-Fx-Builder)
 
-
-
-#**More Coming Soon...**
+#**<a name="more">More Coming Soon...</a>**
 
 ***
 Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](Appearance-Options) , [Navigation](Navigation-options) , [Slideshow](Slideshow-Options) , [Callbacks](Callbacks-and-Events) , [[Video]], [[FX]] , [Interactivity](Interactivity-and-Miscellaneous-Options) ) | [[Themes]] | [Change](Change-log) | [[Credits]]
