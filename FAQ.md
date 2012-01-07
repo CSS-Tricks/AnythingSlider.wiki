@@ -1,6 +1,6 @@
-Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](Appearance-Options) , [Navigation](Navigation-options) , [Slideshow](Slideshow-Options) , [Callbacks](Callbacks-and-Events) , [[Video]], [[FX]] , [Interactivity](Interactivity-and-Miscellaneous-Options) ) | [[Themes]] | [Change](Change-log) | [[Credits]]
+Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](wiki/Appearance-Options) , [Navigation](wiki/Navigation-options) , [Slideshow](wiki/Slideshow-Options) , [Callbacks](wiki/Callbacks-and-Events) , [[Video]], [[FX]] , [Interactivity](wiki/Interactivity-and-Miscellaneous-Options) ) | [[Themes]] | [Change](wiki/Change-log) | [[Credits]]
 
-##**List of FAQ**
+#**List of FAQ**
 
 * <a href="#jquery">Why do I see all of my slides vertically and nothing else?</a>
 * <a href="#fouc">How do I prevent image flickering on page initialization?</a>
@@ -12,7 +12,7 @@ Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](Appearance-Optio
 * <a href="#width">Why does my AnythingSlider malfunction after X number of slides (past 10,000 or 32,766 pixels from the start)?</a>
 * <a href="#last">AnythingSlider is starting from the last panel instead of the first. How do I fix it?</a>
 
-##**<a name="jquery">Why do I see all of my slides vertically and nothing else?</a>**
+#**<a name="jquery">Why do I see all of my slides vertically and nothing else?</a>**
 
 This is what happens when there is a javascript error and the browser stops processing the code. There could be multiple reasons for this, but here are two very common problems:
 
@@ -42,11 +42,11 @@ This is what happens when there is a javascript error and the browser stops proc
     <script src="js/jquery-1.4.min.js"></script>
     ```
 
-##**<a name="fouc">How do I prevent image flickering on page initialization?</a>**
+#**<a name="fouc">How do I prevent image flickering on page initialization?</a>**
 
 This "flickering" is called the Flash Of Unstyled Content (or FOUC) and is common when css/js is kicking in during the initial page load of some websites. There are two methods you can use to prevent this:
 
-### *Method 1* ([Demo](http://jsfiddle.net/Mottie/Cm479/13/)) - Added to Version 1.7.11.5+
+## *Method 1* ([Demo](http://jsfiddle.net/Mottie/Cm479/13/)) - Added to Version 1.7.11.5+
 
 Set the width, height and overflow of the UL in the css. The width and height should match the initial slider width and height. Best for those with javascript disabled. Here is an example, adjust the css width and height to match your dimensions:
 
@@ -65,7 +65,7 @@ HTML
 </ul>
 ```
 
-### *Method 2* ([Demo](http://jsfiddle.net/Mottie/Cm479/14/))
+## *Method 2* ([Demo](http://jsfiddle.net/Mottie/Cm479/14/))
 
 Hide all but the first slide. AnythingSlider will automatically show the other slides because each LI gets the "panel" class which has "display: block". This is not an optimal solution for those with javascript disabled. Here is an example:
 
@@ -85,18 +85,18 @@ HTML
 </ul>
 ```
 
-##**<a name="active">I have multiple sliders, how do I make sure a specific one is active?</a>**
+#**<a name="active">I have multiple sliders, how do I make sure a specific one is active?</a>**
 
 Each slider automatically sets itself as active (keyboard navigation controls it) when it is initialized. So the best method would be to add a snippet of code once the window has loaded, which is after all the sliders have been initialized.
 
-### *Version 1.6.1+ only*
+## *Version 1.6.1+ only*
 ```javascript
 $(window).load(function(){
   $('#slider').data('AnythingSlider').makeActive(); // only works in version 1.6.1+
 });
 ```
 
-### *Version 1.6 and older*
+## *Version 1.6 and older*
 ```javascript
 $(window).load(function(){
   // Use the following with AnythingSlider versions 1.6 and older
@@ -105,9 +105,9 @@ $(window).load(function(){
 });
 ```
 
-##**<a name="delay">How do I make one slide last longer during the slideshow?</a>**
+#**<a name="delay">How do I make one slide last longer during the slideshow?</a>**
 
-### *Method 1* ([Demo](http://jsfiddle.net/Mottie/Cm479/15/))
+## *Method 1* ([Demo](http://jsfiddle.net/Mottie/Cm479/15/))
 
 This code sets a "base" slideshow delay time, then adds additional time for the specific slides you choose in the "slideTimes" object. I used a very short slideshow time to make the differences more obvious.
 
@@ -133,7 +133,7 @@ $('#slider').anythingSlider({
 });
 ```
 
-### *Method 2* ([Demo](http://jsfiddle.net/Mottie/Cm479/16/))
+## *Method 2* ([Demo](http://jsfiddle.net/Mottie/Cm479/16/))
 
 Here is another version provided by [Pubmem](http://pubmem.wordpress.com/) ([source](http://wowmotty.blogspot.com/2010/09/anythingslider.html?showComment=1308497287425#c6760234874839537754))
 
@@ -163,7 +163,7 @@ $('#slider').anythingSlider({
 });
 ```
 
-##**<a name="restart">How do I get the slider to play through my slides, then return to the first one and stop?</a>**
+#**<a name="restart">How do I get the slider to play through my slides, then return to the first one and stop?</a>**
 
 You'll need the AnythingSlider version 1.5.10 or newer to get this to work because of a bug in older versions. Include the following options when initializing the script 
 
@@ -181,7 +181,7 @@ $('#slider').anythingSlider({
 
 Basically this script sets the `stopAtEnd` option to stop the slideshow at the end. The script also uses the `onShowStop` callback function to work, but this callback occurs as soon as the slider starts animating to the last slide. So we'll need to set a timer to give the user time to read or look at the last slide (5000 milliseconds in the example above; adjust as needed). Lastly, inside the timer we need to check to make sure the slider is on the last page, in case the user moved away from it or stopped the slideshow early.
 
-##**<a name="dimensions">Why are the contents of my slider showing properly? Why are the dimensions of my slider off?</a>**
+#**<a name="dimensions">Why are the contents of my slider showing properly? Why are the dimensions of my slider off?</a>**
 
 This problem is mostly likely due to version 1.7+ now requiring the width and height of the slider to be set in the CSS.
 
@@ -198,15 +198,15 @@ Additionally, if the `resizeContents` option is set to `false`, each panel dimen
 #slider li.panel5 { width: 400px; height: 200px; }
 ```
 
-##**<a name="images">Why does AnythingSlider mess up in Chrome and Safari?</a>**
+#**<a name="images">Why does AnythingSlider mess up in Chrome and Safari?</a>**
 
-###Wrong Panel Height
+##Wrong Panel Height
 * When this problem occurs the slider in Chrome and Safari ends up only showing the arrow buttons and a collapsed border. This happens because those browsers initialize too fast, so that the images haven't even started loading. 
 * You can fix this by:
     1. Define all of your image dimensions inline or in the css; or, 
     2. Initialize the plugin inside of a `$(window).load(function(){...})` instead of `$(document).ready(function(){...})`.
 
-###Right-to-Left page problems
+##Right-to-Left page problems
 Chrome & Safari also have issues when a page direction is set to right-to-left (RTL) direction. You can resolve this by either setting the `playRtl` option to `true` or using the following css (see issue #239):
 
 ```css
@@ -217,11 +217,11 @@ div.anythingSlider .anythingWindow {
 }
 ```
 
-##**<a name="width">Why does my AnythingSlider malfunction after X number of slides?</a>**
+#**<a name="width">Why does my AnythingSlider malfunction after X number of slides?</a>**
 
 If the problem is when the slides are just past **10,000 pixels** from the start, then it is due to a [bug in jQuery](http://bugs.jquery.com/ticket/7193), which existed prior to version 1.5. It never returned a negative left value of more than 10,000 pixels. So for a short time the plugin was changed to use `scrollLeft` instead of `left` to bypass this issue, but that also had problems (see the next FAQ entry). So, if you have this issue (brought up in [issue #97](https://github.com/ProLoser/AnythingSlider/issues/97)), please upgrade to the newest jQuery and AnythingSlider versions.
 
-###**UPDATE: It appears the 32,766 pixel width limitation has finally been removed in Opera version 11.60 Build 1185!**
+##**UPDATE: It appears the 32,766 pixel width limitation has finally been removed in Opera version 11.60 Build 1185!**
 
 If the problem occurs when the total width of all of your slides is over **32,766 pixels**, then it is because of Opera's total width restriction. Any slides that overflow this width will wrap to the next line. Try [this demo](http://jsfiddle.net/Mottie/Cm479/2619/embedded/result/) in Opera to see what happens. If you don't care about this issue in Opera, then you can remove this restriction by removing [these lines](https://github.com/ProLoser/AnythingSlider/blob/master/css/anythingslider.css#L20) from the "anythingslider.css" file:
 
@@ -230,7 +230,7 @@ If the problem occurs when the total width of all of your slides is over **32,76
 .anythingBase { max-width: 32766px; }
 ```
 
-##**<a name="last">AnythingSlider is starting from the last panel instead of the first. How do I fix it?</a>**
+#**<a name="last">AnythingSlider is starting from the last panel instead of the first. How do I fix it?</a>**
 
 Update AnythingSlider to version 1.5.13+ to fix this issue! This problem was happening because older versions of AnythingSlider used `scrollLeft` to position the slides in the view port. When the slider was hidden, as it would be in a popup, in a tab or inside an accordion, the `scrollLeft` value could not be set and it defaulted to zero, the position of the last slide clone.
 
