@@ -2,6 +2,27 @@ Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](https://github.c
 
 ***
 
+#Version 1.7.23
+
+* Fixed `$targetPage` callback parameter to actually point to the right page. Continuation of [issue #233](https://github.com/ProLoser/AnythingSlider/issues/233).
+
+#Version 1.7.22
+
+* Fixed the navigation tooltips, apparently it's been broken this entire time... Updated the first slider on the main demo page to show navigation tooltips.
+
+
+#Version 1.7.21
+
+* Removed `max-width: 32766px` from the css as the latest version of Opera (11.60+) no longer appears to have this limitation - YAY!
+* AnythingSlider can now use the animate.css library!
+  * Updated the FX extension to also add "animate.css" css3 animations to panels.
+  * Added [CSS3 demo page](http://proloser.github.com/AnythingSlider/css3.html) to demonstrate this new functionality.
+  * See the "animate.css" demo of all of the animations and get the latest version from [daneden.me/animate/](http://daneden.me/animate/).
+* Commented out the `appendForwardTo`, `appendBackTo`, `appendControlsTo`, `appendNavigationTo` and `appendStartStopTo` options from the plugin to reduce the size of the minified version. These options were set to null as placeholders in the code. They should continue to function as before.
+* General code cleanup to reduce the size of the minified version.
+* Fixed an issue with the exactPage variable, utilized by the FX extension, as mentioned in [issue #233](https://github.com/ProLoser/AnythingSlider/issues/233).
+
+
 #Version 1.7.20
 
 * Fixed `targetPage` containing the incorrect page when `infiniteSlides` is `false`. Fix for [issue #233](https://github.com/ProLoser/AnythingSlider/issues/233).
