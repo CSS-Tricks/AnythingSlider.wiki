@@ -24,6 +24,28 @@ Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](https://github.c
   * Solitary images and/or objects in the panel will expand to fit the viewport.
   * This option sets the element's width and height to 100% so it will fully fit inside the slider panel.
   * Objects (embedded videos) will also be set to have 100% width and height to fill the slider.
+  * Here are some examples of what happens:
+
+        ```html
+        <li> <!-- AnythingSlider panel -->
+            <img src="myimage.jpg" width="400" height="300">  <!-- immediate & only child of the panel -->
+        </li>
+        ```
+
+        The image in the above example is the immediate and only child of the panel, so when the `resizeContents` option is set to `true`, the image will get a style of 100% width and height applied to it. This will override the width and height attributes of the image and make the image exactly fit inside the panel. 
+
+         In this next example we wrap the image with a link:
+
+        ```html
+        <li> <!-- AnythingSlider panel -->
+            <a href="myimage.jpg"> <!-- immediate & only child of the panel -->
+                <img src="myimage.jpg" width="400" height="300"> <!-- child of the <a> -->
+            </a>
+        </li>
+        ```
+
+        Now the `<a>` is the immediate and only child of the panel and will thus get a style of 100% width and height applied to it. But the `<a>` link isn't a block element, so it really doesn't do anything. Therefore in this case, you will need to include a width and height of the image to match the panel width and height to make it exactly fit inside the panel. **In any case, the image should always get a width and height attribute because the dimensions are needed to calculate the proper slider height**.
+
 * When set to false:
   * The AnythingSlider will resize to fit the content. Demo Slider #2 has this set to false, so the slider resizes smoothly to match it's content
   * When setting this value to false, make sure you have the AnythingSlider overall height and width set in the CSS. 
