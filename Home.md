@@ -29,6 +29,7 @@ This new AnythingSlider is an attempt at bringing together the functionality of 
 
 ##**Appearance**
 * [External Captions](http://jsfiddle.net/Mottie/Cm479/1/)
+* [Popup Captions](http://jsfiddle.net/Mottie/cfT5u/4/)
 * Fade Transition:
   * [with FX extension](http://jsfiddle.net/Mottie/Cm479/2970/) (see the [post](http://css-tricks.com/forums/discussion/5071/anything-slider-help-change-animation-to-fade/) asking about it) - formatting change in v1.7.11
   * [without FX extension](http://jsfiddle.net/Mottie/aRyZ5/7/) (thanks [samf3](https://github.com/samf3)!).
