@@ -50,6 +50,7 @@ This new AnythingSlider is an attempt at bringing together the functionality of 
   * [image tags & preload next image](http://jsfiddle.net/Mottie/Cm479/3619/)
   * [background images](http://jsfiddle.net/Mottie/Cm479/3621/) 
 * [Resizable Accordion](http://jsfiddle.net/Mottie/Cm479/2584/) - Resize AnythingSlider height to match accordion height.
+* [Resizable Dropdowns](http://jsfiddle.net/Mottie/VM8XG/5095/) - Resize AnythingSlider height with dropdowns inside.
 * [Embed a PDF file](http://jsfiddle.net/Mottie/VM8XG/2973/) - Using Google Docs Reader & embedding.
 * [Toggle Slideshow externally](http://jsfiddle.net/Mottie/VM8XG/2987/).
 * [Save last page using localStorage](http://jsfiddle.net/VM8XG/3945/).
