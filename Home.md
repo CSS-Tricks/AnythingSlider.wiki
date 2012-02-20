@@ -44,6 +44,7 @@ This new AnythingSlider is an attempt at bringing together the functionality of 
 * [Activate/Deactive](http://jsfiddle.net/Mottie/Cm479/4/) (see [issue #85](https://github.com/ProLoser/AnythingSlider/issues/85))
 * [Swipe Support](http://jsfiddle.net/Mottie/Cm479/5/) - Swipe over the arrows only, using jQuery Mobile ([jQuery Mobile](http://jquerymobile.com/ for swipe support)).
 * [Swipe Support](http://jsfiddle.net/Mottie/VM8XG/2284/) (non-video) - Use the entire slider window, done without using jQuery Mobile.
+* [Swipe](http://jsfiddle.net/Mottie/VM8XG/5165/) (non-video) - This is the above demo modified to include the navigation arrows which appear when `navigationSize` is set.
 * [Swipe Support for Video](http://jsfiddle.net/Mottie/VM8XG/3603/) - This code adds a transparent overlay on the video to allow swipes. Sadly, you can only start the video using the controls at the bottom.
 * [Flickr Feed to AnythingSlider](http://jsfiddle.net/Cm479/248/) - Thanks to [Jamy & TheDoc](http://css-tricks.com/forums/discussion/12725/anythingslider-json-flickr-addition-ie-not-joining-the-party).
 * Lazy Image Loading - Images in cloned panels are allowed to load, but the other unseen images aren't loaded until the panel comes into view.
