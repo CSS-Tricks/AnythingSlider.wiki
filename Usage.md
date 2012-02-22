@@ -96,7 +96,7 @@ $('#slider').data('AnythingSlider').goBack(true);     // go back one slide & con
 
 *Note: Changed bind function returned arguments to make more straightforward values available, see callback arguments below.*
 
-* `before_initialize` (`onBeforeInitialize`) - triggered right after creating the anythingSlider object. <a href="#note-before-init">Read note</a>.
+* `before_initialize` (`onBeforeInitialize`) - triggered right after creating the anythingSlider object. Please read the note specific to this callback below.
 * `initialized` (`onInitialized`) - triggered after creating the anythingSlider object.
 * `slideshow_start` (`onShowStart`) - slideshow started.
 * `slideshow_stop` (`onShowStop`) - slideshow stopped.
