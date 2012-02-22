@@ -1,36 +1,39 @@
 Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](https://github.com/ProLoser/AnythingSlider/wiki/Appearance-Options) , [Navigation](https://github.com/ProLoser/AnythingSlider/wiki/Navigation-options) , [Slideshow](https://github.com/ProLoser/AnythingSlider/wiki/Slideshow-Options) , [Callbacks](https://github.com/ProLoser/AnythingSlider/wiki/Callbacks-and-Events) , [[Video]], [[FX]] , [Interactivity](https://github.com/ProLoser/AnythingSlider/wiki/Interactivity-and-Miscellaneous-Options) ) | [[Themes]] | [Change](https://github.com/ProLoser/AnythingSlider/wiki/Change-log) | [[Credits]]
 
-#**Interactivity Options**
+Sections: <a href="#options">Interactivity Options</a> | <a href="#deprecated">Deprecated</a>
 
-##clickForwardArrow ("click")
+# **<a name="options">Interactivity Options</a>**
+
+## clickForwardArrow ("click")
 * This is the named event used to activate the forward navigation arrow functionality.
 * By default the forward arrow key is clicked to activate, but if you so desire you can use "mouseenter" or include "swiperight" for mobile devices (you will also need to include jQuery Mobile).
 
-##clickBackArrow ("click")
+## clickBackArrow ("click")
 * This is the named event used to activate the back navigation arrow functionality.
 * By default the back arrow key is clicked to activate, but if you so desire you can use "mouseenter" or include "swipeleft" for mobile devices (you will also need to include jQuery Mobile).
 
-##clickControls ("click focusin")
+## clickControls ("click focusin")
 * This is the named event(s) used to activate the navigation control functionality.
 * This does not include the slideshow play/stop - see the `clickSlideShow` option below.
 * By default the navigation links are activated when clicked and on focusin which occurs when the link gets focus from tabbing through the current page.
 
-##clickSlideshow ("click")
+## clickSlideshow ("click")
 * This is the named event(s) used to activate the slideshow play/stop functionality.
 * By default the slideshow link is activated when clicking on the link. This then toggles the slideshow as either playing or stopped.
 
-#Deprecated
+# **<a name="deprecated">Deprecated</a>**
 
-##clickArrows ("click")
+## clickArrows ("click")
 * **This option was removed in Version 1.7** and it's functionality split into the `clickForwardArrow` and `clickBackArrow` options.
 * This is the named event used to activate navigation arrows functionality.
 * By default the arrow keys are clicked to activate, but if you so desire you can use "mouseenter" or any other event.
 
-##maxOverallWidth (32766)
+## maxOverallWidth (32766)
 * **This option was removed in Version 1.7** and moved into the css in the form of `.anythingBase { max-width: 32766px; }`
 * This option sets the overall max width the slider in pixels.
 * This limitation is only set to prevent problems with Opera because it's maximum element width is 32766 pixels.
 * If this limitation is ever removed from opera, or you don't care about opera compatibility, set to number higher.
+* Update: The css for max-width was removed in version 1.7.21 as Opera removed the limitation.
 
 ***
 Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](https://github.com/ProLoser/AnythingSlider/wiki/Appearance-Options) , [Navigation](https://github.com/ProLoser/AnythingSlider/wiki/Navigation-options) , [Slideshow](https://github.com/ProLoser/AnythingSlider/wiki/Slideshow-Options) , [Callbacks](https://github.com/ProLoser/AnythingSlider/wiki/Callbacks-and-Events) , [[Video]], [[FX]] , [Interactivity](https://github.com/ProLoser/AnythingSlider/wiki/Interactivity-and-Miscellaneous-Options) ) | [[Themes]] | [Change](https://github.com/ProLoser/AnythingSlider/wiki/Change-log) | [[Credits]]

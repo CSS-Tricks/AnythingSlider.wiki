@@ -1,39 +1,30 @@
 Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](https://github.com/ProLoser/AnythingSlider/wiki/Appearance-Options) , [Navigation](https://github.com/ProLoser/AnythingSlider/wiki/Navigation-options) , [Slideshow](https://github.com/ProLoser/AnythingSlider/wiki/Slideshow-Options) , [Callbacks](https://github.com/ProLoser/AnythingSlider/wiki/Callbacks-and-Events) , [[Video]], [[FX]] , [Interactivity](https://github.com/ProLoser/AnythingSlider/wiki/Interactivity-and-Miscellaneous-Options) ) | [[Themes]] | [Change](https://github.com/ProLoser/AnythingSlider/wiki/Change-log) | [[Credits]]
 
-#**Sections**
+Sections: <a href="#options">Video options</a> | <a href="#using">Using the Extension</a> | <a href="#jwplayer">JW Player</a> | <a href="#flowplayer">Flow Player</a> | <a href="#noext">HTML5 video (no extension)</a> | <a href="#addplayer">Add player to extension</a>
 
-1. <a href="#options">Video options</a>
-2. <a href="#using">Using the Video Extension</a>
-3. <a href="#jwplayer">JW Player</a>
-4. <a href="#flowplayer">Flow Player</a>
-5. <a href="#noext">Controlling HTML5 video without the video extension</a>
-6. <a href="#addplayer">Add a player to the video extension</a>
+# **<a name="options">Video Options</a>**
 
-***
-
-#**<a name="options">Video Options</a>**
-
-##resumeOnVideoEnd (true)
+## resumeOnVideoEnd (true)
 * This option works on videos supported by the video extension and for videos contained inside the slider.
 * If this option is true and the slideshow is actively playing and a supported video is playing, the slideshow will pause until the video has completed.
 * If false, the slideshow will continue to run even if a video is playing.
 * It may be possible to add this functionality for other video types, but they must have a javascript API to pass information from the video player to javascript.
 
-##resumeOnVisible (true)
+## resumeOnVisible (true)
 * When true, the video will resume playing but only if it was previously paused; except for the known issue with YouTube iframes.
 * If false, the video remains paused when the video comes back into view.
 
-##addWmodeToObject ("opaque")
+## addWmodeToObject ("opaque")
 * If your slider has an embedded object, the script will automatically add a wmode parameter with this setting
 * Change this option to `"transparent"` if you have images or elements that overlap the video.
 
-##isVideoPlaying (function(base){ return false; })
+## isVideoPlaying (function(base){ return false; })
 * This function gets replaced by the video extension, but you can add your own custom function if you aren't using the video extension and want to pause the slideshow under certain conditions.
 * The function must return true if the video is playing. When it does the slideshow pause.
 * The function must return false before the slideshow will continue to play.
 * This function is called at an interval that is half of the `delay` option value (e.g. if `delay` is `3000`, the interval will be `1500` milliseconds).
 
-#<a name="using">**Using the Video Extension**</a>
+# **<a name="using">Using the Video Extension</a>**
 
 If you include the video extension script in the header of your page, it is set up to automatically initialize once the window has completely loaded. You may see the video reset/reload at this point because the script needs to update the video to activate the javascript interface (API).
 
@@ -44,7 +35,7 @@ If you include the video extension script in the header of your page, it is set 
 
 By default, the video extension works with HTML5, Vimeo and YouTube videos but please refer to the compatibility table on the [video demo page](http://proloser.github.com/AnythingSlider/) for supported formats and other problems.
 
-#<a name="jwplayer">**JW Player**</a>
+# **<a name="jwplayer">JW Player</a>**
 
 I set up a [demo here](http://jsfiddle.net/Cm479/265/) showing you how to control a JW Player video. The code will use the slide init and complete callbacks to pause or play the video. It will also pause the slideshow while the video is playing.
 
@@ -143,7 +134,7 @@ $('#slider').anythingSlider({
 });
 ```
 
-#<a name="flowplayer">**Flow Player**</a>
+# **<a name="flowplayer">Flow Player</a>**
 
 I set up a [demo here](http://jsfiddle.net/Mottie/Cm479/340/) showing you how to control a Flowplayer video. The code will use the slide init and complete callbacks to pause or play the video. It will also pause the slideshow while the video is playing.
 
@@ -221,7 +212,7 @@ $('#slider').anythingSlider({
 });
 ```
 
-#<a name="noext">**Controlling HTML5 video without the video extension**</a>
+# **<a name="noext">Controlling HTML5 video without the video extension</a>**
 
 I set up a [demo here](http://jsfiddle.net/Mottie/Cm479/17/). Basically it uses the slide init and complete callbacks to pause or play the video. It will also pause the slideshow while the video is playing. Here is the code to add:
 
@@ -251,7 +242,7 @@ $('#slider').anythingSlider({
 
 *Note*: the `onSlideComplete` callback is the only callback without an event "e" variable available.
 
-#<a name="addplayer">**Add a player to the video extension**</a>
+# **<a name="addplayer">Add a player to the video extension</a>**
 
 * Coming Soon!
 

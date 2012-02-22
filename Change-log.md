@@ -1,6 +1,9 @@
 Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](https://github.com/ProLoser/AnythingSlider/wiki/Appearance-Options) , [Navigation](https://github.com/ProLoser/AnythingSlider/wiki/Navigation-options) , [Slideshow](https://github.com/ProLoser/AnythingSlider/wiki/Slideshow-Options) , [Callbacks](https://github.com/ProLoser/AnythingSlider/wiki/Callbacks-and-Events) , [[Video]], [[FX]] , [Interactivity](https://github.com/ProLoser/AnythingSlider/wiki/Interactivity-and-Miscellaneous-Options) ) | [[Themes]] | [Change](https://github.com/ProLoser/AnythingSlider/wiki/Change-log) | [[Credits]]
 
-***
+# Version 1.7.26
+
+* Modified the `navigationFormatter` option to now allow applying attributes directly to the tab as well as modifying the contents. Please refer to the [documentation](https://github.com/ProLoser/AnythingSlider/wiki/Navigation-options#wiki-navigationformatter) for more details.
+* The `tooltipClass` option now applies the tooltip class to the navigation tab (LI) automatically instead of checking to see if the text is hidden. In order to modify the tab title, you'll need to use the new `navigationFormatter` method.
 
 # Version 1.7.25
 
@@ -9,7 +12,6 @@ Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](https://github.c
 * When a hash tag sets the slider position, the `$lastPage` and `$targetPage` callback variables are now set properly during the onInitialized event.
 * When `resizeContents` is false, the outer wrapper will no longer animate a resize if there is no change in dimensions. Fix for [issue #264](https://github.com/ProLoser/AnythingSlider/issues/264).
 * Webkit browsers should now resize the outer wrapper properly when the slide is set by the hash.
-
 
 # Version 1.7.24
 
@@ -22,7 +24,6 @@ Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](https://github.c
 # Version 1.7.22
 
 * Fixed the navigation tooltips, apparently it's been broken this entire time... Updated the first slider on the main demo page to show navigation tooltips.
-
 
 # Version 1.7.21
 

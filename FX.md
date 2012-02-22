@@ -1,12 +1,8 @@
 Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](https://github.com/ProLoser/AnythingSlider/wiki/Appearance-Options) , [Navigation](https://github.com/ProLoser/AnythingSlider/wiki/Navigation-options) , [Slideshow](https://github.com/ProLoser/AnythingSlider/wiki/Slideshow-Options) , [Callbacks](https://github.com/ProLoser/AnythingSlider/wiki/Callbacks-and-Events) , [[Video]], [[FX]] , [Interactivity](https://github.com/ProLoser/AnythingSlider/wiki/Interactivity-and-Miscellaneous-Options) ) | [[Themes]] | [Change](https://github.com/ProLoser/AnythingSlider/wiki/Change-log) | [[Credits]]
 
-#**Sections**
+Sections: <a href="#options">Default Options</a> | <a href="#animatecss">Using animate.css</a> | <a href="#builder">FX Builder</a>
 
-1. <a href="#options">Default Options</a>
-2. <a href="#animatecss">AnythingSlider FX using animate.css library</a>
-3. <a href="#builder">FX Builder</a> (Bookmarklet)
-
-#**<a name="options">Default Options</a>**
+# **<a name="options">Default Options</a>**
 
 ```javascript
 $('#slider')
@@ -28,7 +24,7 @@ $('#slider')
   });
 ```
 
-#**<a name="animatecss">AnythingSlider FX using the animate.css library</a>**
+# **<a name="animatecss">AnythingSlider FX using the animate.css library</a>**
 
 * Please refer to the [animate.css demo page](http://daneden.me/animate/) for a better idea of what's available.
 * As of AnythingSlider version 1.7.21, the FX extension was updated to allow using the animate.css library.
@@ -61,7 +57,7 @@ $('#slider')
       );
     ```
 
-#**<a name="builder">AnythingSlider FX Builder</a>**
+# **<a name="builder">AnythingSlider FX Builder</a>**
 
 * The bookmarklet on [this page](http://mottie.github.com/AnythingSlider-Fx-Builder/) allows you to run the FX builder on any of your pages that have AnythingSlider.
 * The builder allows you to try out and plan the specific effects (FX) you want to apply to your slider.
@@ -69,7 +65,7 @@ $('#slider')
 * When building is complete, click the code button and the builder will output the actual FX code to paste inside of the anythingSliderFX options.
 * For more detailed instructions, look at this [readme file](https://github.com/Mottie/AnythingSlider-Fx-Builder)
 
-#**<a name="more">More Coming Soon...</a>**
+# **<a name="more">More Coming Soon...</a>**
 
 ***
 Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](https://github.com/ProLoser/AnythingSlider/wiki/Appearance-Options) , [Navigation](https://github.com/ProLoser/AnythingSlider/wiki/Navigation-options) , [Slideshow](https://github.com/ProLoser/AnythingSlider/wiki/Slideshow-Options) , [Callbacks](https://github.com/ProLoser/AnythingSlider/wiki/Callbacks-and-Events) , [[Video]], [[FX]] , [Interactivity](https://github.com/ProLoser/AnythingSlider/wiki/Interactivity-and-Miscellaneous-Options) ) | [[Themes]] | [Change](https://github.com/ProLoser/AnythingSlider/wiki/Change-log) | [[Credits]]
