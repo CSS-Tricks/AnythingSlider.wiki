@@ -1,6 +1,6 @@
 Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](https://github.com/ProLoser/AnythingSlider/wiki/Appearance-Options) , [Navigation](https://github.com/ProLoser/AnythingSlider/wiki/Navigation-options) , [Slideshow](https://github.com/ProLoser/AnythingSlider/wiki/Slideshow-Options) , [Callbacks](https://github.com/ProLoser/AnythingSlider/wiki/Callbacks-and-Events) , [[Video]], [[FX]] , [Interactivity](https://github.com/ProLoser/AnythingSlider/wiki/Interactivity-and-Miscellaneous-Options) ) | [[Themes]] | [Change](https://github.com/ProLoser/AnythingSlider/wiki/Change-log) | [[Credits]]
 
-#Updating the Slider (content added or removed) - options will be ignored.
+## Updating the Slider (content added or removed)
 
 * Any options added inside the anythingSlider call will be ignored.
 * Note that if you are removing any panels from AnythingSlider, make sure your script ignores the cloned panels (they have a `cloned` class). See the page source of "index.html" for an example.
@@ -11,15 +11,15 @@ Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](https://github.c
   .anythingSlider(); // update the slider
 ```
 
-#Getting current slide:
+## Getting current slide:
 
 ```javascript
 $('#slider1').data('AnythingSlider').currentPage; // returns page #
 ```
 
-#Setting current slide:
+## Setting current slide:
 
-##*External link example*
+### *External link example*
 ```html
 <a href="#" id="slide-jump">Slide 4</a>
 ```
@@ -30,18 +30,20 @@ $("#slide-jump").click(function(){
 });
 ```
 
-##*External link with callback*
+### *External link with callback*
 ```html
 <a href="#" id="slide-jump">Slide 4</a>
 ```
 
 ```javascript
 $("#slide-jump").click(function(){
-  $('#slider2').anythingSlider(4, function(slider){ alert('Now on page ' + slider.currentPage); });
+  $('#slider2').anythingSlider(4, function(slider){
+    alert('Now on page ' + slider.currentPage);
+  });
 });
 ```
 
-##*Targeting an object inside the slide*
+### *Targeting an object inside the slide*
 
 ** **NOTE**: As of version 1.7.9, you can now directly target the element inside the slider
 
@@ -77,7 +79,7 @@ var targetID = '#info1',
 slider.anythingSlider( plugin.$items.index( target ) );
 ```
 
-#External Slideshow Control
+## External Slideshow Control
 
 ```javascript
 $('#slider').data('AnythingSlider').startStop(true);  // start the slideshow
@@ -88,9 +90,9 @@ $('#slider').data('AnythingSlider').goForward(true);  // go forward one slide & 
 $('#slider').data('AnythingSlider').goBack(true);     // go back one slide & continue the slideshow
 ```
 
-#Extending - Event Hooks 
+## Extending - Event Hooks 
 
-##*Callback Functions*
+### *Callback Functions*
 
 *Note: Changed bind function returned arguments to make more straightforward values available, see callback arguments below.*
 
@@ -112,7 +114,7 @@ Please note that at when the `onBeforeInitialize` event triggers/callback is cal
 
 That's it! If you want to use some anythingSlider functionalities, you probably want to wait for the initialization to be completed (and register to the event `initialized` or use the `onInitialized` option).
 
-##*Binding to Events and using Callbacks:*
+### *Binding to Events and using Callbacks:*
 
 You can bind to any of the custom event triggers as follows (see this page source for another example):
 
@@ -140,7 +142,7 @@ $('#slider').anythingSlider({
 });
 ```
 
-##*Callback Arguments*
+### *Callback Arguments*
 
 Examples are if you use "slider" in the callback function, e.g. function(slider){...}, or in the trigger function, e.g. function(e, slider){...} 
 
@@ -155,7 +157,7 @@ Examples are if you use "slider" in the callback function, e.g. function(slider)
 * `slider.hovered` - Is true if the slider is currently being hovered.
 * `slider.options.{name}` - Access any of the options (e.g. slider.options.theme). Trying to set the options this way may break the slider.
 
-#Formatting Navigation Text
+## Formatting Navigation Text
 
  To use the `navigationFormatter` option, you must have a function that accepts two parameters, and returns a string of HTML text. See the [navigation](Navigation-Options) wiki page for more examples.
 
