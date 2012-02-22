@@ -1,14 +1,8 @@
 Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](https://github.com/ProLoser/AnythingSlider/wiki/Appearance-Options) , [Navigation](https://github.com/ProLoser/AnythingSlider/wiki/Navigation-options) , [Slideshow](https://github.com/ProLoser/AnythingSlider/wiki/Slideshow-Options) , [Callbacks](https://github.com/ProLoser/AnythingSlider/wiki/Callbacks-and-Events) , [[Video]], [[FX]] , [Interactivity](https://github.com/ProLoser/AnythingSlider/wiki/Interactivity-and-Miscellaneous-Options) ) | [[Themes]] | [Change](https://github.com/ProLoser/AnythingSlider/wiki/Change-log) | [[Credits]]
 
-#**Sections**
+Sections: <a href="#options">Default Options</a> | <a href="#standard">Standard Page Setup</a> | <a href="#movabletype">Movable Type Setup</a> | <a href="#wordpress">Wordpress Setup</a> | <a href="#version">Minimum jQuery Version</a>
 
-1. <a href="#options">Default Options</a>
-2. <a href="#standard">Setup – Standard Page</a>
-3. <a href="#movabletype">Setup – Movable Type</a>
-4. <a href="#wordpress">Setup – Wordpress</a>
-5. <a href="#version">Minimum jQuery Version</a>
-
-#**<a name="options">Default Options</a>**
+# **<a name="options">Default Options</a>**
 
 ```javascript
 $('#slider').anythingSlider({
@@ -92,9 +86,9 @@ $('#slider').anythingSlider({
 });
 ```
 
-#**<a name="standard">Setup - Standard Page</a>**
+# **<a name="standard">Standard Page Setup</a>**
 
-## Add the following inside the `<head></head>` of your page. Note: AnythingSlider requires jQuery 1.4+ to work properly.
+### Add the following inside the `<head></head>` of your page. Note: AnythingSlider requires jQuery 1.4+ to work properly.
 
 ```html
 <!-- jQuery (required) -->
@@ -133,7 +127,7 @@ $(function(){
 </script>
 ```
 
-## Example HTML
+### Example HTML
 
 ```html
  <ul id="slider">
@@ -162,12 +156,12 @@ or in AnythingSlider version 1.5.19+ this HTML will work:
 </div>
 ```
 
-#**<a name="movabletype">Setup - Movable Type</a>**
+# **<a name="movabletype">Movable Type Setup</a>**
 
 * Ken Edwards ([meancode](https://github.com/meancode)) made a plugin to make it easy to install and use AnythingSlider!
 * Follow the Installation and plugin setup sections in the [mt-plugin-anythingslider](https://github.com/meancode/mt-plugin-anythingslider) readme.
 
-#**<a name="wordpress">Setup - Wordpress</a>**
+# **<a name="wordpress">Wordpress Setup</a>**
 
 * Jacob Dubail ([jacobdubail](https://github.com/jacobdubail/AnythingSlider-for-WordPress) on github) has made a plugin to make installing AnythingSlider easy in WordPress!
 * Intallation:
@@ -177,7 +171,7 @@ or in AnythingSlider version 1.5.19+ this HTML will work:
     * Once installed and activated visit the AnythingSlider admin page (Settings/AnythingSlider) to customize the global AnythingSlider settings.
   * If you're old school, you can [download the plugin](http://wordpress.org/extend/plugins/anythingslider-for-wordpress/installation/), upload the files into the wp-content/plugins directory of your server via FTP, and then visit the Plugins page of the admin panel to activate it.
 
-#**<a name="version">Minimum jQuery Version</a>**
+# **<a name="version">Minimum jQuery Version</a>**
 
 * AnythingSlider version 1.7.5 **no longer supports jQuery 1.3.2**. So if your site uses 1.3.2, you'll have to download an older version. The current minimum jQuery version is 1.4.2, but please use the newest version as there are still some known problems with versions 1.5 and older.
 * <del>By default, AnythingSlider was written to work with jQuery version 1.4+. But if you must use jQuery 1.3.2, then open the "jquery.anythingslider.js" file in an editor and uncomment out the last section.</del>
