@@ -39,7 +39,7 @@ This new AnythingSlider is an attempt at bringing together the functionality of 
 * [Vertical Scrolling](http://jsfiddle.net/Mottie/VM8XG/62/)
 * [One image span two slides](http://jsfiddle.net/Mottie/VM8XG/3384/)
 * [Centering a slider](http://jsfiddle.net/Mottie/VM8XG/3934/) (horizontally &amp; vertically; [css from here](http://css-tricks.com/14745-centering-in-the-unknown/))
-* [Centering images inside the slider](http://jsfiddle.net/VM8XG/5579/) (horizontally &amp; vertically; [css from here](http://css-tricks.com/14745-centering-in-the-unknown/))
+* [Centering images inside the slider](http://jsfiddle.net/VM8XG/5580/) (horizontally &amp; vertically; [css from here](http://css-tricks.com/14745-centering-in-the-unknown/))
 
 ##**Functionality**
 * [Activate/Deactive](http://jsfiddle.net/Mottie/Cm479/4/) (see [issue #85](https://github.com/ProLoser/AnythingSlider/issues/85))
