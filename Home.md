@@ -71,7 +71,8 @@ This new AnythingSlider is an attempt at bringing together the functionality of 
 * [Hiding the arrow buttons](http://jsfiddle.net/Mottie/Cm479/1507/) when on the first or last slide.
 * Custom Hash Tags, using [panel ID](http://jsfiddle.net/Mottie/rWjrU/673/) &amp; [header ID inside the panel](http://jsfiddle.net/Mottie/VM8XG/4488/) (prefix added to ID to prevent page jump on hash change).
 * [Navigate using jQuery UI Slider](http://jsfiddle.net/Mottie/VM8XG/574/).
-* [Navigate using links inside the slider](http://jsfiddle.net/Mottie/VM8XG/2952/) - external links still work.
+* [Navigate using links inside the slider](http://jsfiddle.net/Mottie/VM8XG/6018/) - external links still work.
+* [Navigate on hovering over external links](http://jsfiddle.net/Mottie/VM8XG/6020/) - using "mousemove" to trigger the change.
 * [Stop tabs from changing slides](http://jsfiddle.net/Mottie/VM8XG/3604/) - done by adding `tabindex="-1"` to non-visible focusable elements.
 
 #**Features**
