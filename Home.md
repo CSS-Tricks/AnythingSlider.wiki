@@ -57,6 +57,7 @@ This new AnythingSlider is an attempt at bringing together the functionality of 
 * [Embed a PDF file](http://jsfiddle.net/Mottie/VM8XG/2973/) - Using Google Docs Reader & embedding.
 * [Toggle Slideshow externally](http://jsfiddle.net/Mottie/VM8XG/2987/).
 * [Save last page using localStorage](http://jsfiddle.net/VM8XG/3945/).
+* [jqzoom + AnythingSlider](http://jsfiddle.net/Mottie/bhFNm/2/) - You'll need to use this [modified version of jqzoom](https://github.com/Mottie/jqzoom) (see [issue #302](https://github.com/ProLoser/AnythingSlider/issues/302))
 
 ##**Navigation**
 * [Custom, External navigation controls](http://jsfiddle.net/Mottie/Cm479/8/)
