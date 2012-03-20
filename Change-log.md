@@ -1,5 +1,9 @@
 Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](https://github.com/ProLoser/AnythingSlider/wiki/Appearance-Options) , [Navigation](https://github.com/ProLoser/AnythingSlider/wiki/Navigation-options) , [Slideshow](https://github.com/ProLoser/AnythingSlider/wiki/Slideshow-Options) , [Callbacks](https://github.com/ProLoser/AnythingSlider/wiki/Callbacks-and-Events) , [[Video]], [[FX]] , [Interactivity](https://github.com/ProLoser/AnythingSlider/wiki/Interactivity-and-Miscellaneous-Options) ) | [[Themes]] | [Change](https://github.com/ProLoser/AnythingSlider/wiki/Change-log) | [[Credits]]
 
+# Version 1.7.27
+
+* Fixed a bug that previously would show the slide before the desired one, if the window location hash was targeting an ID in the slider and <code>infiniteSlides</code> was set to false.
+
 # Version 1.7.26
 
 * Modified the `navigationFormatter` option to now allow applying attributes directly to the tab as well as modifying the contents. Please refer to the [documentation](https://github.com/ProLoser/AnythingSlider/wiki/Navigation-options#wiki-navigationformatter) for more details.
