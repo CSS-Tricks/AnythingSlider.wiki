@@ -60,6 +60,7 @@ This new AnythingSlider is an attempt at bringing together the functionality of 
 * [jqzoom + AnythingSlider](http://jsfiddle.net/Mottie/bhFNm/2/) - You'll need to use this [modified version of jqzoom](https://github.com/Mottie/jqzoom) (see [issue #302](https://github.com/ProLoser/AnythingSlider/issues/302))
 
 ##**Navigation**
+* [Update navigation tab on click](http://jsfiddle.net/Mottie/VM8XG/6262/) (not after the slide completes animation).
 * [Custom, External navigation controls](http://jsfiddle.net/Mottie/Cm479/8/)
 * [Moving navigation controls](http://jsfiddle.net/Mottie/Cm479/9/) using the "appendControlsTo" option
 * [Moving controls and arrows](http://jsfiddle.net/Mottie/Cm479/3810/)
