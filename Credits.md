@@ -20,12 +20,14 @@ Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](https://github.c
 * [Poebel](https://github.com/poebel)
 
 #AnythingSlider in the Wild:
+* [Chevrolet](http://www.chevrolet.com/)
+* [Funny or Die](http://www.funnyordie.com/browse/slideshows/all/all/most_viewed/this_month?rel=header) slideshows.
 * [IconShock](http://www.iconshock.com/)
 * [Impact Theatre](http://impacttheatre.com/)
 * [International Student Volunteers](http://www.isvonline.org/)
 * [Must-see Brazil](http://brasilimperdivel.tur.br/)
 * [Studio Elkasim](http://www.elkasim.net/)
-* [Chevrolet](http://www.chevrolet.com/)
+* [Threadless](http://www.threadless.com/select)
 * [Web Lounge](http://www.weblounge.be/) - Nice use of FX!
 
 ***
