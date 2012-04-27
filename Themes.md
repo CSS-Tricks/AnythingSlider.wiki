@@ -32,7 +32,7 @@ This is the AnythingSlider markup after the plugin has initialized (comments add
  Replace "default" with the shortened name of the theme (no spaces)
  "activeSlider" is the class used to indicate which slider will change with keyboard navigation
 -->
-<div class="anythingSlider anythingSlider-default activeSlider">
+<div class="anythingSlider anythingSlider-default activeSlider anythingSlider-hovered">
 
   <!-- "anythingWindow" is the viewport from which you see the slider through, it's size will match the panel size -->
   <div class="anythingWindow">
@@ -81,11 +81,6 @@ This is the AnythingSlider markup after the plugin has initialized (comments add
 
   <!-- start of navigation controls -->
   <div class="anythingControls">
-
-    <!-- start stop button to control the slideshow -->
-    <a class="start-stop" href="#">
-      <span>Start</span>
-    </a>
 
     <!--
     This UL only exists if the "navigationSize" option is set to a number
@@ -157,6 +152,11 @@ This is the AnythingSlider markup after the plugin has initialized (comments add
       </li>
     </ul>
 
+    <!-- start stop button to control the slideshow -->
+    <a class="start-stop" href="#">
+      <span>Start</span>
+    </a>
+
   </div> <!-- end anythingControls -->
 
     <!-- back arrow -->
@@ -178,6 +178,10 @@ This is the AnythingSlider markup after the plugin has initialized (comments add
 
 # AnythingSlider classes
 
+## as-oldie
+* This class is applied using conditional comments to indicate that the browser being used is IE8 or older.
+* Using this class in stylesheets has allowed removal of the anythingslider-ie.css file in AnythingSlider version 1.8.
+
 ## anythingSlider
 * Outer wrapper style.
 * The dimensions of this element:
@@ -197,6 +201,10 @@ This is the AnythingSlider markup after the plugin has initialized (comments add
 * When a slider has this class, keyboard arrow keys will control it.
 * In the included themes, when a slider has this class the color styling is different to indicate which slider is active.
 
+## anythingSlider-hovered
+* This class is applied to the outer wrapper only while the mouse is hovering over the slider.
+* This has no css styling applied to it by default.
+
 ## rtl
 * This class is applied along with the anythingSlider class when the `playRtl` option is true.
 * It indicates the slideshow and navigation arrows will shift the panels from right-to-left.
@@ -213,8 +221,8 @@ This is the AnythingSlider markup after the plugin has initialized (comments add
 * This element has the slider dimensions applied to it using css.
 
     ```css
-#slider { width: 700px; height: 400px; }
-```
+    #slider { width: 700px; height: 400px; }
+    ```
 
 * But once the plugin has initialized, the width or height (if the `vertical` option is true) will be adjusted to include all of the panels.
 * For Opera, a `max-width` of `32766px` is applied in the css. If the slider is wider, the slides will wrap to the next line. If you don't care about Opera, then remove this limitation.
@@ -226,8 +234,12 @@ This is the AnythingSlider markup after the plugin has initialized (comments add
 * Overflow is set to hidden so that if any FX are applied, they don't overlap into the next panel.
 
 ## vertical
-* This class is applied to all of the "panel" classes if the `vertical` option is set to true.
+* This class is applied to the original element (#slider) if the `vertical` option is set to true.
 * The float is reset to none so the panels stack vertically.
+
+## fade
+* This class is applied to the original element (#slider) if the `mode` option is set to `"fade"`.
+* The float is reset to none and all panels are stacked on top of each other.
 
 ## activePage
 * This class is applied to the "panel" that is currently visible.

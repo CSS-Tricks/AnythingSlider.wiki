@@ -10,6 +10,14 @@ Sections: <a href="#general">General</a> | <a href="#build">Build Components</a>
 * For example, to use the "theme-metallic.css" theme, change this option to "metallic".
 * If you examine a theme css file, you will see that every reference to an anythingSlider class includes the theme name (e.g. the "metallic" theme targets the anythingSlider wrapper like this: "div.anythingSlider-metallic"), which is why it is important that the theme name does not include spaces.
 
+## mode (horizontal)
+* This option has three settings:
+  * "horizontal" (or just "h") mode will make the slider behave normally, with a sliding transition moving left and right.
+  * "vertical" (or just "v") mode will transition between slide panels vertically. This option replaces the vertical option.
+  * "fade" (or just "f") mode will apply a cross-fade transition between the current image and the next. When the slider is in "fade" mode, it will override the `infiniteSlides` and `showMultiple` options.
+  * The [Simple Demo](http://proloser.github.com/AnythingSlider/simple.html) was updated to use the new cross-fade mode as an example.
+  * This option was inspired by Jamy Golden's [PlusSlider](https://github.com/JamyGolden/PlusSlider).
+
 ## expand (false)
 * When false:
   * AnythingSlider dimensions are determined by the css by default.
@@ -53,13 +61,6 @@ Sections: <a href="#general">General</a> | <a href="#build">Build Components</a>
   * When setting this value to false, make sure you have the AnythingSlider overall height and width set in the CSS. 
   * If you want each panel to vary in size, then you can set these sizes in the CSS. Look in the `page.css` file under "Set slider2 panel sizes". Also, each panel (li) will have a `panel` class by default, but to target specific panels, you will need to add these classes manually as it is in the slider#2 demo.
   * Images in the panel will not be resized, so if the panel dimensions do not match the image size, the image will be cropped.
-
-## vertical (false)
-* Setting this option to `true` will switch the slides from their usual horizontal scrolling, to vertical scrolling.
-* The up and down keyboard arrows are enabled when this option is true.
-* The scrolling is applied to ALL of the slides. I think it would be a mess to mix the scrolling; but if that is what you want then I'd suggest checking out this pure [css3 3d slider](http://hakim.se/experiments/css3-3d-slideshow) by Hakim - sadly, it is currently only supported by webkit browsers.
-* Another problem is that the `showMultiple` option doesn't currently work with more than one panel, so this limit is applied.
-* Thanks to [Caroline-Elisa](https://github.com/Caroline-Elisa) for suggesting this enhancement.
 
 ## showMultiple (false)
 * Set this value to a number greater than one and it will show that many slides at once, set it to false to only show one.
@@ -181,6 +182,14 @@ Sections: <a href="#general">General</a> | <a href="#build">Build Components</a>
 * If any value is added to this option, it will override the default CSS height.
 * When adding a value to this option, use a number `390` or include pixels `390px`. The script is not set up to work with percentages.
 * Note the width-to-height ratio is kept around 16:9 (wide screen aspect ratio) for the demo's pictures, but you can use any ratio you desire.
+
+## vertical (false)
+* *Removed in Version 1.8*.
+* Setting this option to `true` will switch the slides from their usual horizontal scrolling, to vertical scrolling.
+* The up and down keyboard arrows are enabled when this option is true.
+* The scrolling is applied to ALL of the slides. I think it would be a mess to mix the scrolling; but if that is what you want then I'd suggest checking out this pure [css3 3d slider](http://hakim.se/experiments/css3-3d-slideshow) by Hakim - sadly, it is currently only supported by webkit browsers.
+* Another problem is that the `showMultiple` option doesn't currently work with more than one panel, so this limit is applied.
+* Thanks to [Caroline-Elisa](https://github.com/Caroline-Elisa) for suggesting this enhancement.
 
 ***
 Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](https://github.com/ProLoser/AnythingSlider/wiki/Appearance-Options) , [Navigation](https://github.com/ProLoser/AnythingSlider/wiki/Navigation-options) , [Slideshow](https://github.com/ProLoser/AnythingSlider/wiki/Slideshow-Options) , [Callbacks](https://github.com/ProLoser/AnythingSlider/wiki/Callbacks-and-Events) , [[Video]], [[FX]] , [Interactivity](https://github.com/ProLoser/AnythingSlider/wiki/Interactivity-and-Miscellaneous-Options) ) | [[Themes]] | [Change](https://github.com/ProLoser/AnythingSlider/wiki/Change-log) | [[Credits]]

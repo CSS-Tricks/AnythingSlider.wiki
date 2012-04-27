@@ -8,9 +8,9 @@ Sections: <a href="#options">Default Options</a> | <a href="#standard">Standard 
 $('#slider').anythingSlider({
   // Appearance
   theme               : "default", // Theme name
+  mode                : "horiz",   // Set mode to "horizontal", "vertical" or "fade" (only first letter needed); replaces vertical option 
   expand              : false,     // If true, the entire slider will expand to fit the parent element
   resizeContents      : true,      // If true, solitary images/objects in the panel will expand to fit the viewport
-  vertical            : false,     // If true, all panels will slide vertically; they slide horizontally otherwise
   showMultiple        : false,     // Set this value to a number and it will show that many slides at once
   easing              : "swing",   // Anything other than "linear" or "swing" requires the easing plugin or jQuery UI
 
@@ -113,11 +113,6 @@ $('#slider').anythingSlider({
 <!-- AnythingSlider optional extensions -->
 <script src="js/jquery.anythingslider.fx.js"></script>
 <script src="js/jquery.anythingslider.video.js"></script>
-
-<!-- Older IE stylesheet, to reposition navigation arrows, added AFTER the theme stylesheet above -->
-<!--[if lte IE 7]>
-<link rel="stylesheet" href="css/anythingslider-ie.css" type="text/css" media="screen" />
-<![endif]-->
 
 <!-- Required -->
 <script type="text/javascript">

@@ -1,8 +1,36 @@
 Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](https://github.com/ProLoser/AnythingSlider/wiki/Appearance-Options) , [Navigation](https://github.com/ProLoser/AnythingSlider/wiki/Navigation-options) , [Slideshow](https://github.com/ProLoser/AnythingSlider/wiki/Slideshow-Options) , [Callbacks](https://github.com/ProLoser/AnythingSlider/wiki/Callbacks-and-Events) , [[Video]], [[FX]] , [Interactivity](https://github.com/ProLoser/AnythingSlider/wiki/Interactivity-and-Miscellaneous-Options) ) | [[Themes]] | [Change](https://github.com/ProLoser/AnythingSlider/wiki/Change-log) | [[Credits]]
 
+# Version 1.8
+
+* Current navigation tab now updates before the slider animation.
+* Added `mode` option:
+  * Options include: "horizontal", "vertical" and "fade".
+  * When set to "horizontal" (or just "h") the slider will behave as normally, sliding left and right.
+  * When set to "vertical" (or just "v") the slider will slide panels vertically. This option replaces the `vertical` option.
+  * With this option set to "fade" (or just "f"), the slider will cross-fade from the current image to the next. When the slider is in "fade" mode, it will override the `infiniteSlides` and `showMultiple` options.
+  * Updated the second [main demo](http://proloser.github.com/AnythingSlider/index.html) to use the new cross-fade mode.
+  * This option was inspired by Jamy Golden's [PlusSlider](https://github.com/JamyGolden/PlusSlider).
+* Added `anythingSlider-hovered` class which is applied to the outer wrapper when the slider is being hovered over - in case you want to apply some css3 animations.
+* Modified the css:
+  * Css styling has been split up for default and active navigation tabs to allow better understanding of how it is set up. Fix for [issue #308](https://github.com/ProLoser/AnythingSlider/issues/308).
+  * Each css file is now completely independent, i.e. there is no need to load `anythingslider.css` when using an additional theme file.
+  * Added an internal method that adds a class name of `as-oldie` to the document body if the browser is IE8 or older - this method uses injected conditional comments.
+  * Removed the `anythingslider-ie.css` and moved the necessary css into each theme file, prefixed with `.as-oldie`.
+  * Added LESS files of each theme in a subfolder in the css folder. I'm still learning LESS, so it may not be optimal, so any suggestions would be appreciated.
+  * Modified the `construction.gif` image and arrow css to allow changing the height of the construction navigation arrows to any value between 1 and 300.
+* Fixed an issue with the `tooltipClass` not being applied if you use the `navigationFormatter`. Fix mentions in [issue #1](https://github.com/Mottie/Jatt/issues/1) of my tooltip plugin (Jatt).
+* Fixed an issue with `toggleArrows: true` and `expand: true` causing flickering on resize. Fix for [issue #317](https://github.com/ProLoser/AnythingSlider/issues/317).
+* Fixed an issue with the tooltip class was always being added. The title attribute was not added at all.
+* Fixed an issue with an ID in the hash not triggering the positioning of the proper slide.
+* Fixed errors that occurred when initializing an empty slider. Fix for [issue #95](https://github.com/ProLoser/AnythingSlider/issues/95).
+* Fixed arrows appended outside of the slider not getting the "disabled" class. Fix for [issue #315](https://github.com/ProLoser/AnythingSlider/issues/315).
+* Fixed an issue with the incorrect width being set on the wrapper when `showMultiple` is greater than one and `resizeContents` is false with slides of varying width.
+* Modified hash indexing of the sliders. You shouldn't notice a difference unless you have multiple sliders on a page and initialized them in an order other than from top to bottom.
+* Modified positioning of the start-stop button so it is now appended to the end of the `anythingControls` div instead of at the beginning.
+
 # Version 1.7.27
 
-* Fixed a bug that previously would show the slide before the desired one, if the window location hash was targeting an ID in the slider and <code>infiniteSlides</code> was set to false.
+* Fixed a bug that previously would show the slide before the desired one, if the window location hash was targeting an ID in the slider and `infiniteSlides` was set to false.
 
 # Version 1.7.26
 
@@ -99,7 +127,7 @@ Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](https://github.c
 # Version 1.7.12
 
 * Clicking links inside of a slide when mulitple slides are showing will no longer change the slider. Fix for [issue #187](https://github.com/ProLoser/AnythingSlider/issues/187).
-* Updated how the navigation width was calculated when <code>navigationSize</code> is set so the [new tabs-light and tabs-dark themes](https://github.com/Mottie/AnythingSlider-Themes) tab widths are calculated a bit more accurately - but it's still not perfect.
+* Updated how the navigation width was calculated when `navigationSize` is set so the [new tabs-light and tabs-dark themes](https://github.com/Mottie/AnythingSlider-Themes) tab widths are calculated a bit more accurately - but it's still not perfect.
 
 # Version 1.7.11.5
 
@@ -136,7 +164,7 @@ Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](https://github.c
 # Version 1.7.11
 
 * Updated the FX extension:
-  * Added <code>grow</code> option that allows for growing text - like in the movies! *popcorn*
+  * Added `grow` option that allows for growing text - like in the movies! *popcorn*
   * Allow ability to set multiple sizes for the grow and expand fx by simply separating the two values with a comma. If only one value is present, the fx will use that value (left side of the comma) as described below.
 
         ```javascript
@@ -146,7 +174,7 @@ Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](https://github.c
         ```
 
   * The difference between grow and expand is that grow changes the font size whereas expand changes the width and height.
-  * Added ability to set the <code>fade</code> ending opacity.
+  * Added ability to set the `fade` ending opacity.
 
         ```javascript
         // '.selector' : [ 'effect(s)', 'distance/size', 'time', 'easing' ]
@@ -155,7 +183,7 @@ Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](https://github.c
 
   * Changed the intro fx from being initialized immediately to occurring when the page has finished loading.
 
-* Fixed a problem that occurs when <code>resizeContents</code> is false and the slide content has padding and/or margins.
+* Fixed a problem that occurs when `resizeContents` is false and the slide content has padding and/or margins.
 
 # Version 1.7.10
 
@@ -223,7 +251,7 @@ Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](https://github.c
 * Updated the FX extension:
   * Fixed a bug were the FX weren't applied to elements in the next slide. Fix for [issue #147](https://github.com/ProLoser/AnythingSlider/issues/147).
   * Removed all code that hid or made elements have visibility hidden; no longer needed because each panel has overflow hidden applied.
-* Modified theme images and stylesheets. Each theme now uses one image sprite. The construction theme navigation images were made smaller as well, but yeah, I know it's still fugly.</li>
+* Modified theme images and stylesheets. Each theme now uses one image sprite. The construction theme navigation images were made smaller as well, but yeah, I know it's still fugly.
 * Removed backward compatibility to jQuery version 1.3.2, the oldest version now supported is 1.4.2. Ideally, use the latest version of jQuery because the [known issues](https://github.com/ProLoser/AnythingSlider/wiki) with jQuery versions older than 1.5 still exist.
 
 # Version 1.7.4
