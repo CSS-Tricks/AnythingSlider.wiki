@@ -80,24 +80,25 @@ This new AnythingSlider is an attempt at bringing together the functionality of 
 #**Features**
 
 * Panels are HTML Content (can be anything).
+* Change content by scrolling horizontally or vertically, or by cross-fading between slides. New in version 1.8!
 * Multiple AnythingSliders allowable per-page.
 * Add or remove content, then easily update the slider.
 * Themes can be applied to individual sliders.
 * Infinite/Continuous sliding (always slides in the direction you are going, even at "last" slide). This can be disabled.
-* Show multiple slides within AnythingSlider at once. **New in version 1.5.14**
-* Expand the slider to fit inside of its container (so it now works with full width or any percentage width fluid layouts). **New in version 1.5.16**
+* Show multiple slides within AnythingSlider at once (added version 1.5.14).
+* Expand the slider to fit inside of its container (so it now works with full width or any percentage width fluid layouts; added in version 1.5.16).
 * Optionally resize each panel (specified per panel in css).
 * Optional Next / Previous Panel Arrows.
 * Use keyboard navigation or tabs that are built and added dynamically (any number of panels).
-* Link to specific slides or go forward or back one slide from static text links - go to Slide 4 (Quote #2) in second example.
-* Each panel has a hashtag (can link directly to specific panels).
-* Optional custom function for formatting navigation text.
+* Link to specific slides or go forward or back one slide from static text links - go to <a href="#" id="slide-jump">Slide 4</a> (Quote #2) in second example.
+* Each panel has a hashtag (can link directly to specific panels) or use the ID of an element inside the panel.
+* Optional custom function for [formatting navigation text](https://github.com/ProLoser/AnythingSlider/wiki/Navigation-Options).
 * Auto-playing slideshow (optional feature, can start playing or stopped).
 * Pauses slideshow on hover (optional).
 * Optionally play the slideshow once through, stopping on the last page.
 * Extend the script by binding to custom events.
-* Optional *FX extension* to add animation to panels elements as they scroll into and out of view. See the [demo page](http://proloser.github.com/AnythingSlider/demos.html).
-* Optional *Video extension* allows video to pauses playing when not in view and resumes when in view (if files are hosted on the web). Support for YouTube, Vimeo, HTML5 video, JW Player and Flowplayer. **New in version 1.6!**
+* Optional FX extension to add animation to panels elements as they scroll into and out of view. See the [demo page](http://proloser.github.com/AnythingSlider/demos.html).
+* Optional Video extension allows video to pauses playing when not in view and resumes when in view (if files are hosted on the web). This currently works for YouTube, Vimeo and HTML5 video; added in version 1.6.
 * Works with jQuery 1.4.2+.
 
 #**Known Problems**
