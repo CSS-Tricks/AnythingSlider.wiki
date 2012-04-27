@@ -28,7 +28,7 @@ This new AnythingSlider is an attempt at bringing together the functionality of 
 * [FX extension](http://proloser.github.com/AnythingSlider/demos.html) (Special FX)
 
 ##**Appearance**
-* [External Captions](http://jsfiddle.net/Mottie/Cm479/1/)
+* External Captions: from [a div inside the panel](http://jsfiddle.net/Mottie/Cm479/1/) or from [a data attribute](http://jsfiddle.net/Mottie/Cm479/4373/).
 * [Popup Captions](http://jsfiddle.net/Mottie/cfT5u/5/)
 * Fade Transition:
   * [with FX extension](http://jsfiddle.net/Mottie/Cm479/2970/) (see the [post](http://css-tricks.com/forums/discussion/5071/anything-slider-help-change-animation-to-fade/) asking about it) - formatting change in v1.7.11
@@ -37,7 +37,7 @@ This new AnythingSlider is an attempt at bringing together the functionality of 
 * [Multiple slides](http://jsfiddle.net/Mottie/Cm479/3/)
 * [Expanding](http://jsfiddle.net/Mottie/Cm479/1431/) width &amp; height
 * [Vertical Scrolling](http://jsfiddle.net/Mottie/VM8XG/62/)
-* [One image span two slides](http://jsfiddle.net/Mottie/VM8XG/3384/)
+* [Make one image span two panels](http://jsfiddle.net/Mottie/VM8XG/3384/)
 * [Centering a slider](http://jsfiddle.net/Mottie/VM8XG/3934/) (horizontally &amp; vertically; [css from here](http://css-tricks.com/14745-centering-in-the-unknown/))
 * [Centering images inside the slider](http://jsfiddle.net/VM8XG/5580/) (horizontally &amp; vertically; [css from here](http://css-tricks.com/14745-centering-in-the-unknown/))
 
