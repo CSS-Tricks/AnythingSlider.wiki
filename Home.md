@@ -21,61 +21,62 @@ This new AnythingSlider is an attempt at bringing together the functionality of 
 
 ##**Main Demos**
 
-* [Main](http://proloser.github.com/AnythingSlider/)
-* [Simple](http://proloser.github.com/AnythingSlider/simple.html) (basic setup)
-* [Expanding](http://proloser.github.com/AnythingSlider/expand.html) (shows how the slider will expand)
-* [Video extension](http://proloser.github.com/AnythingSlider/video.html)
-* [FX extension](http://proloser.github.com/AnythingSlider/demos.html) (Special FX)
+* [Main](http://proloser.github.com/AnythingSlider/).
+* [Simple](http://proloser.github.com/AnythingSlider/simple.html) (basic setup).
+* [Expanding](http://proloser.github.com/AnythingSlider/expand.html) (shows how the slider will expand).
+* [Video extension](http://proloser.github.com/AnythingSlider/video.html).
+* [FX extension](http://proloser.github.com/AnythingSlider/demos.html) (Special FX).
 
 ##**Appearance**
-* External Captions: from [a div inside the panel](http://jsfiddle.net/Mottie/Cm479/1/) or from [a data attribute](http://jsfiddle.net/Mottie/Cm479/4373/).
-* [Popup Captions](http://jsfiddle.net/Mottie/cfT5u/5/)
+* [External Captions](http://jsfiddle.net/Mottie/Cm479/4391/).
+* [Popup Captions](http://jsfiddle.net/Mottie/cfT5u/93/).
 * Fade Transition:
-  * [with FX extension](http://jsfiddle.net/Mottie/Cm479/2970/) (see the [post](http://css-tricks.com/forums/discussion/5071/anything-slider-help-change-animation-to-fade/) asking about it) - formatting change in v1.7.11
-  * [without FX extension](http://jsfiddle.net/Mottie/aRyZ5/7/) (thanks [samf3](https://github.com/samf3)!).
-  * [without FX and using fadeTo](http://jsfiddle.net/Mottie/aRyZ5/23/) (thanks [hubsmile](https://github.com/hubsmile)!). See [this issue](https://github.com/ProLoser/AnythingSlider/issues/251) for more details on how/why to use it.
-* [Multiple slides](http://jsfiddle.net/Mottie/Cm479/3/)
-* [Expanding](http://jsfiddle.net/Mottie/Cm479/1431/) width &amp; height
-* [Vertical Scrolling](http://jsfiddle.net/Mottie/VM8XG/62/)
-* [Make one image span two panels](http://jsfiddle.net/Mottie/VM8XG/3384/)
-* [Centering a slider](http://jsfiddle.net/Mottie/VM8XG/3934/) (horizontally &amp; vertically; [css from here](http://css-tricks.com/14745-centering-in-the-unknown/))
-* [Centering images inside the slider](http://jsfiddle.net/VM8XG/5580/) (horizontally &amp; vertically; [css from here](http://css-tricks.com/14745-centering-in-the-unknown/))
+  * [true cross-fade](http://jsfiddle.net/Mottie/aTKzP/116/) (version 1.8+).
+  * [with FX extension](http://jsfiddle.net/Mottie/Cm479/4392/) (see the [post](http://css-tricks.com/forums/discussion/5071/anything-slider-help-change-animation-to-fade/) asking about it) - formatting change in v1.7.11.
+  * [without FX extension](http://jsfiddle.net/Mottie/aRyZ5/202/) (thanks [samf3](https://github.com/samf3)!).
+  * [without FX and using fadeTo](http://jsfiddle.net/Mottie/aRyZ5/203/) (thanks [hubsmile](https://github.com/hubsmile)!). See [this issue](https://github.com/ProLoser/AnythingSlider/issues/251) for more details on how/why to use it.
+* [Multiple slides](http://jsfiddle.net/Mottie/Cm479/4393/).
+* [Expanding](http://jsfiddle.net/Mottie/Cm479/1431/) width &amp; height.
+* [Vertical Scrolling](http://jsfiddle.net/Mottie/VM8XG/7266/).
+* [One image span two slides](http://jsfiddle.net/Mottie/VM8XG/7267/).
+* [Centering a slider](http://jsfiddle.net/Mottie/VM8XG/7268/) (horizontally &amp; vertically; [css from here](http://css-tricks.com/14745-centering-in-the-unknown/)).
+* [Centering images inside the slider](http://jsfiddle.net/Mottie/VM8XG/7269/) (horizontally &amp; vertically; [css from here](http://css-tricks.com/14745-centering-in-the-unknown/)).
 
 ##**Functionality**
-* [Activate/Deactive](http://jsfiddle.net/Mottie/Cm479/4/) (see [issue #85](https://github.com/ProLoser/AnythingSlider/issues/85))
-* [Swipe Support](http://jsfiddle.net/Mottie/Cm479/5/) - Swipe over the arrows only, using jQuery Mobile ([jQuery Mobile](http://jquerymobile.com/ for swipe support)).
-* [Swipe Support](http://jsfiddle.net/Mottie/VM8XG/2284/) (non-video) - Use the entire slider window, done without using jQuery Mobile.
-* [Swipe](http://jsfiddle.net/Mottie/VM8XG/5165/) (non-video) - This is the above demo modified to include the navigation arrows which appear when `navigationSize` is set.
-* [Swipe Support for Video](http://jsfiddle.net/Mottie/VM8XG/3603/) - This code adds a transparent overlay on the video to allow swipes. Sadly, you can only start the video using the controls at the bottom.
-* [Flickr Feed to AnythingSlider](http://jsfiddle.net/Cm479/248/) - Thanks to [Jamy & TheDoc](http://css-tricks.com/forums/discussion/12725/anythingslider-json-flickr-addition-ie-not-joining-the-party).
-* Lazy Image Loading - Images in cloned panels are allowed to load, but the other unseen images aren't loaded until the panel comes into view.
-  * [image tags](http://jsfiddle.net/Mottie/Cm479/3620/) 
-  * [image tags & preload next image](http://jsfiddle.net/Mottie/Cm479/3619/)
-  * [background images](http://jsfiddle.net/Mottie/Cm479/3621/) 
-* [Resizable Accordion](http://jsfiddle.net/Mottie/Cm479/2584/) - Resize AnythingSlider height to match accordion height.
-* [Resizable Dropdowns](http://jsfiddle.net/Mottie/VM8XG/5095/) - Resize AnythingSlider height with dropdowns inside.
-* [Embed a PDF file](http://jsfiddle.net/Mottie/VM8XG/2973/) - Using Google Docs Reader & embedding.
-* [Toggle Slideshow externally](http://jsfiddle.net/Mottie/VM8XG/2987/).
-* [Save last page using localStorage](http://jsfiddle.net/VM8XG/3945/).
-* [jqzoom + AnythingSlider](http://jsfiddle.net/Mottie/bhFNm/2/) - You'll need to use this [modified version of jqzoom](https://github.com/Mottie/jqzoom) (see [issue #302](https://github.com/ProLoser/AnythingSlider/issues/302))
+* [Activate/Deactive](http://jsfiddle.net/Mottie/Cm479/4394/) (see [issue #85](https://github.com/ProLoser/AnythingSlider/issues/85)).
+* [Swipe Support](http://jsfiddle.net/Mottie/Cm479/4395/) - Swipe events using jQuery Mobile ([jQuery Mobile](http://jquerymobile.com/) required for swipe support).
+* [Swipe Support](http://jsfiddle.net/Mottie/VM8XG/7270/) (non-video) - Use the entire slider window, done without using jQuery Mobile.
+* [Swipe](http://jsfiddle.net/Mottie/VM8XG/7271/) (non-video) - This is the above demo modified to include the navigation arrows which appear when `navigationSize` is set.
+* [Swipe Support for Video](http://jsfiddle.net/Mottie/VM8XG/7272/) - This code adds a transparent overlay on the video to allow swipes. Sadly, you can only start the video using the controls at the bottom.
+* [Flickr Feed to AnythingSlider](http://jsfiddle.net/Mottie/Cm479/4396/) - Thanks to [Jamy & TheDoc](http://css-tricks.com/forums/discussion/12725/anythingslider-json-flickr-addition-ie-not-joining-the-party).
+* Lazy Image Loading - Images in cloned panels are allowed to load, but the other unseen images aren't loaded until the panel comes into view:
+  * [image tags](http://jsfiddle.net/Mottie/Cm479/4388/).
+  * [image tags & preload next image](http://jsfiddle.net/Mottie/Cm479/4389/).
+  * [background images](http://jsfiddle.net/Mottie/Cm479/4390/).
+* [Resizable Accordion](http://jsfiddle.net/Mottie/Cm479/4397/) - Resize AnythingSlider height to match accordion height.
+* [Resizable Dropdowns](http://jsfiddle.net/Mottie/VM8XG/7273/) - Resize AnythingSlider height with dropdowns inside.
+* [Embed a PDF file](http://jsfiddle.net/Mottie/VM8XG/7274/) - Using Google Docs Reader & embedding.
+* [Toggle Slideshow externally](http://jsfiddle.net/Mottie/VM8XG/7275/).
+* [Save last page using localStorage](http://jsfiddle.net/Mottie/VM8XG/7276/).
+* [jqzoom + AnythingSlider](http://jsfiddle.net/Mottie/bhFNm/7/) - You'll need to use this [modified version of jqzoom](https://github.com/Mottie/jqzoom) (see [issue #302](https://github.com/ProLoser/AnythingSlider/issues/302)).
 
 ##**Navigation**
-* [Update navigation tab on click](http://jsfiddle.net/Mottie/VM8XG/6262/) (not after the slide completes animation).
-* [Custom, External navigation controls](http://jsfiddle.net/Mottie/Cm479/8/)
-* [Moving navigation controls](http://jsfiddle.net/Mottie/Cm479/9/) using the "appendControlsTo" option
-* [Moving controls and arrows](http://jsfiddle.net/Mottie/Cm479/3810/)
-* [One set of arrows controlling multiple sliders](http://jsfiddle.net/Mottie/rWjrU/15/)
-* [Add Prev & Next buttons](http://jsfiddle.net/Mottie/Cm479/10/) with the navigation controls
-* [Fading Thumbnails & tooltips](http://jsfiddle.net/Mottie/Cm479/3404/) - see [issue #255](https://github.com/ProLoser/AnythingSlider/issues/255).
-* Greyscale thumbnails
-  * Using [css](http://jsfiddle.net/Mottie/Cm479/11/) only
-  * Using the "slideComplete" [callback](http://jsfiddle.net/Mottie/Cm479/12/) (see [issue #86](https://github.com/ProLoser/AnythingSlider/issues/86))
-* [Hiding the arrow buttons](http://jsfiddle.net/Mottie/Cm479/1507/) when on the first or last slide.
-* Custom Hash Tags, using [panel ID](http://jsfiddle.net/Mottie/rWjrU/673/) &amp; [header ID inside the panel](http://jsfiddle.net/Mottie/VM8XG/4488/) (prefix added to ID to prevent page jump on hash change).
-* [Navigate using jQuery UI Slider](http://jsfiddle.net/Mottie/VM8XG/574/).
-* [Navigate using links inside the slider](http://jsfiddle.net/Mottie/VM8XG/6018/) - external links still work.
-* [Navigate on hovering over external links](http://jsfiddle.net/Mottie/VM8XG/6020/) - using "mousemove" to trigger the change.
-* [Stop tabs from changing slides](http://jsfiddle.net/Mottie/VM8XG/3604/) - done by adding `tabindex="-1"` to non-visible focusable elements.
+* [Update navigation tab on click](http://jsfiddle.net/Mottie/VM8XG/7277/) (not after the slide completes animation).
+* [Custom, External navigation controls](http://jsfiddle.net/Mottie/Cm479/4398/).
+* [Moving navigation controls](http://jsfiddle.net/Mottie/Cm479/4399/) using the "appendControlsTo" option.
+* [Moving controls and arrows](http://jsfiddle.net/Mottie/Cm479/4400/).
+* [One set of arrows controlling multiple sliders](http://jsfiddle.net/Mottie/rWjrU/791/).
+* [Add Prev & Next buttons](http://jsfiddle.net/Mottie/Cm479/4401/) with the navigation controls.
+* [Fading Thumbnails & tooltips](http://jsfiddle.net/Mottie/Cm479/4402/) - see [issue #255](https://github.com/ProLoser/AnythingSlider/issues/255).
+* Greyscale thumbnails:
+  * Using [css](http://jsfiddle.net/Mottie/Cm479/4403/) only.
+  * Using the "slideComplete" [callback](http://jsfiddle.net/Mottie/Cm479/4404/) (see [issue #86](https://github.com/ProLoser/AnythingSlider/issues/86)).
+* [Hiding the arrow buttons](http://jsfiddle.net/Mottie/Cm479/4405/) when on the first or last slide.
+* Custom Hash Tags, using [panel ID](http://jsfiddle.net/Mottie/rWjrU/792/) &amp; [header ID inside the panel](http://jsfiddle.net/Mottie/VM8XG/7278/) (prefix added to ID to prevent page jump on hash change).
+* [Navigate using jQuery UI Slider](http://jsfiddle.net/Mottie/VM8XG/7279/).
+* [Navigate using links inside the slider](http://jsfiddle.net/Mottie/VM8XG/7280/) - external links still work.
+* [Navigate on hovering over external links](http://jsfiddle.net/Mottie/VM8XG/7281/) - using "mousemove" to trigger the change.
+* [Stop tabs from changing slides](http://jsfiddle.net/Mottie/VM8XG/7282/) - done by adding `tabindex="-1"` to non-visible focusable elements.
 
 #**Features**
 

@@ -1,5 +1,16 @@
 Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](https://github.com/ProLoser/AnythingSlider/wiki/Appearance-Options) , [Navigation](https://github.com/ProLoser/AnythingSlider/wiki/Navigation-options) , [Slideshow](https://github.com/ProLoser/AnythingSlider/wiki/Slideshow-Options) , [Callbacks](https://github.com/ProLoser/AnythingSlider/wiki/Callbacks-and-Events) , [[Video]], [[FX]] , [Interactivity](https://github.com/ProLoser/AnythingSlider/wiki/Interactivity-and-Miscellaneous-Options) ) | [[Themes]] | [Change](https://github.com/ProLoser/AnythingSlider/wiki/Change-log) | [[Credits]]
 
+# Version 1.8.2
+
+* Fixed `autoPlay` option. Fix for [issue #331](https://github.com/ProLoser/AnythingSlider/issues/331).
+* Removed IE conditional comments from demo files.
+
+# Version 1.8.1
+
+* Nested sliders will no longer bubble the slideComplete event. Fix for [issue #328](https://github.com/ProLoser/AnythingSlider/issues/328).
+* Added an additional comment or two to the css/less.
+* Removed an unused css class name definition.
+
 # Version 1.8
 
 * Current navigation tab now updates before the slider animation.
