@@ -29,7 +29,7 @@ Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](https://github.c
 * [Studio Elkasim](http://www.elkasim.net/)
 * [Threadless](http://www.threadless.com/select)
 * [Web Lounge](http://www.weblounge.be/) - Nice use of FX!
-* [LexisNexis Communities](http://www.lexisnexis.com/communities/)
+* [LexisNexis Communities](http://www.lexisnexis.com/communities/) - ie: [Bankruptcy Community](http://www.lexisnexis.com/community/bankruptcylaw/)
 
 ***
 Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](https://github.com/ProLoser/AnythingSlider/wiki/Appearance-Options) , [Navigation](https://github.com/ProLoser/AnythingSlider/wiki/Navigation-options) , [Slideshow](https://github.com/ProLoser/AnythingSlider/wiki/Slideshow-Options) , [Callbacks](https://github.com/ProLoser/AnythingSlider/wiki/Callbacks-and-Events) , [[Video]], [[FX]] , [Interactivity](https://github.com/ProLoser/AnythingSlider/wiki/Interactivity-and-Miscellaneous-Options) ) | [[Themes]] | [Change](https://github.com/ProLoser/AnythingSlider/wiki/Change-log) | [[Credits]]
