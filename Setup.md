@@ -101,7 +101,6 @@ $('#slider').anythingSlider({
 
 <!-- Anything Slider -->
 <link rel="stylesheet" href="css/anythingslider.css" type="text/css" media="screen" />
-<link rel="stylesheet" href="css/print.css" type="text/css" media="print" />
 <script type="text/javascript" src="js/jquery.anythingslider.js"></script>
 
 <!-- Add the stylesheet(s) you are going to use here. All stylesheets are included below, remove the ones you don't use. -->
