@@ -1,5 +1,19 @@
 Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](https://github.com/ProLoser/AnythingSlider/wiki/Appearance-Options) , [Navigation](https://github.com/ProLoser/AnythingSlider/wiki/Navigation-options) , [Slideshow](https://github.com/ProLoser/AnythingSlider/wiki/Slideshow-Options) , [Callbacks](https://github.com/ProLoser/AnythingSlider/wiki/Callbacks-and-Events) , [[Video]], [[Audio]], [[FX]] , [Interactivity](https://github.com/ProLoser/AnythingSlider/wiki/Interactivity-and-Miscellaneous-Options) ) | [[Themes]] | [Change](https://github.com/ProLoser/AnythingSlider/wiki/Change-log) | [[Credits]]
 
+# Version 1.8.5
+* Added a new option named `allowRapidChange`.
+  * When false, the default setting, the slider will ignore attempts to rapidly change the current slide, using the methods or keyboard arrow keys.
+  * If true, the plugin will allow the user to rapidly click on the navigation tabs or arrows to skip slides quickly. The animation will jump to the end, so it may not appear as smooth when this option is false.
+* When using fade mode, the links in the first panel will now work properly. Fixes [issue #346](https://github.com/ProLoser/AnythingSlider/issues/346).
+* When `showMultiple` and `changeBy` are more than one, and `infiniteSlides` is false, the slider will now properly show all of the slides. Fixes [issue #356](https://github.com/ProLoser/AnythingSlider/issues/356). Thanks to [NewMediaRoc](https://github.com/NewMediaRoc) for sharing the code!
+
+# Version 1.8.4
+* The anythingControls div will no longer be added to the markup when empty. Fixes [issue #342](https://github.com/ProLoser/AnythingSlider/issues/342).
+* Fixed error that occurs when buildArrows is false and stopAtEnd is true. Fix for [issue #343](https://github.com/ProLoser/AnythingSlider/issues/343). Thanks to [lhwparis](https://github.com/lhwparis) for the code!
+
+# Version 1.8.3
+* Fixed fade mode animation bug. It should now behave as the other modes in that rapid panel changes are ignored. Fixes [issue #340](https://github.com/ProLoser/AnythingSlider/issues/340) (and maybe issues #338 &amp; #339?).
+
 # Version 1.8.2
 
 * Fixed `autoPlay` option. Fix for [issue #331](https://github.com/ProLoser/AnythingSlider/issues/331).
