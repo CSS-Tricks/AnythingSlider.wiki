@@ -1,5 +1,11 @@
 Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](https://github.com/ProLoser/AnythingSlider/wiki/Appearance-Options) , [Navigation](https://github.com/ProLoser/AnythingSlider/wiki/Navigation-options) , [Slideshow](https://github.com/ProLoser/AnythingSlider/wiki/Slideshow-Options) , [Callbacks](https://github.com/ProLoser/AnythingSlider/wiki/Callbacks-and-Events) , [[Video]], [[Audio]], [[FX]] , [Interactivity](https://github.com/ProLoser/AnythingSlider/wiki/Interactivity-and-Miscellaneous-Options) ) | [[Themes]] | [Change](https://github.com/ProLoser/AnythingSlider/wiki/Change-log) | [[Credits]]
 
+Notes:
+* This documentation will try to show different methods to accomplish the same thing.
+  * The built-in shortcut methods allow calling the plugin directly: `$('#slider').anythingSlider(1); // go to page 1`
+  * The API object allows greater customization: `$('#slider').data('AnythingSlider').gotoPage(1, true); // go to page 1, but allow the slideshow to continue playing`
+  * The above two methods are intermingled in this documentation
+
 ## Updating the Slider (content added or removed)
 
 * Any options added inside the anythingSlider call will be ignored.
@@ -40,6 +46,23 @@ $("#slide-jump").click(function(){
   $('#slider2').anythingSlider(4, function(slider){
     alert('Now on page ' + slider.currentPage);
   });
+});
+```
+
+### *External link with callback using the API*
+
+** **NOTE**: For more details on how to use the `gotoPage` function, please see the [callbacks and events](https://github.com/ProLoser/AnythingSlider/wiki/Callbacks-and-Events#wiki-functions) page.
+
+```javascript
+$("#slide-jump").click(function(){
+  var slider = $('#slider2').data('AnythingSlider');
+  // gotoPage( page, autoplay, callback, time )
+  // page = 4, autoplay false means stop any slideshow
+  // callback alerts page, time is -1 to instantly switch
+  // pages without triggering any events
+  slider.gotoPage(4, false, function(slider){
+    alert('Now on page ' + slider.currentPage);
+  }, -1); // -1 time
 });
 ```
 
@@ -144,7 +167,7 @@ $('#slider').anythingSlider({
 
 ### *Callback Arguments*
 
-Examples are if you use "slider" in the callback function, e.g. function(slider){...}, or in the trigger function, e.g. function(e, slider){...} 
+Examples are if you use "slider" in the callback function, e.g. `function(slider){...}`, or in the trigger function, e.g. `function(e, slider){...}`
 
 * `slider.$items` - jQuery object of all pages, including cloned pages.
 * `slider.targetPage` - Target page number. Available for all slide events.
@@ -155,7 +178,9 @@ Examples are if you use "slider" in the callback function, e.g. function(slider)
 * `slider.pages` - Number of pages contained in the slider.
 * `slider.playing` - Is true if the slideshow is currently playing (is false when slideshow is paused, but true while youtube video is playing).
 * `slider.hovered` - Is true if the slider is currently being hovered.
-* `slider.options.{name}` - Access any of the options (e.g. slider.options.theme). Trying to set the options this way may break the slider.
+* `slider.options.{name}` - Access any of the options (e.g. slider.options.theme). Trying to set the options this way is possible, but may break the slider.
+
+** **NOTE**: For a more complete list of callback arguments, please refer to the [Callbacks and Events](https://github.com/ProLoser/AnythingSlider/wiki/Callbacks-and-Events#wiki-arguments) page.
 
 ## Formatting Navigation Text
 
