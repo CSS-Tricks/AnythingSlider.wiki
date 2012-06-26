@@ -73,7 +73,7 @@ This new AnythingSlider is an attempt at bringing together the functionality of 
   * Using [css](http://jsfiddle.net/Mottie/Cm479/4403/) only.
   * Using the "slideComplete" [callback](http://jsfiddle.net/Mottie/Cm479/4404/) (see [issue #86](https://github.com/ProLoser/AnythingSlider/issues/86)).
 * [Hiding the arrow buttons](http://jsfiddle.net/Mottie/Cm479/4405/) when on the first or last slide.
-* Custom Hash Tags, using [panel ID](http://jsfiddle.net/Mottie/rWjrU/792/) &amp; [header ID inside the panel](http://jsfiddle.net/Mottie/VM8XG/7278/) (prefix added to ID to prevent page jump on hash change).
+* Custom Hash Tags, using [panel ID](http://jsfiddle.net/rWjrU/828/) &amp; [header ID inside the panel](http://fiddle.jshell.net/VM8XG/7481/) (prefix added to ID to prevent page jump on hash change) - updated 6/26/12.
 * [Navigate using jQuery UI Slider](http://jsfiddle.net/Mottie/VM8XG/7279/).
 * [Navigate using links inside the slider](http://jsfiddle.net/Mottie/VM8XG/7280/) - external links still work.
 * [Navigate on hovering over external links](http://jsfiddle.net/Mottie/VM8XG/7281/) - using "mousemove" to trigger the change.
