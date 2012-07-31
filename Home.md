@@ -41,6 +41,7 @@ This new AnythingSlider is an attempt at bringing together the functionality of 
 * [One image span two slides](http://jsfiddle.net/Mottie/VM8XG/7267/).
 * [Centering a slider](http://jsfiddle.net/Mottie/VM8XG/7268/) (horizontally &amp; vertically; [css from here](http://css-tricks.com/14745-centering-in-the-unknown/)).
 * [Centering images inside the slider](http://jsfiddle.net/Mottie/VM8XG/7269/) (horizontally &amp; vertically; [css from here](http://css-tricks.com/14745-centering-in-the-unknown/)).
+* [Add a timer bar](http://jsfiddle.net/aTKzP/3161/) (see [issue #402](https://github.com/ProLoser/AnythingSlider/issues/402)).
 
 ##**Functionality**
 * [Activate/Deactive](http://jsfiddle.net/Mottie/Cm479/4394/) (see [issue #85](https://github.com/ProLoser/AnythingSlider/issues/85)).
