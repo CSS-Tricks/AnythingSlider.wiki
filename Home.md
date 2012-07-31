@@ -65,6 +65,7 @@ This new AnythingSlider is an attempt at bringing together the functionality of 
 * [Update navigation tab on click](http://jsfiddle.net/Mottie/VM8XG/7277/) (not after the slide completes animation).
 * [Custom, external navigation controls](http://jsfiddle.net/Mottie/Cm479/4398/).
 * [Custom, external navigation controls](http://jsfiddle.net/Mottie/Cm479/4488/) (with updating "cur" class).
+* [Custom, external navigation &amp; slideshow controls](http://jsfiddle.net/Mottie/Cm479/5106/).
 * [Moving navigation controls](http://jsfiddle.net/Mottie/Cm479/4399/) using the "appendControlsTo" option.
 * [Moving controls and arrows](http://jsfiddle.net/Mottie/Cm479/4400/).
 * [One set of arrows controlling multiple sliders](http://jsfiddle.net/Mottie/rWjrU/791/).
