@@ -214,7 +214,7 @@ $('#slider').anythingSlider({
 
 # **<a name="noext">Controlling HTML5 video without the video extension</a>**
 
-I set up a [demo here](http://jsfiddle.net/Mottie/Cm479/17/). Basically it uses the slide init and complete callbacks to pause or play the video. It will also pause the slideshow while the video is playing. Here is the code to add:
+I set up a [demo here](http://jsfiddle.net/Mottie/Cm479/5107/). Basically it uses the slide init and complete callbacks to pause or play the video. It will also pause the slideshow while the video is playing. Here is the code to add:
 
 ```javascript
 $('#slider').anythingSlider({
