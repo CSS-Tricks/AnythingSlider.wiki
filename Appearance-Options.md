@@ -4,13 +4,13 @@ Sections: <a href="#general">General</a> | <a href="#build">Build Components</a>
 
 # **<a name="general">General</a>**
 
-## theme (default)
+## <a name="theme">theme (default)</a>
 * Modify this option with the desired theme name. Use one of the included themes or make your own.
 * The theme name should not include any spaces and should match the class name used in the theme css file.
 * For example, to use the "theme-metallic.css" theme, change this option to "metallic".
 * If you examine a theme css file, you will see that every reference to an anythingSlider class includes the theme name (e.g. the "metallic" theme targets the anythingSlider wrapper like this: "div.anythingSlider-metallic"), which is why it is important that the theme name does not include spaces.
 
-## mode (horizontal)
+## <a name="mode">mode (horizontal)</a>
 * This option has three settings:
   * "horizontal" (or just "h") mode will make the slider behave normally, with a sliding transition moving left and right.
   * "vertical" (or just "v") mode will transition between slide panels vertically. This option replaces the vertical option.
@@ -23,7 +23,7 @@ Sections: <a href="#general">General</a> | <a href="#build">Build Components</a>
   * The [Second Demo](http://css-tricks.github.com/AnythingSlider/index.html) on the main demo page was updated to use the new cross-fade mode as an example.
   * This option was inspired by Jamy Golden's [PlusSlider](https://github.com/JamyGolden/PlusSlider).
 
-## expand (false)
+## <a name="expand">expand (false)</a>
 * When false:
   * AnythingSlider dimensions are determined by the css by default.
 * When true:
@@ -34,7 +34,7 @@ Sections: <a href="#general">General</a> | <a href="#build">Build Components</a>
   * There is a slight delay while resizing (500 millisecond) as the plugin resizes and repositions the panels. You'll just have to live with it :(
   * There is one bug in *Opera* where the height isn't set until the parent element is resized... I'll try to find it.
 
-## resizeContents (true)
+## <a name="resizecontents">resizeContents (true)</a>
 * When set to true:
   * Solitary images and/or objects in the panel will expand to fit the viewport.
   * This option sets the element's width and height to 100% so it will fully fit inside the slider panel.
@@ -67,7 +67,7 @@ Sections: <a href="#general">General</a> | <a href="#build">Build Components</a>
   * If you want each panel to vary in size, then you can set these sizes in the CSS. Look in the `page.css` file under "Set slider2 panel sizes". Also, each panel (li) will have a `panel` class by default, but to target specific panels, you will need to add these classes manually as it is in the slider#2 demo.
   * Images in the panel will not be resized, so if the panel dimensions do not match the image size, the image will be cropped.
 
-## showMultiple (false)
+## <a name="showmultiple">showMultiple (false)</a>
 * Set this value to a number greater than one and it will show that many slides at once, set it to false to only show one.
 * When set to a number, AnythingSlider will show that number of slides within the view port.
 * When showing multiple slides, the width of the slider MUST be included if you have slides of different width - well actually it is the width of one slide, so the plugin can figure out how big to make the view port. If all of your slides are the same width, then the script will divide the slider width by the number of slides to show. 
@@ -76,22 +76,22 @@ Sections: <a href="#general">General</a> | <a href="#build">Build Components</a>
 * Updated the playground with this option. Check it this [demo](http://jsfiddle.net/Mottie/ycUB6/96/) with two slides showing!
 * Thanks to [caseybecking](https://github.com/caseybecking) for the idea. And a ton more thanks to [Poebel](https://github.com/poebel) for sharing the code to do this.
 
-## easing ("swing")
+## <a name="easing">easing ("swing")</a>
 * This value determines how the panel is brought into view.
 * Any value other than "linear" or "swing" requires the jquery easing plugin to be loaded.
 
 # **<a name="build">Build Components</a>**
 
-## buildArrows (true)
+## <a name="buildarrows">buildArrows (true)</a>
 * When true, the script will add the forward and backward arrow buttons and functionality.
 * The positioning of these arrows is set in the css.
 
-## buildNavigation (true)
+## <a name="buildnavigation">buildNavigation (true)</a>
 * When true, the script will build a list of links that control each panel. Clicking on the link will change the slider to the appropriately named panel.
 * If false, no links are added.
 * While the script builds these navigation links, it checks the `navigationFormatter` for a function that will name each link. Please see the `navigationFormatter` section for code examples.
 
-## buildStartStop (true)
+## <a name="buildstartstop">buildStartStop (true)</a>
 * *New in Version 1.7*.
 * When true, the script will build the start-stop button used to control the slideshow. 
 * If false, no start-stop button is created and the slideshow functionality is disabled.
@@ -99,35 +99,35 @@ Sections: <a href="#general">General</a> | <a href="#build">Build Components</a>
 
 # **<a name="appending">Appending Components</a>**
 
-## appendForwardTo (null)
+## <a name="appendforwardto">appendForwardTo (null)</a>
 * *New in Version 1.7*.
 * If the script finds an HTML element in place of `null` (jQuery Object, selector or HTMLNode), it will attach the forward arrow link to that element.
 * HTML element examples: `$('#forward')` or `'#forward'`.
 * Please note that the default CSS will not apply to this external arrow, so you will have to add CSS as desired to style this panel.
 * The `toggleArrows` will still be applied to this link, so adjust the settings as desired.
 
-## appendBackTo (null)
+## <a name="appendbackto">appendBackTo (null)</a>
 * *New in Version 1.7*.
 * If the script finds an HTML element in place of `null` (jQuery Object, selector or HTMLNode), it will attach the forward arrow link to that element.
 * HTML element examples: `$('#back')` or `'#back'`.
 * Please note that the default CSS will not apply to this external arrow, so you will have to add CSS as desired to style this panel.
 * The `toggleArrows` will still be applied to this link, so adjust the settings as desired.
 
-## appendControlsTo (null)
+## <a name="appendcontrolsto">appendControlsTo (null)</a>
 * If the script finds an HTML element in place of `null` (jQuery Object, selector or HTMLNode), it will attach the slider controls to that element.
 * HTML element examples: `$('#controls')`, `'#controls'` or `'.sliderControl'`.
 * The slider control panel includes the navigation links and slideshow play/stop link.
 * Please note that the default CSS will not apply to this external control panel, so you will have to add CSS as desired to style this panel.
 * The `toggleControls` will still be applied to this external panel, so adjust the settings as desired.
 
-## appendNavigationTo (null)
+## <a name="appendnavigationto">appendNavigationTo (null)</a>
 * *New in Version 1.7*.
 * If the script finds an HTML element in place of `null` (jQuery Object, selector or HTMLNode), it will attach the navigation links to that element.
 * HTML element examples: `$('#nav')`, `'#nav'` or `'.nav'`.
 * Please note that the default CSS will not apply to this external control panel, so you will have to add CSS as desired to style this panel.
 * The `toggleControls` will not be applied to these links.
 
-## appendStartStopTo (null)
+## <a name="appendstartstopto">appendStartStopTo (null)</a>
 * *New in Version 1.7*.
 * If the script finds an HTML element in place of `null` (jQuery Object, selector or HTMLNode), it will attach the slideshow start-stop link to that element.
 * HTML element examples: `$('#play')`, `'#play'` or `'.play'`.
@@ -136,36 +136,36 @@ Sections: <a href="#general">General</a> | <a href="#build">Build Components</a>
 
 # **<a name="toggle">Toggle Controls</a>**
 
-## toggleArrows (false)
+## <a name="togglearrows">toggleArrows (false)</a>
 * When true, the navigation arrows will slide out from the center when hovering the mouse over the slider and hide when not hovering.
 * If false, the navigation arrows will not move. It's false by default because the metallic arrow theme looks odd when sliding out as it appears to wrap the slider.
 
-## toggleControls (false)
+## <a name="togglecontrols">toggleControls (false)</a>
 * If false, the control panel (navigation + play/stop button) will remain in place (location set in the CSS).
 * If true, the control panel will slide into view when the mouse has hovered over the slider, and hide when not hovered.
 * Also when true, the panel will also slide into view breifly then back out while the slideshow is playing to show which panel is currently being displayed.
 
 # **<a name="text">Control Text</a>**
 
-## startText ("Start")
+## <a name="starttext">startText ("Start")</a>
 * This option contains the play/stop link's text while it is stopped.
 * This text is only seen in the default theme. In the other available themes, this text is hidden using a negative text-indent.
 * The link text is replaced by the value of `stopText` when the slideshow is active.
 
-## stopText ("Stop")
+## <a name="stoptext">stopText ("Stop")</a>
 * This option contains the play/stop link's text while it is playing.
 * This text is only seen in the default theme. In the other available themes, this text is hidden using a negative text-indent.
 * The link text is replaced by the value of `startText` when the slideshow is stopped.
 
-## forwardText ("&amp;raquo;")
+## <a name="forwardtext">forwardText ("&amp;raquo;")</a>
 * Text added to the forward arrow button (&raquo;).
 * This text is not seen in any of the included themes as the text is shifted out of view using a negaitve text-indent and adding a background image of the arrow.
 
-## backText ("&amp;laquo;")
+## <a name="backtext">backText ("&amp;laquo;")</a>
 * Text added to the back arrow button (&laquo;).
 * This text is not seen in any of the included themes as the text is shifted out of view using a negaitve text-indent and adding a background image of the arrow.
 
-## tooltipClass ("tooltip")
+## <a name="tooltipclass">tooltipClass ("tooltip")</a>
 * Navigation links in the default theme have text within them. The `navigationFormatter` can be used to vary this text.
 * If you use any of the other available themes, this text becomes hidden using a negative text indent (`text-indent: -9999px`).
 * When the script finds a negative text indent (any number less than one), then the script adds the text to the link's title and adds this CSS class.
@@ -174,21 +174,21 @@ Sections: <a href="#general">General</a> | <a href="#build">Build Components</a>
 
 # **<a name="deprecated">Deprecated</a>**
 
-## width (null)
+## <a name="width">width (null)</a>
 * *Removed in Version 1.7 - Width set in the CSS*.
 * When set to `null`, AnythingSlider assumes you want to keep the width of the slider as set in the CSS ( e.g. in the anythingslider.css file you will see `div.anythingSlider { width: 700px }` ).
 * If any value is added to this option, it will override the default CSS width.
 * When adding a value to this option, use a number `700` or include pixels `700px`. The script is not set up to work with percentages.
 * Note the width-to-height ratio is kept around 16:9 (wide screen aspect ratio) for the demo's pictures, but you can use any ratio you desire.
 
-## height (null)
+## <a name="height">height (null)</a>
 * *Removed in Version 1.7 - Height set in the CSS*.
 * When set to `null`, AnythingSlider assumes you want to keep the height of the slider as set in the CSS ( e.g. in the anythingslider.css file you will see `div.anythingSlider { height: 390px }` ).
 * If any value is added to this option, it will override the default CSS height.
 * When adding a value to this option, use a number `390` or include pixels `390px`. The script is not set up to work with percentages.
 * Note the width-to-height ratio is kept around 16:9 (wide screen aspect ratio) for the demo's pictures, but you can use any ratio you desire.
 
-## vertical (false)
+## <a name="vertical">vertical (false)</a>
 * *Removed in Version 1.8*.
 * Setting this option to `true` will switch the slides from their usual horizontal scrolling, to vertical scrolling.
 * The up and down keyboard arrows are enabled when this option is true.

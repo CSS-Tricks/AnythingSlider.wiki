@@ -4,6 +4,7 @@ Sections: <a href="#options">Callback options</a> | <a href="#arguments">API Arg
 
 # **<a name="options">Callback options</a>**
 
+<a name="onbeforeinitialize"></a>
 ## onBeforeInitialize (null) | before_initialize
 * Called at the same time that the `before_initialize` event triggers which occurs when the plugin initializes.
 * The only changes that have occurred at this point are:
@@ -11,32 +12,40 @@ Sections: <a href="#options">Callback options</a> | <a href="#arguments">API Arg
   * The class `anythingBase` was added to the `ul`.
   * The `ul` was wrapped in two divs (`div.anythingSlider` and `div.anythingWindow`).
 
+<a name="oninitialized"></a>
 ## onInitialized (null) | initialized
 * Called at the same time that the `initialized` event triggers which occurs when the plugin has completed its initialization.
 * This event may occur after the slideshow has initialized (`onSlideInit`).
 
+<a name="onshowstart"></a>
 ## onShowStart (null) | slideshow_start
 * Called at the same time that the `slideshow_start` event triggers which occurs when a slideshow has started.
 
+<a name="onshowstop"></a>
 ## onShowStop (null) | slideshow_stop
 * Called at the same time that the `slideshow_stop` event triggers which occurs when the slideshow has stopped.
 
+<a name="onshowpause"></a>
 ## onShowPause (null) | slideshow_paused
 * Called at the same time that the `slideshow_paused` event triggers which occurs when the slideshow has paused due to mouseover.
 * This callback and event will still occur when the slideshow is paused while a youtube video is playing. The slideshow has paused but not due to mouseover.
 
+<a name="onshowunpause"></a>
 ## onShowUnpause (null) | slideshow_unpaused
 * Called at the same time that the `slideshow_unpaused` event triggers which occurs when the slideshow has resumed because the slider has stopped being hovered over.
 * Note: this event will not trigger properly (matching the pause event) if the user clicks on any of the controls (navigation or play/stop link).
 
+<a name="onslideinit"></a>
 ## onSlideInit (null) | slide_init
 * Called at the same time that the `slide_init` event triggers which occurs when the script has been called to change pages.
 * This is triggered before the controls animate (see Navigation `toggleControls`).
 * The callback arguments for `currentPage` may not be set properly for pages on either end of the slider. The `currentPage` value for the last page will point to a clone of the first page when scrolling forward and conversely, the `currentPage` value for the first page will point to the clone of the last page when scrolling backwards. If you need the target page, get it when the slide complete callback has triggered.
 
+<a name="onslidebegin"></a>
 ## onSlideBegin (null) | slide_begin
 * Called at the same time that the `slide_begin` event triggers which occurs immediately before slide animation.
 
+<a name="onslidecomplete"></a>
 ## onSlideComplete (null) | slide_complete
 * Called at the same time that the `slide_complete` event triggers which occurs after the slide animation has completed.
 
@@ -117,6 +126,7 @@ When using any of the above callback functions/triggered events. These callback 
 
 # **<a name="functions">API Functions</a>**
 
+<a name="updateslider"></a>
 ## updateSlider
 * Call this function to update the slider with new or removed content.
 * This internal function is called when you call the plugin with no parameters: `$('#slider').anythingSlider();`.
@@ -127,6 +137,7 @@ When using any of the above callback functions/triggered events. These callback 
     $('#slider').data('AnythingSlider').updateSlider();
     ```
 
+<a name="goforward"></a>
 ## goForward
 * Call this function to advance the slider one page.
 * This internal function is called when clicking on the forward arrow, which is switched when `playRtl` is `true`.
@@ -138,6 +149,7 @@ When using any of the above callback functions/triggered events. These callback 
     $('#slider').data('AnythingSlider').goForward(true); // allow a slideshow to continue playing
     ```
 
+<a name="goback"></a>
 ## goBack
 * Call this function to make the slider go back one page.
 * This internal function is called when clicking on the back arrow, which is switched when `playRtl` is `true`.
@@ -149,6 +161,7 @@ When using any of the above callback functions/triggered events. These callback 
     $('#slider').data('AnythingSlider').goBack(true); // allow a slideshow to continue playing
     ```
 
+<a name="gotopage"></a>
 ## gotoPage
 * Call this function to change the current slide to any page.
 * This internal function is called when clicking on the navigation tabs.
@@ -178,6 +191,7 @@ When using any of the above callback functions/triggered events. These callback 
     });
     ```
 
+<a name="startstop"></a>
 ## startStop
 * Call this function to start or stop the slideshow.
 * This internal function is called when clicking on the start/stop slideshow button.
@@ -191,6 +205,7 @@ When using any of the above callback functions/triggered events. These callback 
     $('#slider').data('AnythingSlider').startStop(true); // start a slideshow
     ```
 
+<a name="slidecontrols"></a>
 ## slideControls
 * Call this function to slide the navigation (only if the `toggleControls` option is `true`) and arrows (only if the `toggleArrows` option is `true`) in and out of view.
 * This internal function is called when hovering the slider or changing slides.
@@ -202,6 +217,7 @@ When using any of the above callback functions/triggered events. These callback 
     $('#slider').data('AnythingSlider').slideControls(true); // show controls/arrows (if options allow)
     ```
 
+<a name="makeactive"></a>
 ## makeActive
 * Call this function to make the selected slider active. All it does is adds the class `activeSlider` to the current slider.
 * Only the active slider will change slides when the user presses the keyboard arrow keys, if the `enableKeyboard` option is `true`.

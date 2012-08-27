@@ -4,23 +4,27 @@ Sections: <a href="#enable">Enable Functions</a> | <a href="#navigation">Navigat
 
 # **<a name="enable">Enable Functions</a>**
 
-## enableArrows (true)
+<a name="enablearrows"></a>
+## enableArrows (true)</a>
 * *New in Version 1.7*.
 * When true, the forward and back arrows will work as they should. Clicking on an arrow will change the slideshow position as set by the `changeBy` value.
 * When false, the arrow buttons will be visible, but not clickable. Adjust the CSS as desired to change the hover/active color of the link.
 * Added in case you are striving to be an evil genius and you like teasing the monkeys.
 
+<a name="enablenavigation"></a>
 ## enableNavigation (true)
 * When true, the navigation links will work as they should and clicking on an enabled navigaiton link will stop a running slideshow.
 * If false, the navigation links will be visible, but not clickable. Adjust the CSS as desired to change the hover/active color of the link.
 * This option was added to allow users to see the navigation links and see which panel the slider is currently on, but not allow the user to click and change the panel.
 
+<a name="enablestartstop"></a>
 ## enableStartStop (true)
 * *Renamed from `enablePlay` in Version 1.7*.
 * If true, the play/stop link will function normally. Clicking on it will toggle the slideshow on or off.
 * If false, the play/stop link will still be visible, but not clickable. Adjust the CSS as desired to change the link behaviour when disabled.
 * Added in case you want to have a slider set up to auto play it's contents but disallow user interaction.
 
+<a name="enablekeyboard"></a>
 ## enableKeyboard (true)
 * When this option is true, the active slider (highlighted in color) will change panels when using left and right arrow keys.
 * When false, the keyboard is ignored for this slider - this does not apply to all AnythingSliders on a page, only the one with which you set this option.

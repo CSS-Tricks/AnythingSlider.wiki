@@ -1,9 +1,12 @@
 Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](https://github.com/CSS-Tricks/AnythingSlider/wiki/Appearance-Options) , [Navigation](https://github.com/CSS-Tricks/AnythingSlider/wiki/Navigation-options) , [Slideshow](https://github.com/CSS-Tricks/AnythingSlider/wiki/Slideshow-Options) , [Callbacks](https://github.com/CSS-Tricks/AnythingSlider/wiki/Callbacks-and-Events) , [[Video]], [[Audio]], [[FX]] , [Interactivity](https://github.com/CSS-Tricks/AnythingSlider/wiki/Interactivity-and-Miscellaneous-Options) ) | [[Themes]] | [Change](https://github.com/CSS-Tricks/AnythingSlider/wiki/Change-log) | [[Credits]]
 
+Sections: <a href="#layout">Layout</a> | <a href="#classes">Classes</a>
+
 * AnythingSlider comes with six included themes, but it should be relatively easy to modify a theme or create your own.
 * You can find [additional themes here](http://css-tricks.github.com/AnythingSlider-Themes/).
 * This page will cover the elements and classes that are added to every AnythingSlider
 
+<a name="layout"></a>
 #Layout
 Starting this with basic markup (note that the UL & LI's can be replaced by any HTML tags, e.g. div, aside, etc.):
 
@@ -176,6 +179,7 @@ This is the AnythingSlider markup after the plugin has initialized (comments add
 </div> <!-- end anythingSlider -->
 ```
 
+<a name="classes"></a>
 # AnythingSlider classes
 
 ## as-oldie
