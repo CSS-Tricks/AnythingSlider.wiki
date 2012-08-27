@@ -1,4 +1,4 @@
-Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](https://github.com/ProLoser/AnythingSlider/wiki/Appearance-Options) , [Navigation](https://github.com/ProLoser/AnythingSlider/wiki/Navigation-options) , [Slideshow](https://github.com/ProLoser/AnythingSlider/wiki/Slideshow-Options) , [Callbacks](https://github.com/ProLoser/AnythingSlider/wiki/Callbacks-and-Events) , [[Video]], [[Audio]], [[FX]] , [Interactivity](https://github.com/ProLoser/AnythingSlider/wiki/Interactivity-and-Miscellaneous-Options) ) | [[Themes]] | [Change](https://github.com/ProLoser/AnythingSlider/wiki/Change-log) | [[Credits]]
+Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](https://github.com/CSS-Tricks/AnythingSlider/wiki/Appearance-Options) , [Navigation](https://github.com/CSS-Tricks/AnythingSlider/wiki/Navigation-options) , [Slideshow](https://github.com/CSS-Tricks/AnythingSlider/wiki/Slideshow-Options) , [Callbacks](https://github.com/CSS-Tricks/AnythingSlider/wiki/Callbacks-and-Events) , [[Video]], [[Audio]], [[FX]] , [Interactivity](https://github.com/CSS-Tricks/AnythingSlider/wiki/Interactivity-and-Miscellaneous-Options) ) | [[Themes]] | [Change](https://github.com/CSS-Tricks/AnythingSlider/wiki/Change-log) | [[Credits]]
 
 #**AnythingSlider jQuery Plugin**
 
@@ -11,78 +11,78 @@ This new AnythingSlider is an attempt at bringing together the functionality of 
 #**Blog postings**:
 * [Original AnythingSlider](http://css-tricks.com/anythingslider-jquery-plugin/)
 * [AnythingSlider v1.4](http://css-tricks.com/anythingslider-1-4/)
+* [AnythingSlider v1.8+](http://css-tricks.com/examples/AnythingSlider/)
 
 #**CMS Plugins for AnythingSlider**:
 * [Movable Type](http://plugins.movabletype.org/anythingslider/)
 * WordPress: [Free](http://wordpress.org/extend/plugins/anythingslider-for-wordpress/) & [Licensed](http://codecanyon.net/item/wordpress-anything-slider-banner-manager/229507)
-* [Joomla Module](http://www.dnote.nl/index.php?option=com_content&view=article&id=40&Itemid=33) (Last updated 6/2010; for AnythingSlider v1.2.1)
+* [Joomla 2.5 Mod](https://github.com/CSS-Tricks/mod_anythingslider) (original [Joomla Module](http://www.dnote.nl/index.php?option=com_content&view=article&id=40&Itemid=33), Last updated 6/2010; for AnythingSlider v1.2.1)
 
 #**Demos**
 
 ##**Main Demos**
 
-* [Main](http://proloser.github.com/AnythingSlider/).
-* [Simple](http://proloser.github.com/AnythingSlider/simple.html) (basic setup).
-* [Expanding](http://proloser.github.com/AnythingSlider/expand.html) (shows how the slider will expand).
-* [Video extension](http://proloser.github.com/AnythingSlider/video.html).
-* [FX extension](http://proloser.github.com/AnythingSlider/demos.html) (Special FX).
+* [Main](http://css-tricks.github.com/AnythingSlider/).
+* [Simple](http://css-tricks.github.com/AnythingSlider/simple.html) (basic setup).
+* [Expanding](http://css-tricks.github.com/AnythingSlider/expand.html) (shows how the slider will expand).
+* [Video extension](http://css-tricks.github.com/AnythingSlider/video.html).
+* [FX extension](http://css-tricks.github.com/AnythingSlider/demos.html) (Special FX).
 
 ##**Appearance**
-* [External Captions](http://jsfiddle.net/Mottie/Cm479/4391/).
-* [Popup Captions](http://jsfiddle.net/Mottie/cfT5u/93/).
+* [External Captions](http://jsfiddle.net/Mottie/ycUB6/34/).
+* [Popup Captions](http://jsfiddle.net/Mottie/ycUB6/35/).
+
 * Fade Transition:
-  * [true cross-fade](http://jsfiddle.net/Mottie/aTKzP/116/) (version 1.8+).
-  * [with FX extension](http://jsfiddle.net/Mottie/Cm479/4392/) (see the [post](http://css-tricks.com/forums/discussion/5071/anything-slider-help-change-animation-to-fade/) asking about it) - formatting change in v1.7.11.
-  * [without FX extension](http://jsfiddle.net/Mottie/aRyZ5/202/) (thanks [samf3](https://github.com/samf3)!).
-  * [without FX and using fadeTo](http://jsfiddle.net/Mottie/aRyZ5/203/) (thanks [hubsmile](https://github.com/hubsmile)!). See [this issue](https://github.com/ProLoser/AnythingSlider/issues/251) for more details on how/why to use it.
-* [Multiple slides](http://jsfiddle.net/Mottie/Cm479/4393/).
-* [Expanding](http://jsfiddle.net/Mottie/Cm479/1431/) width &amp; height.
-* [Vertical Scrolling](http://jsfiddle.net/Mottie/VM8XG/7266/).
-* [One image span two slides](http://jsfiddle.net/Mottie/VM8XG/7267/).
-* [Centering a slider](http://jsfiddle.net/Mottie/VM8XG/7268/) (horizontally &amp; vertically; [css from here](http://css-tricks.com/14745-centering-in-the-unknown/)).
-* [Centering images inside the slider](http://jsfiddle.net/Mottie/VM8XG/7269/) (horizontally &amp; vertically; [css from here](http://css-tricks.com/14745-centering-in-the-unknown/)).
-* [Add a timer bar](http://jsfiddle.net/aTKzP/3161/) (see [issue #402](https://github.com/ProLoser/AnythingSlider/issues/402)).
+  * [true cross-fade](http://jsfiddle.net/Mottie/ycUB6/36/) (version 1.8+).
+  * [with FX extension](http://jsfiddle.net/Mottie/ycUB6/37/) (see the [post](http://css-tricks.com/forums/discussion/5071/anything-slider-help-change-animation-to-fade/) asking about it) - formatting change in v1.7.11.
+  * [without FX extension](http://jsfiddle.net/Mottie/ycUB6/38/) (thanks [samf3](https://github.com/samf3)!).
+  * [without FX and using fadeTo](http://jsfiddle.net/Mottie/ycUB6/39/) (thanks [hubsmile](https://github.com/hubsmile)!). See [this issue](https://github.com/CSS-Tricks/AnythingSlider/issues/251) for more details on how/why to use it.
+* [Multiple slides](http://jsfiddle.net/Mottie/ycUB6/40/).
+* [Expanding](http://jsfiddle.net/Mottie/ycUB6/41/) width &amp; height.
+* [Vertical Scrolling](http://jsfiddle.net/Mottie/ycUB6/42/).
+* [One image span two slides](http://jsfiddle.net/Mottie/ycUB6/43/).
+* [Centering a slider](http://jsfiddle.net/Mottie/ycUB6/44/) (horizontally &amp; vertically; [css from here](http://css-tricks.com/14745-centering-in-the-unknown/)).
+* [Centering images inside the slider](http://jsfiddle.net/Mottie/ycUB6/45/) (horizontally &amp; vertically; [css from here](http://css-tricks.com/14745-centering-in-the-unknown/)).
+* [Add a timer bar](http://jsfiddle.net/Mottie/ycUB6/46/) (see [issue #402](https://github.com/CSS-Tricks/AnythingSlider/issues/402)).
 
 ##**Functionality**
-* [Activate/Deactive](http://jsfiddle.net/Mottie/Cm479/4394/) (see [issue #85](https://github.com/ProLoser/AnythingSlider/issues/85)).
-* [Swipe Support](http://jsfiddle.net/Mottie/Cm479/4395/) - Swipe events using jQuery Mobile ([jQuery Mobile](http://jquerymobile.com/) required for swipe support).
-* [Swipe Support](http://jsfiddle.net/Mottie/VM8XG/7270/) (non-video) - Use the entire slider window, done without using jQuery Mobile.
-* [Swipe](http://jsfiddle.net/Mottie/VM8XG/7271/) (non-video) - This is the above demo modified to include the navigation arrows which appear when `navigationSize` is set.
-* [Swipe Support for Video](http://jsfiddle.net/Mottie/VM8XG/7272/) - This code adds a transparent overlay on the video to allow swipes. Sadly, you can only start the video using the controls at the bottom.
-* [Flickr Feed to AnythingSlider](http://jsfiddle.net/Mottie/Cm479/4396/) - Thanks to [Jamy & TheDoc](http://css-tricks.com/forums/discussion/12725/anythingslider-json-flickr-addition-ie-not-joining-the-party).
+* [Activate/Deactive](http://jsfiddle.net/Mottie/ycUB6/47/) (see [issue #85](https://github.com/CSS-Tricks/AnythingSlider/issues/85)).
+* [Swipe Support](http://jsfiddle.net/Mottie/ycUB6/48/) - Swipe events using jQuery Mobile ([jQuery Mobile](http://jquerymobile.com/) required for swipe support).
+* [Swipe Support](http://jsfiddle.net/Mottie/ycUB6/49/) (non-video) - Use the entire slider window, done without using jQuery Mobile.
+* [Swipe](http://jsfiddle.net/Mottie/ycUB6/51/) (non-video) - This is the above demo modified to include the navigation arrows which appear when `navigationSize` is set.
+* [Swipe Support for Video](http://jsfiddle.net/Mottie/ycUB6/64/) - This code adds a transparent overlay on the video to allow swipes. Sadly, you can only start the video using the controls at the bottom.
+* [Flickr Feed to AnythingSlider](http://jsfiddle.net/Mottie/ycUB6/65/) - Thanks to [Jamy & TheDoc](http://css-tricks.com/forums/discussion/12725/anythingslider-json-flickr-addition-ie-not-joining-the-party).
 * Lazy Image Loading - Images in cloned panels are allowed to load, but the other unseen images aren't loaded until the panel comes into view:
-  * [image tags](http://jsfiddle.net/Mottie/Cm479/4388/).
-  * [image tags & preload next image](http://jsfiddle.net/Mottie/Cm479/4389/).
-  * [background images](http://jsfiddle.net/Mottie/Cm479/4390/).
-* [Resizable Accordion](http://jsfiddle.net/Mottie/Cm479/4397/) - Resize AnythingSlider height to match accordion height.
-* [Resizable Dropdowns](http://jsfiddle.net/Mottie/VM8XG/7273/) - Resize AnythingSlider height with dropdowns inside.
-* [Embed a PDF file](http://jsfiddle.net/Mottie/VM8XG/7274/) - Using Google Docs Reader & embedding.
-* [Toggle Slideshow externally](http://jsfiddle.net/Mottie/VM8XG/7275/).
-* [Save last page using localStorage](http://jsfiddle.net/Mottie/VM8XG/7276/).
-* [jqzoom + AnythingSlider](http://jsfiddle.net/Mottie/bhFNm/7/) - You'll need to use this [modified version of jqzoom](https://github.com/Mottie/jqzoom) (see [issue #302](https://github.com/ProLoser/AnythingSlider/issues/302)).
+  * [image tags](http://jsfiddle.net/Mottie/ycUB6/66/).
+  * [image tags & preload next image](http://jsfiddle.net/Mottie/ycUB6/67/).
+  * [background images](http://jsfiddle.net/Mottie/ycUB6/68/).
+* [Resizable Accordion](http://jsfiddle.net/Mottie/ycUB6/69/) - Resize AnythingSlider height to match accordion height.
+* [Resizable Dropdowns](http://jsfiddle.net/Mottie/ycUB6/70/) - Resize AnythingSlider height with dropdowns inside.
+* [Embed a PDF file](http://jsfiddle.net/Mottie/ycUB6/71/) - Using Google Docs Reader & embedding.
+* [Toggle Slideshow externally](http://jsfiddle.net/Mottie/ycUB6/72/).
+* [Save last page using localStorage](http://jsfiddle.net/Mottie/ycUB6/73/).
+* [jqzoom + AnythingSlider](http://jsfiddle.net/Mottie/ycUB6/74/) - You'll need to use this [modified version of jqzoom](https://github.com/Mottie/jqzoom) (see [issue #302](https://github.com/CSS-Tricks/AnythingSlider/issues/302)).
 
 ##**Navigation**
-* [Update navigation tab on click](http://jsfiddle.net/Mottie/VM8XG/7277/) (not after the slide completes animation).
-* [Custom, external navigation controls](http://jsfiddle.net/Mottie/Cm479/4398/).
-* [Custom, external navigation controls](http://jsfiddle.net/Mottie/Cm479/4488/) (with updating "cur" class).
-* [Custom, external navigation &amp; slideshow controls](http://jsfiddle.net/Mottie/Cm479/5106/).
-* [Moving navigation controls](http://jsfiddle.net/Mottie/Cm479/4399/) using the "appendControlsTo" option.
-* [Moving controls and arrows](http://jsfiddle.net/Mottie/Cm479/4400/).
-* [One set of arrows controlling multiple sliders](http://jsfiddle.net/Mottie/rWjrU/791/).
-* [Add Prev & Next buttons](http://jsfiddle.net/Mottie/Cm479/4401/) with the navigation controls.
-* [Fading Thumbnails & tooltips](http://jsfiddle.net/Mottie/Cm479/4402/) - see [issue #255](https://github.com/ProLoser/AnythingSlider/issues/255).
+* [Custom, external navigation controls](http://jsfiddle.net/Mottie/ycUB6/75/).
+* [Custom, external navigation controls](http://jsfiddle.net/Mottie/ycUB6/76/) (with updating "cur" class).
+* [Custom, external navigation &amp; slideshow controls](http://jsfiddle.net/Mottie/ycUB6/77/).
+* [Moving navigation controls](http://jsfiddle.net/Mottie/ycUB6/78/) using the "appendControlsTo" option.
+* [Moving controls and arrows](http://jsfiddle.net/Mottie/ycUB6/79/).
+* [One set of arrows controlling multiple sliders](http://jsfiddle.net/Mottie/ycUB6/80/).
+* [Add Prev & Next buttons](http://jsfiddle.net/Mottie/ycUB6/81/) with the navigation controls.
+* [Fading Thumbnails & tooltips](http://jsfiddle.net/Mottie/ycUB6/82/)- see [issue #255](https://github.com/CSS-Tricks/AnythingSlider/issues/255).
 * Greyscale thumbnails:
-  * Using [css](http://jsfiddle.net/Mottie/Cm479/4403/) only.
-  * Using the "slideComplete" [callback](http://jsfiddle.net/Mottie/Cm479/4404/) (see [issue #86](https://github.com/ProLoser/AnythingSlider/issues/86)).
-* [Hiding the arrow buttons](http://jsfiddle.net/Mottie/Cm479/4405/) when on the first or last slide.
-* Custom Hash Tags, using [panel ID](http://jsfiddle.net/rWjrU/828/) &amp; [header ID inside the panel](http://fiddle.jshell.net/VM8XG/7481/) (prefix added to ID to prevent page jump on hash change) - updated 6/26/12.
-* [Navigate using jQuery UI Slider](http://jsfiddle.net/Mottie/VM8XG/7279/).
-* [Navigate using links inside the slider](http://jsfiddle.net/Mottie/VM8XG/7280/) - external links still work.
-* [Navigate on hovering over external links](http://jsfiddle.net/Mottie/VM8XG/7281/) - using "mousemove" to trigger the change.
-* [Stop tabs from changing slides](http://jsfiddle.net/Mottie/VM8XG/7282/) - done by adding `tabindex="-1"` to non-visible focusable elements.
+  * Using [css](http://jsfiddle.net/Mottie/ycUB6/83/) only.
+  * Using the "slideComplete" [callback](http://jsfiddle.net/Mottie/ycUB6/84/) (see [issue #86](https://github.com/CSS-Tricks/AnythingSlider/issues/86)).
+* [Hiding the arrow buttons](http://jsfiddle.net/Mottie/ycUB6/85/) when on the first or last slide.
+* Custom Hash Tags, using [panel ID](http://jsfiddle.net/Mottie/ycUB6/86/) &amp; [header ID inside the panel](http://jsfiddle.net/Mottie/ycUB6/87/) (prefix added to ID to prevent page jump on hash change) - updated 6/26/12.
+* [Navigate using jQuery UI Slider](http://jsfiddle.net/Mottie/ycUB6/88/).
+* [Navigate using links inside the slider](http://jsfiddle.net/Mottie/ycUB6/90/) - external links still work.
+* [Navigate on hovering over external links](http://jsfiddle.net/Mottie/ycUB6/91/) - using "mousemove" to trigger the change.
+* [Stop tabs from changing slides](http://jsfiddle.net/Mottie/ycUB6/92/) - done by adding `tabindex="-1"` to non-visible focusable elements.
 
 #**Features**
-
 * Panels are HTML Content (can be anything).
 * Change content by scrolling horizontally or vertically, or by cross-fading between slides. New in version 1.8!
 * Multiple AnythingSliders allowable per-page.
@@ -96,23 +96,25 @@ This new AnythingSlider is an attempt at bringing together the functionality of 
 * Use keyboard navigation or tabs that are built and added dynamically (any number of panels).
 * Link to specific slides or go forward or back one slide from static text links - go to <a href="#" id="slide-jump">Slide 4</a> (Quote #2) in second example.
 * Each panel has a hashtag (can link directly to specific panels) or use the ID of an element inside the panel.
-* Optional custom function for [formatting navigation text](https://github.com/ProLoser/AnythingSlider/wiki/Navigation-Options).
+* Optional custom function for [formatting navigation text](https://github.com/CSS-Tricks/AnythingSlider/wiki/Navigation-Options).
 * Auto-playing slideshow (optional feature, can start playing or stopped).
 * Pauses slideshow on hover (optional).
 * Optionally play the slideshow once through, stopping on the last page.
 * Extend the script by binding to custom events.
-* Optional FX extension to add animation to panels elements as they scroll into and out of view. See the [demo page](http://proloser.github.com/AnythingSlider/demos.html).
+* Optional FX extension to add animation to panels elements as they scroll into and out of view. See the [demo page](http://css-tricks.github.com/AnythingSlider/demos.html).
 * Optional Video extension allows video to pauses playing when not in view and resumes when in view (if files are hosted on the web). This currently works for YouTube, Vimeo and HTML5 video; added in version 1.6.
 * Works with jQuery 1.4.2+.
 
 #**Known Problems**
 
-* Adding flash or video into the first or last slide will cause an error in IE8. 
+* Adding flash or video into the first or last slide will cause an error in IE8.
  * This problem is due to a problem with jQuery versions 1.5 to 1.6.2 - [bug report](http://bugs.jquery.com/ticket/9587)
  * To get around this problem you have a few options:
      * Don't have an `<object>` in the first or last slide. If using YouTube or Vimeo, switch to the new iframe format.
      * Use jQuery version 1.6.3+ - the error doesn't occur.
      * Set your `infiniteSlides` option to `false` - no slides are cloned.
+     * Use `mode:'fade'` - no cloned slides.
 
 ***
-Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](https://github.com/ProLoser/AnythingSlider/wiki/Appearance-Options) , [Navigation](https://github.com/ProLoser/AnythingSlider/wiki/Navigation-options) , [Slideshow](https://github.com/ProLoser/AnythingSlider/wiki/Slideshow-Options) , [Callbacks](https://github.com/ProLoser/AnythingSlider/wiki/Callbacks-and-Events) , [[Video]], [[Audio]], [[FX]] , [Interactivity](https://github.com/ProLoser/AnythingSlider/wiki/Interactivity-and-Miscellaneous-Options) ) | [[Themes]] | [Change](https://github.com/ProLoser/AnythingSlider/wiki/Change-log) | [[Credits]]
+=======
+Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](https://github.com/CSS-Tricks/AnythingSlider/wiki/Appearance-Options) , [Navigation](https://github.com/CSS-Tricks/AnythingSlider/wiki/Navigation-options) , [Slideshow](https://github.com/CSS-Tricks/AnythingSlider/wiki/Slideshow-Options) , [Callbacks](https://github.com/CSS-Tricks/AnythingSlider/wiki/Callbacks-and-Events) , [[Video]], [[Audio]], [[FX]] , [Interactivity](https://github.com/CSS-Tricks/AnythingSlider/wiki/Interactivity-and-Miscellaneous-Options) ) | [[Themes]] | [Change](https://github.com/CSS-Tricks/AnythingSlider/wiki/Change-log) | [[Credits]]

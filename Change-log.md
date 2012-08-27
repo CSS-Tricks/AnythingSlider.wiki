@@ -1,27 +1,42 @@
-Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](https://github.com/ProLoser/AnythingSlider/wiki/Appearance-Options) , [Navigation](https://github.com/ProLoser/AnythingSlider/wiki/Navigation-options) , [Slideshow](https://github.com/ProLoser/AnythingSlider/wiki/Slideshow-Options) , [Callbacks](https://github.com/ProLoser/AnythingSlider/wiki/Callbacks-and-Events) , [[Video]], [[Audio]], [[FX]] , [Interactivity](https://github.com/ProLoser/AnythingSlider/wiki/Interactivity-and-Miscellaneous-Options) ) | [[Themes]] | [Change](https://github.com/ProLoser/AnythingSlider/wiki/Change-log) | [[Credits]]
+Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](https://github.com/CSS-Tricks/AnythingSlider/wiki/Appearance-Options) , [Navigation](https://github.com/CSS-Tricks/AnythingSlider/wiki/Navigation-options) , [Slideshow](https://github.com/CSS-Tricks/AnythingSlider/wiki/Slideshow-Options) , [Callbacks](https://github.com/CSS-Tricks/AnythingSlider/wiki/Callbacks-and-Events) , [[Video]], [[Audio]], [[FX]] , [Interactivity](https://github.com/CSS-Tricks/AnythingSlider/wiki/Interactivity-and-Miscellaneous-Options) ) | [[Themes]] | [Change](https://github.com/CSS-Tricks/AnythingSlider/wiki/Change-log) | [[Credits]]
+
+# Moved Repo!
+* The AnythingSlider repo was "moved" from ProLoser/AnythingSlider to CSS-Tricks/AnythingSlider.
+* Due to an issue, the repository was removed and all issues and links were lost, sorry for the inconvenience.
+* The Wiki documents have been replaced, but as all of the jsFiddle demos were targetting the files from the previous location, they are most likely all broken. I will slowly update these demos and links as time permits.
+
+# Version 1.8.6
+* Animation time can now be set to zero when using the API method.
+* Fixed IE9 flashing in fade mode. Fix for [issue #377](https://github.com/CSS-Tricks/AnythingSlider/issues/377).
+* Modified fade mode to use the `resumeOnVisible` option:
+  * If the option is true, non-current panels will have an opacity of zero and be hidden by having a lower z-index.
+  * If `resumeOnVisible` is `false` all non-current panels will be hidden. But because they are hidden (display:none), all videos will restart when they become visible again and there is no way to control it.
+  * Hopefully setting the option to false will fix the issues that mobile devices are having with video.
+* Fade mode no longer uses css to set the opacity. Hopefully this will fix [issue #379](https://github.com/CSS-Tricks/AnythingSlider/issues/379).
+* Updated the wiki documentation to include API functions.
 
 # Version 1.8.5
 * Added a new option named `allowRapidChange`.
   * When false, the default setting, the slider will ignore attempts to rapidly change the current slide, using the methods or keyboard arrow keys.
   * If true, the plugin will allow the user to rapidly click on the navigation tabs or arrows to skip slides quickly. The animation will jump to the end, so it may not appear as smooth when this option is false.
-* When using fade mode, the links in the first panel will now work properly. Fixes [issue #346](https://github.com/ProLoser/AnythingSlider/issues/346).
-* When `showMultiple` and `changeBy` are more than one, and `infiniteSlides` is false, the slider will now properly show all of the slides. Fixes [issue #356](https://github.com/ProLoser/AnythingSlider/issues/356). Thanks to [NewMediaRoc](https://github.com/NewMediaRoc) for sharing the code!
+* When using fade mode, the links in the first panel will now work properly. Fixes [issue #346](https://github.com/CSS-Tricks/AnythingSlider/issues/346).
+* When `showMultiple` and `changeBy` are more than one, and `infiniteSlides` is false, the slider will now properly show all of the slides. Fixes [issue #356](https://github.com/CSS-Tricks/AnythingSlider/issues/356). Thanks to [NewMediaRoc](https://github.com/NewMediaRoc) for sharing the code!
 
 # Version 1.8.4
-* The anythingControls div will no longer be added to the markup when empty. Fixes [issue #342](https://github.com/ProLoser/AnythingSlider/issues/342).
-* Fixed error that occurs when buildArrows is false and stopAtEnd is true. Fix for [issue #343](https://github.com/ProLoser/AnythingSlider/issues/343). Thanks to [lhwparis](https://github.com/lhwparis) for the code!
+* The anythingControls div will no longer be added to the markup when empty. Fixes [issue #342](https://github.com/CSS-Tricks/AnythingSlider/issues/342).
+* Fixed error that occurs when buildArrows is false and stopAtEnd is true. Fix for [issue #343](https://github.com/CSS-Tricks/AnythingSlider/issues/343). Thanks to [lhwparis](https://github.com/lhwparis) for the code!
 
 # Version 1.8.3
-* Fixed fade mode animation bug. It should now behave as the other modes in that rapid panel changes are ignored. Fixes [issue #340](https://github.com/ProLoser/AnythingSlider/issues/340) (and maybe issues #338 &amp; #339?).
+* Fixed fade mode animation bug. It should now behave as the other modes in that rapid panel changes are ignored. Fixes [issue #340](https://github.com/CSS-Tricks/AnythingSlider/issues/340) (and maybe issues #338 &amp; #339?).
 
 # Version 1.8.2
 
-* Fixed `autoPlay` option. Fix for [issue #331](https://github.com/ProLoser/AnythingSlider/issues/331).
+* Fixed `autoPlay` option. Fix for [issue #331](https://github.com/CSS-Tricks/AnythingSlider/issues/331).
 * Removed IE conditional comments from demo files.
 
 # Version 1.8.1
 
-* Nested sliders will no longer bubble the slideComplete event. Fix for [issue #328](https://github.com/ProLoser/AnythingSlider/issues/328).
+* Nested sliders will no longer bubble the slideComplete event. Fix for [issue #328](https://github.com/CSS-Tricks/AnythingSlider/issues/328).
 * Added an additional comment or two to the css/less.
 * Removed an unused css class name definition.
 
@@ -33,22 +48,22 @@ Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](https://github.c
   * When set to "horizontal" (or just "h") the slider will behave as normally, sliding left and right.
   * When set to "vertical" (or just "v") the slider will slide panels vertically. This option replaces the `vertical` option.
   * With this option set to "fade" (or just "f"), the slider will cross-fade from the current image to the next. When the slider is in "fade" mode, it will override the `infiniteSlides` and `showMultiple` options.
-  * Updated the second [main demo](http://proloser.github.com/AnythingSlider/index.html) to use the new cross-fade mode.
+  * Updated the second [main demo](http://css-tricks.github.com/AnythingSlider/index.html) to use the new cross-fade mode.
   * This option was inspired by Jamy Golden's [PlusSlider](https://github.com/JamyGolden/PlusSlider).
 * Added `anythingSlider-hovered` class which is applied to the outer wrapper when the slider is being hovered over - in case you want to apply some css3 animations.
 * Modified the css:
-  * Css styling has been split up for default and active navigation tabs to allow better understanding of how it is set up. Fix for [issue #308](https://github.com/ProLoser/AnythingSlider/issues/308).
+  * Css styling has been split up for default and active navigation tabs to allow better understanding of how it is set up. Fix for [issue #308](https://github.com/CSS-Tricks/AnythingSlider/issues/308).
   * Each css file is now completely independent, i.e. there is no need to load `anythingslider.css` when using an additional theme file.
   * Added an internal method that adds a class name of `as-oldie` to the document body if the browser is IE8 or older - this method uses injected conditional comments.
   * Removed the `anythingslider-ie.css` and moved the necessary css into each theme file, prefixed with `.as-oldie`.
   * Added LESS files of each theme in a subfolder in the css folder. I'm still learning LESS, so it may not be optimal, so any suggestions would be appreciated.
   * Modified the `construction.gif` image and arrow css to allow changing the height of the construction navigation arrows to any value between 1 and 300.
 * Fixed an issue with the `tooltipClass` not being applied if you use the `navigationFormatter`. Fix mentions in [issue #1](https://github.com/Mottie/Jatt/issues/1) of my tooltip plugin (Jatt).
-* Fixed an issue with `toggleArrows: true` and `expand: true` causing flickering on resize. Fix for [issue #317](https://github.com/ProLoser/AnythingSlider/issues/317).
+* Fixed an issue with `toggleArrows: true` and `expand: true` causing flickering on resize. Fix for [issue #317](https://github.com/CSS-Tricks/AnythingSlider/issues/317).
 * Fixed an issue with the tooltip class was always being added. The title attribute was not added at all.
 * Fixed an issue with an ID in the hash not triggering the positioning of the proper slide.
-* Fixed errors that occurred when initializing an empty slider. Fix for [issue #95](https://github.com/ProLoser/AnythingSlider/issues/95).
-* Fixed arrows appended outside of the slider not getting the "disabled" class. Fix for [issue #315](https://github.com/ProLoser/AnythingSlider/issues/315).
+* Fixed errors that occurred when initializing an empty slider. Fix for [issue #95](https://github.com/CSS-Tricks/AnythingSlider/issues/95).
+* Fixed arrows appended outside of the slider not getting the "disabled" class. Fix for [issue #315](https://github.com/CSS-Tricks/AnythingSlider/issues/315).
 * Fixed an issue with the incorrect width being set on the wrapper when `showMultiple` is greater than one and `resizeContents` is false with slides of varying width.
 * Modified hash indexing of the sliders. You shouldn't notice a difference unless you have multiple sliders on a page and initialized them in an order other than from top to bottom.
 * Modified positioning of the start-stop button so it is now appended to the end of the `anythingControls` div instead of at the beginning.
@@ -59,7 +74,7 @@ Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](https://github.c
 
 # Version 1.7.26
 
-* Modified the `navigationFormatter` option to now allow applying attributes directly to the tab as well as modifying the contents. Please refer to the [documentation](https://github.com/ProLoser/AnythingSlider/wiki/Navigation-options#wiki-navigationformatter) for more details.
+* Modified the `navigationFormatter` option to now allow applying attributes directly to the tab as well as modifying the contents. Please refer to the [documentation](https://github.com/CSS-Tricks/AnythingSlider/wiki/Navigation-options#wiki-navigationformatter) for more details.
 * The `tooltipClass` option now applies the tooltip class to the navigation tab (LI) automatically instead of checking to see if the text is hidden. In order to modify the tab title, you'll need to use the new `navigationFormatter` method.
 
 # Version 1.7.25
@@ -67,16 +82,16 @@ Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](https://github.c
 * When `hashTags` is true, the browser hash will now update when clicking on the slider arrows as well as navigation buttons.
 * Yet another fix for the `$targetPage` callback variable.
 * When a hash tag sets the slider position, the `$lastPage` and `$targetPage` callback variables are now set properly during the onInitialized event.
-* When `resizeContents` is false, the outer wrapper will no longer animate a resize if there is no change in dimensions. Fix for [issue #264](https://github.com/ProLoser/AnythingSlider/issues/264).
+* When `resizeContents` is false, the outer wrapper will no longer animate a resize if there is no change in dimensions. Fix for [issue #264](https://github.com/CSS-Tricks/AnythingSlider/issues/264).
 * Webkit browsers should now resize the outer wrapper properly when the slide is set by the hash.
 
 # Version 1.7.24
 
-* The `toggleArrows` option now accounts for arrows that don't have an absolute position, left or right, set to zero. Thanks to Krinkle for bringing up [issue #260](https://github.com/ProLoser/AnythingSlider/issues/260) and sharing a [fix](https://github.com/ProLoser/AnythingSlider/pull/261).
+* The `toggleArrows` option now accounts for arrows that don't have an absolute position, left or right, set to zero. Thanks to Krinkle for bringing up [issue #260](https://github.com/CSS-Tricks/AnythingSlider/issues/260) and sharing a [fix](https://github.com/CSS-Tricks/AnythingSlider/pull/261).
 
 # Version 1.7.23
 
-* Fixed `$targetPage` callback parameter to actually point to the right page. Continuation of [issue #233](https://github.com/ProLoser/AnythingSlider/issues/233).
+* Fixed `$targetPage` callback parameter to actually point to the right page. Continuation of [issue #233](https://github.com/CSS-Tricks/AnythingSlider/issues/233).
 
 # Version 1.7.22
 
@@ -87,17 +102,17 @@ Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](https://github.c
 * Removed `max-width: 32766px` from the css as the latest version of Opera (11.60+) no longer appears to have this limitation - YAY!
 * AnythingSlider can now use the animate.css library!
   * Updated the FX extension to also add "animate.css" css3 animations to panels.
-  * Added [CSS3 demo page](http://proloser.github.com/AnythingSlider/css3.html) to demonstrate this new functionality.
+  * Added [CSS3 demo page](http://css-tricks.github.com/AnythingSlider/css3.html) to demonstrate this new functionality.
   * See the "animate.css" demo of all of the animations and get the latest version from [daneden.me/animate/](http://daneden.me/animate/).
 * Commented out the `appendForwardTo`, `appendBackTo`, `appendControlsTo`, `appendNavigationTo` and `appendStartStopTo` options from the plugin to reduce the size of the minified version. These options were set to null as placeholders in the code. They should continue to function as before.
 * General code cleanup to reduce the size of the minified version.
-* Fixed an issue with the exactPage variable, utilized by the FX extension, as mentioned in [issue #233](https://github.com/ProLoser/AnythingSlider/issues/233).
+* Fixed an issue with the exactPage variable, utilized by the FX extension, as mentioned in [issue #233](https://github.com/CSS-Tricks/AnythingSlider/issues/233).
 
 
 # Version 1.7.20
 
-* Fixed `targetPage` containing the incorrect page when `infiniteSlides` is `false`. Fix for [issue #233](https://github.com/ProLoser/AnythingSlider/issues/233).
-* Hopefully fixed the issue with IE8 and the navigation. Fix for issues [#206](https://github.com/ProLoser/AnythingSlider/issues/206) and [#182](https://github.com/ProLoser/AnythingSlider/issues/182).
+* Fixed `targetPage` containing the incorrect page when `infiniteSlides` is `false`. Fix for [issue #233](https://github.com/CSS-Tricks/AnythingSlider/issues/233).
+* Hopefully fixed the issue with IE8 and the navigation. Fix for issues [#206](https://github.com/CSS-Tricks/AnythingSlider/issues/206) and [#182](https://github.com/CSS-Tricks/AnythingSlider/issues/182).
 
 # Version 1.7.19
 
@@ -105,11 +120,11 @@ Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](https://github.c
 
 # Version 1.7.18
 
-* Another fix for [issue #216](https://github.com/ProLoser/AnythingSlider/issues/216). This time it ignores "#/" and "#!/" in the location hash.
+* Another fix for [issue #216](https://github.com/CSS-Tricks/AnythingSlider/issues/216). This time it ignores "#/" and "#!/" in the location hash.
 
 # Version 1.7.17
 
-* Fixed a problem with using [jQuery Address](http://www.asual.com/jquery/address/) plugin hash tags with this slider. Fix for [issue #216](https://github.com/ProLoser/AnythingSlider/issues/216).
+* Fixed a problem with using [jQuery Address](http://www.asual.com/jquery/address/) plugin hash tags with this slider. Fix for [issue #216](https://github.com/CSS-Tricks/AnythingSlider/issues/216).
 
 # Version 1.7.16
 
@@ -125,13 +140,13 @@ Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](https://github.c
 
 # Version 1.7.15
 
-* Fixed an issue with calling the navigation window function which isn't initialized when the number of tabs shown equals the `navigationSize` value. Fix for [issue #209](https://github.com/ProLoser/AnythingSlider/issues/209).
+* Fixed an issue with calling the navigation window function which isn't initialized when the number of tabs shown equals the `navigationSize` value. Fix for [issue #209](https://github.com/CSS-Tricks/AnythingSlider/issues/209).
 
 # Version 1.7.14
 
-* Attempted to fix an issue with adding slider content based on the error reported in [issue #207](https://github.com/ProLoser/AnythingSlider/issues/207).
-* Links in nested sliders should now work properly. Fix for [issue #208](https://github.com/ProLoser/AnythingSlider/issues/208).
-* Changed YouTube video status updating, to hopefully fix [issue #191](https://github.com/ProLoser/AnythingSlider/issues/191). But I noticed a few other problems in Safari, so I will address those soon.
+* Attempted to fix an issue with adding slider content based on the error reported in [issue #207](https://github.com/CSS-Tricks/AnythingSlider/issues/207).
+* Links in nested sliders should now work properly. Fix for [issue #208](https://github.com/CSS-Tricks/AnythingSlider/issues/208).
+* Changed YouTube video status updating, to hopefully fix [issue #191](https://github.com/CSS-Tricks/AnythingSlider/issues/191). But I noticed a few other problems in Safari, so I will address those soon.
 * Fixed a problem with setting the slider height if it was undefined, or set before the image completely loaded. This was introduced in v1.7.13.
 
 # Version 1.7.13
@@ -147,28 +162,28 @@ Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](https://github.c
     });
     ```
 
-    Note that the targetPage variable contains the correct page before the slider animates, whereas "slider.currentPage" contains the current slide and is not updated until after the animation completes. See the [Callback Arguments](https://github.com/ProLoser/AnythingSlider/wiki/Callbacks-and-Events) section in the wiki documents for a full list.
+    Note that the targetPage variable contains the correct page before the slider animates, whereas "slider.currentPage" contains the current slide and is not updated until after the animation completes. See the [Callback Arguments](https://github.com/CSS-Tricks/AnythingSlider/wiki/Callbacks-and-Events) section in the wiki documents for a full list.
 
 # Version 1.7.12
 
-* Clicking links inside of a slide when mulitple slides are showing will no longer change the slider. Fix for [issue #187](https://github.com/ProLoser/AnythingSlider/issues/187).
-* Updated how the navigation width was calculated when `navigationSize` is set so the [new tabs-light and tabs-dark themes](https://github.com/Mottie/AnythingSlider-Themes) tab widths are calculated a bit more accurately - but it's still not perfect.
+* Clicking links inside of a slide when mulitple slides are showing will no longer change the slider. Fix for [issue #187](https://github.com/CSS-Tricks/AnythingSlider/issues/187).
+* Updated how the navigation width was calculated when `navigationSize` is set so the [new tabs-light and tabs-dark themes](https://github.com/CSS-Tricks/AnythingSlider-Themes) tab widths are calculated a bit more accurately - but it's still not perfect.
 
 # Version 1.7.11.5
 
-* Updated the AnythingSlider css file to restore the overflow setting after the slider has initialized. Fix for [issue #183](https://github.com/ProLoser/AnythingSlider/issues/183). Thanks sawmac!
+* Updated the AnythingSlider css file to restore the overflow setting after the slider has initialized. Fix for [issue #183](https://github.com/CSS-Tricks/AnythingSlider/issues/183). Thanks sawmac!
 * This fixes a problem created in the previous update.
 
 # Version 1.7.11.4
 
-* Updated the AnythingSlider css file to include the flash of unstyled content (FOUC) method 1 from the [FAQ page](https://github.com/ProLoser/AnythingSlider/wiki/FAQ).
+* Updated the AnythingSlider css file to include the flash of unstyled content (FOUC) method 1 from the [FAQ page](https://github.com/CSS-Tricks/AnythingSlider/wiki/FAQ).
 
 # Version 1.7.11.3
 
 * Updated the FX extension
 
   * When the `animationTime` is set to zero, the "fade" out effect occurred immediately. The fx extension has been updated to use the default time instead.
-  * Updated the <a href="http://jsfiddle.net/Mottie/Cm479/2144/">fade FX demo</a> to use `delayBeforeAnimate` to allow the current image to fade out before transitioning.
+  * Updated the <a href="http://jsfiddle.net/Mottie/ycUB6/37/">fade FX demo</a> to use `delayBeforeAnimate` to allow the current image to fade out before transitioning.
 
 # Version 1.7.11.2
 
@@ -176,7 +191,7 @@ Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](https://github.c
 
 # Version 1.7.11.1
 
-* Fixed a problem with the "fade" fx. See <a href="https://github.com/ProLoser/AnythingSlider/issues/171">issue #171</a>.
+* Fixed a problem with the "fade" fx. See <a href="https://github.com/CSS-Tricks/AnythingSlider/issues/171">issue #171</a>.
   * In older versions, the size parameter was ignored; but with the changes in 1.7.11, it became required and now follows the same format as all of the other effects.
   * The value is actually an opacity to use and must be included if adding a time or easing effect.
 
@@ -220,7 +235,7 @@ Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](https://github.c
   * When true, all of the content in the slider will scroll vertically.
   * Included up &amp; down keyboard keys to navigate, but only when the vertical option is true.
   * The `showMultiple` option does not currently work when the content is vertical. I may fix this in future versions.
-  * Thanks to Caroline-Elisa for the suggestion - in [issue #166](https://github.com/ProLoser/AnythingSlider/issues/166).
+  * Thanks to Caroline-Elisa for the suggestion - in [issue #166](https://github.com/CSS-Tricks/AnythingSlider/issues/166).
 * AnythingSlider will now accept an ID or classname to target a specific panel in the slider. Callbacks can also be included. Here is an example:
 
     ```javascript
@@ -257,27 +272,27 @@ Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](https://github.c
 
 # Version 1.7.6
 
-* Modified the FX extension to trigger an intro effect which occurs immediately after the slider has initialized. Discussed in [issue #130](https://github.com/ProLoser/AnythingSlider/issues/130).
+* Modified the FX extension to trigger an intro effect which occurs immediately after the slider has initialized. Discussed in [issue #130](https://github.com/CSS-Tricks/AnythingSlider/issues/130).
 * Modified the hash tag functionality
-  * If the hash points to an ID that is inside the slider, that slide will now be visible on page load, this will work even without the `hashTags` option enabled. For example, the following link [demos.html#quote2](http://proloser.github.com/AnythingSlider/demos.html#quote2) will go to the FX demo page with the Quote#2 panel inside of Demo #2 in view and at the top of the page.
-  * The ID hash will work when other panels are included in the hash ([demos.html#quote2&panel3-3](http://proloser.github.com/AnythingSlider/demos.html#quote2&panel3-3)), but the page will not scroll that slider into view; the browser will not bring it into view because the hash is not an ID.
-  * The "panelx-#" hash will override the above id hash, so this link [demos.html#quote2&panel2-2](http://proloser.github.com/AnythingSlider/demos.html#quote2&panel2-2) will show the first quote panel in demo 2, but the page will not scroll the slider into view.
-* Reversed the order that the arrows are appended so that the previous arrow is first in the HTML. Fix for [issue #153](https://github.com/ProLoser/AnythingSlider/issues/153).
+  * If the hash points to an ID that is inside the slider, that slide will now be visible on page load, this will work even without the `hashTags` option enabled. For example, the following link [demos.html#quote2](http://css-tricks.github.com/AnythingSlider/demos.html#quote2) will go to the FX demo page with the Quote#2 panel inside of Demo #2 in view and at the top of the page.
+  * The ID hash will work when other panels are included in the hash ([demos.html#quote2&panel3-3](http://css-tricks.github.com/AnythingSlider/demos.html#quote2&panel3-3)), but the page will not scroll that slider into view; the browser will not bring it into view because the hash is not an ID.
+  * The "panelx-#" hash will override the above id hash, so this link [demos.html#quote2&panel2-2](http://css-tricks.github.com/AnythingSlider/demos.html#quote2&panel2-2) will show the first quote panel in demo 2, but the page will not scroll the slider into view.
+* Reversed the order that the arrows are appended so that the previous arrow is first in the HTML. Fix for [issue #153](https://github.com/CSS-Tricks/AnythingSlider/issues/153).
 
 # Version 1.7.5
 
 * Added `navigationSize` option
-  * See the second slider on the [main demo page](http://proloser.github.com/AnythingSlider/) for an example
+  * See the second slider on the [main demo page](http://css-tricks.github.com/AnythingSlider/) for an example
   * To enable, set this option to the desired number of visible navigation tabs.
   * Set to false when not enabled.
   * Forward and back arrows are set by the value of the `backText` and `forwardText` options (also used by the main arrows)
   * Updated CSS styling for all provided themes.
 * Fixed a problem that broke the slideshow auto play function when `resumeOnVideoEnd` is `false`.
 * Updated the FX extension:
-  * Fixed a bug were the FX weren't applied to elements in the next slide. Fix for [issue #147](https://github.com/ProLoser/AnythingSlider/issues/147).
+  * Fixed a bug were the FX weren't applied to elements in the next slide. Fix for [issue #147](https://github.com/CSS-Tricks/AnythingSlider/issues/147).
   * Removed all code that hid or made elements have visibility hidden; no longer needed because each panel has overflow hidden applied.
 * Modified theme images and stylesheets. Each theme now uses one image sprite. The construction theme navigation images were made smaller as well, but yeah, I know it's still fugly.
-* Removed backward compatibility to jQuery version 1.3.2, the oldest version now supported is 1.4.2. Ideally, use the latest version of jQuery because the [known issues](https://github.com/ProLoser/AnythingSlider/wiki) with jQuery versions older than 1.5 still exist.
+* Removed backward compatibility to jQuery version 1.3.2, the oldest version now supported is 1.4.2. Ideally, use the latest version of jQuery because the [known issues](https://github.com/CSS-Tricks/AnythingSlider/wiki) with jQuery versions older than 1.5 still exist.
 
 # Version 1.7.4
 
@@ -285,16 +300,16 @@ Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](https://github.c
 
 # Version 1.7.3
 
-* Reverted bring focused link into view code to fix [issue #138](https://github.com/ProLoser/AnythingSlider/issues/138).
+* Reverted bring focused link into view code to fix [issue #138](https://github.com/CSS-Tricks/AnythingSlider/issues/138).
 * Modified the above code to now work properly when `showMultiple` is greater than one.
 
 # Version 1.7.1
 
-* Fixed `delay` option being divided by two. Fix for [issue #131](https://github.com/ProLoser/AnythingSlider/issues/131).
+* Fixed `delay` option being divided by two. Fix for [issue #131](https://github.com/CSS-Tricks/AnythingSlider/issues/131).
 
 # Version 1.7
 
-* Removed `width` and `height` options. These are now set in the css. Enhancement suggested in [issue #125](https://github.com/ProLoser/AnythingSlider/issues/125).
+* Removed `width` and `height` options. These are now set in the css. Enhancement suggested in [issue #125](https://github.com/CSS-Tricks/AnythingSlider/issues/125).
 * Removed `maxOverallWidth` option.
   * This option was in place to ensure that the slider did not exceed Opera's 32766 pixel maximum width restriction.
   * Added `.anythingBase { max-width: 32766px; }` to the css.
@@ -302,13 +317,13 @@ Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](https://github.c
 * Changed `autoPlay`:
   * Split `autoPlay` functionality, so that setting the new `buildStartStop` option to `true` will now build the start stop button.
   * Now, when `autoPlay` is `true`, the slideshow will now start automatically. Default set to `false`.
-* Added `appendFowardTo` &amp; `appendBackTo` to indicate where to append the forward &amp; back arrows. Enhancement suggested by [issue #129](https://github.com/ProLoser/AnythingSlider/issues/129).
+* Added `appendFowardTo` &amp; `appendBackTo` to indicate where to append the forward &amp; back arrows. Enhancement suggested by [issue #129](https://github.com/CSS-Tricks/AnythingSlider/issues/129).
 * Added `appendNavigationTo` &amp; `appendStartStopTo` to indicate where to append the navigation tabs &amp; start-stop button.
 * Added `enableArrows` option. When false, the arrows are visible, but not clickable.
 * Added `enableStartStop` option. When false, the start-stop button is visible, but not clickable.
-* Added `autoPlayDelayed` option. When `true` clicking to start the slide show will not immediately advance the slider. Enhancement suggested in [issue #125](https://github.com/ProLoser/AnythingSlider/issues/125).
-* Fixed `autoPlayLocked` true from starting the slideshow if the slideshow button is off (`buildStartStop`). Fix for [issue #126](https://github.com/ProLoser/AnythingSlider/issues/126).
-* Fixed Fx extension not completing the FX out animation when `animationTime` option is a very small number. Fix for [issue #130](https://github.com/ProLoser/AnythingSlider/issues/130).
+* Added `autoPlayDelayed` option. When `true` clicking to start the slide show will not immediately advance the slider. Enhancement suggested in [issue #125](https://github.com/CSS-Tricks/AnythingSlider/issues/125).
+* Fixed `autoPlayLocked` true from starting the slideshow if the slideshow button is off (`buildStartStop`). Fix for [issue #126](https://github.com/CSS-Tricks/AnythingSlider/issues/126).
+* Fixed Fx extension not completing the FX out animation when `animationTime` option is a very small number. Fix for [issue #130](https://github.com/CSS-Tricks/AnythingSlider/issues/130).
 * Fixed running slideshow from making the slider active. It will still active when the user interacts with the slider.
 * Fixed video source tags - removed unnecessary closing slash.
 * Fixed a bug where multiple "activePage" classes were applied.
@@ -346,7 +361,7 @@ Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](https://github.c
 # Version 1.5.19
 
 * Removed the `themeDirectory` option.
-  * It is preferred that you add the theme stylesheet manually as described on the <a href="https://github.com/ProLoser/AnythingSlider/wiki/Setup">setup page</a>.
+  * It is preferred that you add the theme stylesheet manually as described on the <a href="https://github.com/CSS-Tricks/AnythingSlider/wiki/Setup">setup page</a>.
   * This prevents the plugin from appending the stylesheet to the head of the document and overriding the IE stylesheet.
 * Changed the plugin so that an unordered list is no longer mandatory. The plugin will now look for the immediate children of the slider element. So this is now possible:
 
@@ -388,20 +403,20 @@ Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](https://github.c
 
 # Version 1.5.14
 
-* Added `showMultiple` option - A enhancement proposed in [issue #72](https://github.com/ProLoser/AnythingSlider/issues/72).
+* Added `showMultiple` option - A enhancement proposed in [issue #72](https://github.com/CSS-Tricks/AnythingSlider/issues/72).
   * When set to a number, AnythingSlider will show that number of slides within the view port.
   * When showing multiple slides, width of the slider MUST be included - well actually it is the width of one slide, so the plugin can figure out how big to make the view port.
   * The maximum number of slides showing is set to the number of slides.
   * If slides have different dimensions and `resizeContents` is set to `false`, the slider will resize to the height of the taller slide.
-  * Updated the playground with this option. Check it this [demo](http://jsfiddle.net/Mottie/S8Je5/1/) with two slides showing!
+  * Updated the playground with this option. Check it this [demo](http://jsfiddle.net/Mottie/ycUB6/40/) with two slides showing!
   * Thanks to [caseybecking](https://github.com/caseybecking) for the idea. And a ton more thanks to [Poebel](https://github.com/poebel) for sharing the code to do this.
 
 # Version 1.5.13
 
-* Fixed a bug where an empty UL would cause javascript errors - fix for [issue #91](https://github.com/ProLoser/AnythingSlider/issues/91).
+* Fixed a bug where an empty UL would cause javascript errors - fix for [issue #91](https://github.com/CSS-Tricks/AnythingSlider/issues/91).
 * Changed the panel positioning from using `scrollLeft` to `left`. This small change fixed a couple of problems including:
   * Print preview now shows the current panel without any additional css changes. The navigation arrows and tabs will need additonal print css styling.
-  * Easing that required a negative margin using scrollLeft no longer needs any special handling - see [issue #61](https://github.com/ProLoser/AnythingSlider/issues/61).
+  * Easing that required a negative margin using scrollLeft no longer needs any special handling - see [issue #61](https://github.com/CSS-Tricks/AnythingSlider/issues/61).
   * A hidden AnythingSlider will now position properly. When attempting to set the panel with the slider hidden, scrollLeft would always return zero and not set properly. Updated Wiki FAQ with this information as well.
 
 
@@ -421,15 +436,15 @@ Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](https://github.c
 
 * Fixed a bug that triggers the `slideshow_stop` event and `onShowStop` callback after each slide change. It now properly triggers after a running slideshow has stopped.
 * Changed code to completely remove the empty slides when `infiniteSlides` is `false`. It was code that was unnecessarily left in.
-* Changed code that replaced links in the cloned panels with code that disables the links - fix for [issue #59](https://github.com/ProLoser/AnythingSlider/issues/59).
-* Added a stylesheet to fix the theme problems in IE7 - fix for [issue #71](https://github.com/ProLoser/AnythingSlider/issues/71).
+* Changed code that replaced links in the cloned panels with code that disables the links - fix for [issue #59](https://github.com/CSS-Tricks/AnythingSlider/issues/59).
+* Added a stylesheet to fix the theme problems in IE7 - fix for [issue #71](https://github.com/CSS-Tricks/AnythingSlider/issues/71).
  * I'm not sure if this solution works for IE6.
  * One problem was that the navigation links have a negative text-indent. IE7 sends the entire link off-screen instead of just the text inside.
  * Fixed by wrapping all link text in a span and applying the negative text indent to the span instead of the link.
  * The second problem with the navigation arrows being cut off was due to the negative top marginl. So a separate conditionally loaded stylesheet was added with the top margin set to zero and a specific top percentage for each style.
-* Added `width: 100%` to the second slider's fourth panel instead of leaving the width/height undefined. In IE7, it would make the panel 20 pixels wide - fix for [issue #73](:https://github.com/ProLoser/AnythingSlider/issues/73).
+* Added `width: 100%` to the second slider's fourth panel instead of leaving the width/height undefined. In IE7, it would make the panel 20 pixels wide - fix for [issue #73](:https://github.com/CSS-Tricks/AnythingSlider/issues/73).
 * Fx Extension changes:
- * Fixed Fx Caption problem with FX not working when moving from first panel to last panel - fix for [issue #75](:https://github.com/ProLoser/AnythingSlider/issues/75).
+ * Fixed Fx Caption problem with FX not working when moving from first panel to last panel - fix for [issue #75](:https://github.com/CSS-Tricks/AnythingSlider/issues/75).
  * Fixed Fx caption to now show hidden ("display:none") captions. When clicking on the "x" in the caption, it was hiding the captions permanently, now it doesn't.
  * Changed FX Extension custom FX `time` to what it should have been, `duration`. To match the animation option.
 
@@ -444,9 +459,9 @@ Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](https://github.c
 * Changed theme stylesheet to be appended into the document head.
 * Fixed some of the theme stylesheets so the navigtion links now show in IE8, but still not in IE7 - see known issues above.
 * Fixed a problem where the active slider would move when using arrow keys inside a text area or input.
-* Fixed animating arrow opacity bug - fix for [issue #60](https://github.com/ProLoser/AnythingSlider/issues/60).
-* Fixed easing on the first slide. Fix for [issue #61](https://github.com/ProLoser/AnythingSlider/issues/61).
-* `currentPage` now shows the correct number during events. Fix for [issue #69](https://github.com/ProLoser/AnythingSlider/issues/69).
+* Fixed animating arrow opacity bug - fix for [issue #60](https://github.com/CSS-Tricks/AnythingSlider/issues/60).
+* Fixed easing on the first slide. Fix for [issue #61](https://github.com/CSS-Tricks/AnythingSlider/issues/61).
+* `currentPage` now shows the correct number during events. Fix for [issue #69](https://github.com/CSS-Tricks/AnythingSlider/issues/69).
 * Fixed a minor problem with the FX extension fade. Regular base FX expect a size to be the second parameter, and since there is no size for 'fade' it now uses the second parameter for time. So, now this is possible:
 
     ```javascript
@@ -476,7 +491,7 @@ Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](https://github.c
 
 # Version 1.5.7.3
 
-* Remove all ids in cloned panels - attempt to fix [issue #59](https://github.com/ProLoser/AnythingSlider/issues/59).
+* Remove all ids in cloned panels - attempt to fix [issue #59](https://github.com/CSS-Tricks/AnythingSlider/issues/59).
 
 # Version 1.5.7.2
 
@@ -485,25 +500,25 @@ Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](https://github.c
 
 # Version 1.5.7.1
 
-* Added css to fix RTL pages breaking the slider - fix for [issue #57](https://github.com/ProLoser/AnythingSlider/issues/57).
+* Added css to fix RTL pages breaking the slider - fix for [issue #57](https://github.com/CSS-Tricks/AnythingSlider/issues/57).
 * Added `overflow:hidden` to the anythingslider wrapper to prevent Opera and Safari from adding a horizontal scrollbar.
 
 # Version 1.5.7
 
-* Added `infiniteSlidescode` option. Fix for [issue #58](https://github.com/ProLoser/AnythingSlider/issues/58).
+* Added `infiniteSlidescode` option. Fix for [issue #58](https://github.com/CSS-Tricks/AnythingSlider/issues/58).
   * When true, the slider acts like an infinite slider.
   * When false, the slides stop at the first and last panel, even the slideshow.
   * The first and last panels are no longer cloned when this option is false. Blank panels were added in place.
   * When the slider is on the first or last panel, the slider will display a &quot;rewind&quot; effect if the `stopAtEnd` option is false.
   * When the slider is on the first or last panel and the `stopAtEnd` option is true, the back and forward arrow keys (respectively) will have a &quot;disabled&quot; class applied - modified in the css.
-* Replace appropriate code to make AnythingSlider backwards compatible with jQuery 1.3.2, but you'll need to uncomment out the portion at the end. You'll have to add it manually to the minified version. Sort of fix for [issue #38](https://github.com/ProLoser/AnythingSlider/issues/38).
+* Replace appropriate code to make AnythingSlider backwards compatible with jQuery 1.3.2, but you'll need to uncomment out the portion at the end. You'll have to add it manually to the minified version. Sort of fix for [issue #38](https://github.com/CSS-Tricks/AnythingSlider/issues/38).
 * Removed callback functions set to &quot;null&quot; in the default options to reduce the file size. The callbacks will still work.
 * Modified bits of the code to appease the JSLint gods.
 
 # Version 1.5.6.6
 
-* Added overflow:hidden to each panel - fix for [issue #51](https://github.com/ProLoser/AnythingSlider/issues/51).
-* Added swf parameter to allow fullscreen videos - fix for [issue #53](https://github.com/ProLoser/AnythingSlider/issues/53).
+* Added overflow:hidden to each panel - fix for [issue #51](https://github.com/CSS-Tricks/AnythingSlider/issues/51).
+* Added swf parameter to allow fullscreen videos - fix for [issue #53](https://github.com/CSS-Tricks/AnythingSlider/issues/53).
 * Compressed callback function script.
 
 # Version 1.5.6.5a
@@ -550,11 +565,11 @@ Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](https://github.c
 
 # Version 1.5.4.1
 
-* Changed the order in the index.html so the css is loaded before the javascript - possible fix for [issue #34](:https://github.com/ProLoser/AnythingSlider/issues/34)?
+* Changed the order in the index.html so the css is loaded before the javascript - possible fix for [issue #34](:https://github.com/CSS-Tricks/AnythingSlider/issues/34)?
 
 # Version 1.5.4
 
-* Fixed "issue [32/33](https://github.com/ProLoser/AnythingSlider/issues/33) - images wrapped in a link breaking the slider.
+* Fixed "issue [32/33](https://github.com/CSS-Tricks/AnythingSlider/issues/33) - images wrapped in a link breaking the slider.
 
 # Version 1.5.3
 
@@ -584,7 +599,7 @@ Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](https://github.c
 # Version 1.4.8
 
 * Added an optional extension &quot;AnythingSlider FX&quot; to add animation effects to each panel.
-* Added an [AnythingSlider FX demo page](http://proloser.github.com/AnythingSlider/demos.htm) with examples, code, and multiple methods to achieve the same effects. Thanks to Paal Joachim for input on which demos were needed.
+* Added an [AnythingSlider FX demo page](http://css-tricks.github.com/AnythingSlider/demos.htm) with examples, code, and multiple methods to achieve the same effects. Thanks to Paal Joachim for input on which demos were needed.
 * Added `activePage` class to the visible slider; but it is not updated until just before the `slide_complete` event.
 * Fixed a bug where setting `buildArrows` to false and `toggleArrows` to true would cause errors.
 
@@ -710,4 +725,4 @@ Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](https://github.c
 * First version
 
 ***
-Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](https://github.com/ProLoser/AnythingSlider/wiki/Appearance-Options) , [Navigation](https://github.com/ProLoser/AnythingSlider/wiki/Navigation-options) , [Slideshow](https://github.com/ProLoser/AnythingSlider/wiki/Slideshow-Options) , [Callbacks](https://github.com/ProLoser/AnythingSlider/wiki/Callbacks-and-Events) , [[Video]], [[Audio]], [[FX]] , [Interactivity](https://github.com/ProLoser/AnythingSlider/wiki/Interactivity-and-Miscellaneous-Options) ) | [[Themes]] | [Change](https://github.com/ProLoser/AnythingSlider/wiki/Change-log) | [[Credits]]
+Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](https://github.com/CSS-Tricks/AnythingSlider/wiki/Appearance-Options) , [Navigation](https://github.com/CSS-Tricks/AnythingSlider/wiki/Navigation-options) , [Slideshow](https://github.com/CSS-Tricks/AnythingSlider/wiki/Slideshow-Options) , [Callbacks](https://github.com/CSS-Tricks/AnythingSlider/wiki/Callbacks-and-Events) , [[Video]], [[Audio]], [[FX]] , [Interactivity](https://github.com/CSS-Tricks/AnythingSlider/wiki/Interactivity-and-Miscellaneous-Options) ) | [[Themes]] | [Change](https://github.com/CSS-Tricks/AnythingSlider/wiki/Change-log) | [[Credits]]

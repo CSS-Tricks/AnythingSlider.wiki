@@ -1,4 +1,4 @@
-Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](https://github.com/ProLoser/AnythingSlider/wiki/Appearance-Options) , [Navigation](https://github.com/ProLoser/AnythingSlider/wiki/Navigation-options) , [Slideshow](https://github.com/ProLoser/AnythingSlider/wiki/Slideshow-Options) , [Callbacks](https://github.com/ProLoser/AnythingSlider/wiki/Callbacks-and-Events) , [[Video]], [[Audio]], [[FX]] , [Interactivity](https://github.com/ProLoser/AnythingSlider/wiki/Interactivity-and-Miscellaneous-Options) ) | [[Themes]] | [Change](https://github.com/ProLoser/AnythingSlider/wiki/Change-log) | [[Credits]]
+Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](https://github.com/CSS-Tricks/AnythingSlider/wiki/Appearance-Options) , [Navigation](https://github.com/CSS-Tricks/AnythingSlider/wiki/Navigation-options) , [Slideshow](https://github.com/CSS-Tricks/AnythingSlider/wiki/Slideshow-Options) , [Callbacks](https://github.com/CSS-Tricks/AnythingSlider/wiki/Callbacks-and-Events) , [[Video]], [[Audio]], [[FX]] , [Interactivity](https://github.com/CSS-Tricks/AnythingSlider/wiki/Interactivity-and-Miscellaneous-Options) ) | [[Themes]] | [Change](https://github.com/CSS-Tricks/AnythingSlider/wiki/Change-log) | [[Credits]]
 
 Sections: <a href="#general">General</a> | <a href="#build">Build Components</a> | <a href="#appending">Appending Components</a> | <a href="#toggle">Toggle Controls</a> | <a href="#text">Control Text</a> | <a href="#deprecated">Deprecated</a>
 
@@ -14,8 +14,13 @@ Sections: <a href="#general">General</a> | <a href="#build">Build Components</a>
 * This option has three settings:
   * "horizontal" (or just "h") mode will make the slider behave normally, with a sliding transition moving left and right.
   * "vertical" (or just "v") mode will transition between slide panels vertically. This option replaces the vertical option.
-  * "fade" (or just "f") mode will apply a cross-fade transition between the current image and the next. When the slider is in "fade" mode, it will override the `infiniteSlides` and `showMultiple` options.
-  * The [Simple Demo](http://proloser.github.com/AnythingSlider/simple.html) was updated to use the new cross-fade mode as an example.
+  * "fade" (or just "f") mode will apply a cross-fade transition between the current image and the next.
+    * When the slider is in "fade" mode, it will override the `infiniteSlides` and `showMultiple` options.
+    * As of v1.8.6, fade mode has two behaviors based on the setting of the `resumeOnVisible` option.
+      * With `resumeOnVisible` set as `true` (default), the non-current slides will only be hidden by having an opacity of zero. The plugin uses `fadeTo` internally.
+      * if `false`, non-current slides will also be hidden by `display:none`. The plugin uses `fadeOut` internally. What this means is that any video within that hidden panel will become reset when visible again. It's a browser thing, so no way to prevent it.
+      * This change was made in hopes of fixing some video issues on iOS devices and other non-desired behaviors like not pausing videos ([issue #191](https://github.com/CSS-Tricks/AnythingSlider/issues/191) &amp; [#333](https://github.com/CSS-Tricks/AnythingSlider/issues/333)) and starting a video the second time the slide comes into view ([issue #263](https://github.com/CSS-Tricks/AnythingSlider/issues/263)).
+  * The [Second Demo](http://css-tricks.github.com/AnythingSlider/index.html) on the main demo page was updated to use the new cross-fade mode as an example.
   * This option was inspired by Jamy Golden's [PlusSlider](https://github.com/JamyGolden/PlusSlider).
 
 ## expand (false)
@@ -68,7 +73,7 @@ Sections: <a href="#general">General</a> | <a href="#build">Build Components</a>
 * When showing multiple slides, the width of the slider MUST be included if you have slides of different width - well actually it is the width of one slide, so the plugin can figure out how big to make the view port. If all of your slides are the same width, then the script will divide the slider width by the number of slides to show. 
 * The maximum number of slides allowed showing is the number of slides.
 * If slides have different dimensions and `resizeContents` is set to `false`, the slider will resize to the height of the tallest slide.
-* Updated the playground with this option. Check it this [demo](http://jsfiddle.net/Mottie/S8Je5/1/) with two slides showing!
+* Updated the playground with this option. Check it this [demo](http://jsfiddle.net/Mottie/ycUB6/96/) with two slides showing!
 * Thanks to [caseybecking](https://github.com/caseybecking) for the idea. And a ton more thanks to [Poebel](https://github.com/poebel) for sharing the code to do this.
 
 ## easing ("swing")
@@ -192,4 +197,4 @@ Sections: <a href="#general">General</a> | <a href="#build">Build Components</a>
 * Thanks to [Caroline-Elisa](https://github.com/Caroline-Elisa) for suggesting this enhancement.
 
 ***
-Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](https://github.com/ProLoser/AnythingSlider/wiki/Appearance-Options) , [Navigation](https://github.com/ProLoser/AnythingSlider/wiki/Navigation-options) , [Slideshow](https://github.com/ProLoser/AnythingSlider/wiki/Slideshow-Options) , [Callbacks](https://github.com/ProLoser/AnythingSlider/wiki/Callbacks-and-Events) , [[Video]], [[Audio]], [[FX]] , [Interactivity](https://github.com/ProLoser/AnythingSlider/wiki/Interactivity-and-Miscellaneous-Options) ) | [[Themes]] | [Change](https://github.com/ProLoser/AnythingSlider/wiki/Change-log) | [[Credits]]
+Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](https://github.com/CSS-Tricks/AnythingSlider/wiki/Appearance-Options) , [Navigation](https://github.com/CSS-Tricks/AnythingSlider/wiki/Navigation-options) , [Slideshow](https://github.com/CSS-Tricks/AnythingSlider/wiki/Slideshow-Options) , [Callbacks](https://github.com/CSS-Tricks/AnythingSlider/wiki/Callbacks-and-Events) , [[Video]], [[Audio]], [[FX]] , [Interactivity](https://github.com/CSS-Tricks/AnythingSlider/wiki/Interactivity-and-Miscellaneous-Options) ) | [[Themes]] | [Change](https://github.com/CSS-Tricks/AnythingSlider/wiki/Change-log) | [[Credits]]

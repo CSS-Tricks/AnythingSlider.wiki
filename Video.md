@@ -1,4 +1,4 @@
-Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](https://github.com/ProLoser/AnythingSlider/wiki/Appearance-Options) , [Navigation](https://github.com/ProLoser/AnythingSlider/wiki/Navigation-options) , [Slideshow](https://github.com/ProLoser/AnythingSlider/wiki/Slideshow-Options) , [Callbacks](https://github.com/ProLoser/AnythingSlider/wiki/Callbacks-and-Events) , [[Video]], [[Audio]], [[FX]] , [Interactivity](https://github.com/ProLoser/AnythingSlider/wiki/Interactivity-and-Miscellaneous-Options) ) | [[Themes]] | [Change](https://github.com/ProLoser/AnythingSlider/wiki/Change-log) | [[Credits]]
+Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](https://github.com/CSS-Tricks/AnythingSlider/wiki/Appearance-Options) , [Navigation](https://github.com/CSS-Tricks/AnythingSlider/wiki/Navigation-options) , [Slideshow](https://github.com/CSS-Tricks/AnythingSlider/wiki/Slideshow-Options) , [Callbacks](https://github.com/CSS-Tricks/AnythingSlider/wiki/Callbacks-and-Events) , [[Video]], [[Audio]], [[FX]] , [Interactivity](https://github.com/CSS-Tricks/AnythingSlider/wiki/Interactivity-and-Miscellaneous-Options) ) | [[Themes]] | [Change](https://github.com/CSS-Tricks/AnythingSlider/wiki/Change-log) | [[Credits]]
 
 Sections: <a href="#options">Video options</a> | <a href="#using">Using the Extension</a> | <a href="#jwplayer">JW Player</a> | <a href="#flowplayer">Flow Player</a> | <a href="#noext">HTML5 video (no extension)</a> | <a href="#addplayer">Add player to extension</a>
 
@@ -33,11 +33,11 @@ If you include the video extension script in the header of your page, it is set 
 <script src="js/jquery.anythingslider.video.js"></script>
 ```
 
-By default, the video extension works with HTML5, Vimeo and YouTube videos but please refer to the compatibility table on the [video demo page](http://proloser.github.com/AnythingSlider/) for supported formats and other problems.
+By default, the video extension works with HTML5, Vimeo and YouTube videos but please refer to the compatibility table on the [video demo page](http://css-tricks.github.com/AnythingSlider/) for supported formats and other problems.
 
 # **<a name="jwplayer">JW Player</a>**
 
-I set up a [demo here](http://jsfiddle.net/Cm479/265/) showing you how to control a JW Player video. The code will use the slide init and complete callbacks to pause or play the video. It will also pause the slideshow while the video is playing.
+I set up a [demo here](http://jsfiddle.net/Mottie/ycUB6/93/) showing you how to control a JW Player video. The code will use the slide init and complete callbacks to pause or play the video. It will also pause the slideshow while the video is playing.
 
 But first, make sure you load in the jwplayer javascript in the head of your document and have a copy of the player.swf on your site - [download both from here](http://www.longtailvideo.com/players/jw-flv-player/).
 
@@ -136,7 +136,7 @@ $('#slider').anythingSlider({
 
 # **<a name="flowplayer">Flow Player</a>**
 
-I set up a [demo here](http://jsfiddle.net/Mottie/Cm479/340/) showing you how to control a Flowplayer video. The code will use the slide init and complete callbacks to pause or play the video. It will also pause the slideshow while the video is playing.
+I set up a [demo here](http://jsfiddle.net/Mottie/ycUB6/94/) showing you how to control a Flowplayer video. The code will use the slide init and complete callbacks to pause or play the video. It will also pause the slideshow while the video is playing.
 
 But first, make sure you have the flowplayer.swf and flowplayer-3.2.6.min.js on your server. Then load in the Flowplayer javascript api script in the head of your document - [download both from here](http://flowplayer.org/download/index.html).
 
@@ -214,7 +214,7 @@ $('#slider').anythingSlider({
 
 # **<a name="noext">Controlling HTML5 video without the video extension</a>**
 
-I set up a [demo here](http://jsfiddle.net/Mottie/Cm479/5107/). Basically it uses the slide init and complete callbacks to pause or play the video. It will also pause the slideshow while the video is playing. Here is the code to add:
+I set up a [demo here](http://jsfiddle.net/Mottie/ycUB6/95/). Basically it uses the slide init and complete callbacks to pause or play the video. It will also pause the slideshow while the video is playing. Here is the code to add:
 
 ```javascript
 $('#slider').anythingSlider({
@@ -247,4 +247,5 @@ $('#slider').anythingSlider({
 * Coming Soon!
 
 ***
-Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](https://github.com/ProLoser/AnythingSlider/wiki/Appearance-Options) , [Navigation](https://github.com/ProLoser/AnythingSlider/wiki/Navigation-options) , [Slideshow](https://github.com/ProLoser/AnythingSlider/wiki/Slideshow-Options) , [Callbacks](https://github.com/ProLoser/AnythingSlider/wiki/Callbacks-and-Events) , [[Video]], [[Audio]], [[FX]] , [Interactivity](https://github.com/ProLoser/AnythingSlider/wiki/Interactivity-and-Miscellaneous-Options) ) | [[Themes]] | [Change](https://github.com/ProLoser/AnythingSlider/wiki/Change-log) | [[Credits]]
+=======
+Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](https://github.com/CSS-Tricks/AnythingSlider/wiki/Appearance-Options) , [Navigation](https://github.com/CSS-Tricks/AnythingSlider/wiki/Navigation-options) , [Slideshow](https://github.com/CSS-Tricks/AnythingSlider/wiki/Slideshow-Options) , [Callbacks](https://github.com/CSS-Tricks/AnythingSlider/wiki/Callbacks-and-Events) , [[Video]], [[Audio]], [[FX]] , [Interactivity](https://github.com/CSS-Tricks/AnythingSlider/wiki/Interactivity-and-Miscellaneous-Options) ) | [[Themes]] | [Change](https://github.com/CSS-Tricks/AnythingSlider/wiki/Change-log) | [[Credits]]

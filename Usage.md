@@ -1,4 +1,4 @@
-Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](https://github.com/ProLoser/AnythingSlider/wiki/Appearance-Options) , [Navigation](https://github.com/ProLoser/AnythingSlider/wiki/Navigation-options) , [Slideshow](https://github.com/ProLoser/AnythingSlider/wiki/Slideshow-Options) , [Callbacks](https://github.com/ProLoser/AnythingSlider/wiki/Callbacks-and-Events) , [[Video]], [[Audio]], [[FX]] , [Interactivity](https://github.com/ProLoser/AnythingSlider/wiki/Interactivity-and-Miscellaneous-Options) ) | [[Themes]] | [Change](https://github.com/ProLoser/AnythingSlider/wiki/Change-log) | [[Credits]]
+Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](https://github.com/CSS-Tricks/AnythingSlider/wiki/Appearance-Options) , [Navigation](https://github.com/CSS-Tricks/AnythingSlider/wiki/Navigation-options) , [Slideshow](https://github.com/CSS-Tricks/AnythingSlider/wiki/Slideshow-Options) , [Callbacks](https://github.com/CSS-Tricks/AnythingSlider/wiki/Callbacks-and-Events) , [[Video]], [[Audio]], [[FX]] , [Interactivity](https://github.com/CSS-Tricks/AnythingSlider/wiki/Interactivity-and-Miscellaneous-Options) ) | [[Themes]] | [Change](https://github.com/CSS-Tricks/AnythingSlider/wiki/Change-log) | [[Credits]]
 
 Notes:
 * This documentation will try to show different methods to accomplish the same thing.
@@ -51,7 +51,7 @@ $("#slide-jump").click(function(){
 
 ### *External link with callback using the API*
 
-** **NOTE**: For more details on how to use the `gotoPage` function, please see the [callbacks and events](https://github.com/ProLoser/AnythingSlider/wiki/Callbacks-and-Events#wiki-functions) page.
+** **NOTE**: For more details on how to use the `gotoPage` function, please see the [callbacks and events](https://github.com/CSS-Tricks/AnythingSlider/wiki/Callbacks-and-Events#wiki-functions) page.
 
 ```javascript
 $("#slide-jump").click(function(){
@@ -180,7 +180,7 @@ Examples are if you use "slider" in the callback function, e.g. `function(slider
 * `slider.hovered` - Is true if the slider is currently being hovered.
 * `slider.options.{name}` - Access any of the options (e.g. slider.options.theme). Trying to set the options this way is possible, but may break the slider.
 
-** **NOTE**: For a more complete list of callback arguments, please refer to the [Callbacks and Events](https://github.com/ProLoser/AnythingSlider/wiki/Callbacks-and-Events#wiki-arguments) page.
+** **NOTE**: For a more complete list of callback arguments, please refer to the [Callbacks and Events](https://github.com/CSS-Tricks/AnythingSlider/wiki/Callbacks-and-Events#wiki-arguments) page.
 
 ## Formatting Navigation Text
 
@@ -200,4 +200,4 @@ $('#slider').anythingSlider({
 ```
 
 ***
-Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](https://github.com/ProLoser/AnythingSlider/wiki/Appearance-Options) , [Navigation](https://github.com/ProLoser/AnythingSlider/wiki/Navigation-options) , [Slideshow](https://github.com/ProLoser/AnythingSlider/wiki/Slideshow-Options) , [Callbacks](https://github.com/ProLoser/AnythingSlider/wiki/Callbacks-and-Events) , [[Video]], [[Audio]], [[FX]] , [Interactivity](https://github.com/ProLoser/AnythingSlider/wiki/Interactivity-and-Miscellaneous-Options) ) | [[Themes]] | [Change](https://github.com/ProLoser/AnythingSlider/wiki/Change-log) | [[Credits]]
+Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](https://github.com/CSS-Tricks/AnythingSlider/wiki/Appearance-Options) , [Navigation](https://github.com/CSS-Tricks/AnythingSlider/wiki/Navigation-options) , [Slideshow](https://github.com/CSS-Tricks/AnythingSlider/wiki/Slideshow-Options) , [Callbacks](https://github.com/CSS-Tricks/AnythingSlider/wiki/Callbacks-and-Events) , [[Video]], [[Audio]], [[FX]] , [Interactivity](https://github.com/CSS-Tricks/AnythingSlider/wiki/Interactivity-and-Miscellaneous-Options) ) | [[Themes]] | [Change](https://github.com/CSS-Tricks/AnythingSlider/wiki/Change-log) | [[Credits]]

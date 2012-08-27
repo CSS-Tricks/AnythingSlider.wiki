@@ -1,7 +1,7 @@
-Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](https://github.com/ProLoser/AnythingSlider/wiki/Appearance-Options) , [Navigation](https://github.com/ProLoser/AnythingSlider/wiki/Navigation-options) , [Slideshow](https://github.com/ProLoser/AnythingSlider/wiki/Slideshow-Options) , [Callbacks](https://github.com/ProLoser/AnythingSlider/wiki/Callbacks-and-Events) , [[Video]], [[Audio]], [[FX]] , [Interactivity](https://github.com/ProLoser/AnythingSlider/wiki/Interactivity-and-Miscellaneous-Options) ) | [[Themes]] | [Change](https://github.com/ProLoser/AnythingSlider/wiki/Change-log) | [[Credits]]
+Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](https://github.com/CSS-Tricks/AnythingSlider/wiki/Appearance-Options) , [Navigation](https://github.com/CSS-Tricks/AnythingSlider/wiki/Navigation-options) , [Slideshow](https://github.com/CSS-Tricks/AnythingSlider/wiki/Slideshow-Options) , [Callbacks](https://github.com/CSS-Tricks/AnythingSlider/wiki/Callbacks-and-Events) , [[Video]], [[Audio]], [[FX]] , [Interactivity](https://github.com/CSS-Tricks/AnythingSlider/wiki/Interactivity-and-Miscellaneous-Options) ) | [[Themes]] | [Change](https://github.com/CSS-Tricks/AnythingSlider/wiki/Change-log) | [[Credits]]
 
 * AnythingSlider comes with six included themes, but it should be relatively easy to modify a theme or create your own.
-* You can find [additional themes here](http://mottie.github.com/AnythingSlider-Themes/).
+* You can find [additional themes here](http://css-tricks.github.com/AnythingSlider-Themes/).
 * This page will cover the elements and classes that are added to every AnythingSlider
 
 #Layout
@@ -226,7 +226,7 @@ This is the AnythingSlider markup after the plugin has initialized (comments add
 
 * But once the plugin has initialized, the width or height (if the `vertical` option is true) will be adjusted to include all of the panels.
 * For Opera, a `max-width` of `32766px` is applied in the css. If the slider is wider, the slides will wrap to the next line. If you don't care about Opera, then remove this limitation.
-* In the [fade transition FX demo](http://jsfiddle.net/Mottie/Cm479/2031/), this background color is set to black to prevent the flash of white seen while switching slides -  setting the anythingWindow background color would work as well.
+* In the [fade transition FX demo](http://jsfiddle.net/Mottie/ycUB6/37/), this background color is set to black to prevent the flash of white seen while switching slides -  setting the anythingWindow background color would work as well.
 
 ## panel
 * This class is applied to all of the immediate children of anythingBase (LI's in the example shown above).
@@ -313,4 +313,4 @@ This is the AnythingSlider markup after the plugin has initialized (comments add
 * In the supplied themes, the disabled class sets display to none, but you can change this to diminish the opacity if so desired.
 
 ***
-Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](https://github.com/ProLoser/AnythingSlider/wiki/Appearance-Options) , [Navigation](https://github.com/ProLoser/AnythingSlider/wiki/Navigation-options) , [Slideshow](https://github.com/ProLoser/AnythingSlider/wiki/Slideshow-Options) , [Callbacks](https://github.com/ProLoser/AnythingSlider/wiki/Callbacks-and-Events) , [[Video]], [[Audio]], [[FX]] , [Interactivity](https://github.com/ProLoser/AnythingSlider/wiki/Interactivity-and-Miscellaneous-Options) ) | [[Themes]] | [Change](https://github.com/ProLoser/AnythingSlider/wiki/Change-log) | [[Credits]]
+Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](https://github.com/CSS-Tricks/AnythingSlider/wiki/Appearance-Options) , [Navigation](https://github.com/CSS-Tricks/AnythingSlider/wiki/Navigation-options) , [Slideshow](https://github.com/CSS-Tricks/AnythingSlider/wiki/Slideshow-Options) , [Callbacks](https://github.com/CSS-Tricks/AnythingSlider/wiki/Callbacks-and-Events) , [[Video]], [[Audio]], [[FX]] , [Interactivity](https://github.com/CSS-Tricks/AnythingSlider/wiki/Interactivity-and-Miscellaneous-Options) ) | [[Themes]] | [Change](https://github.com/CSS-Tricks/AnythingSlider/wiki/Change-log) | [[Credits]]

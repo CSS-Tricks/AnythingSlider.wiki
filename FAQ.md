@@ -1,4 +1,4 @@
-Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](https://github.com/ProLoser/AnythingSlider/wiki/Appearance-Options) , [Navigation](https://github.com/ProLoser/AnythingSlider/wiki/Navigation-options) , [Slideshow](https://github.com/ProLoser/AnythingSlider/wiki/Slideshow-Options) , [Callbacks](https://github.com/ProLoser/AnythingSlider/wiki/Callbacks-and-Events) , [[Video]], [[Audio]], [[FX]] , [Interactivity](https://github.com/ProLoser/AnythingSlider/wiki/Interactivity-and-Miscellaneous-Options) ) | [[Themes]] | [Change](https://github.com/ProLoser/AnythingSlider/wiki/Change-log) | [[Credits]]
+Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](https://github.com/CSS-Tricks/AnythingSlider/wiki/Appearance-Options) , [Navigation](https://github.com/CSS-Tricks/AnythingSlider/wiki/Navigation-options) , [Slideshow](https://github.com/CSS-Tricks/AnythingSlider/wiki/Slideshow-Options) , [Callbacks](https://github.com/CSS-Tricks/AnythingSlider/wiki/Callbacks-and-Events) , [[Video]], [[Audio]], [[FX]] , [Interactivity](https://github.com/CSS-Tricks/AnythingSlider/wiki/Interactivity-and-Miscellaneous-Options) ) | [[Themes]] | [Change](https://github.com/CSS-Tricks/AnythingSlider/wiki/Change-log) | [[Credits]]
 
 #**List of FAQ**
 
@@ -46,7 +46,7 @@ This is what happens when there is a javascript error and the browser stops proc
 
 This "flickering" is called the Flash Of Unstyled Content (or FOUC) and is common when css/js is kicking in during the initial page load of some websites. There are two methods you can use to prevent this:
 
-## *Method 1* ([Demo](http://jsfiddle.net/Mottie/Cm479/13/)) - Added to Version 1.7.11.5+
+## *Method 1* ([Demo](http://jsfiddle.net/Mottie/ycUB6/98/)) - Added to Version 1.7.11.5+
 
 Set the width, height and overflow of the UL in the css. The width and height should match the initial slider width and height. Best for those with javascript disabled. Here is an example, adjust the css width and height to match your dimensions:
 
@@ -65,7 +65,7 @@ HTML
 </ul>
 ```
 
-## *Method 2* ([Demo](http://jsfiddle.net/Mottie/Cm479/14/))
+## *Method 2* ([Demo](http://jsfiddle.net/Mottie/ycUB6/99/))
 
 Hide all but the first slide. AnythingSlider will automatically show the other slides because each LI gets the "panel" class which has "display: block". This is not an optimal solution for those with javascript disabled. Here is an example:
 
@@ -107,7 +107,7 @@ $(window).load(function(){
 
 #**<a name="delay">How do I make one slide last longer during the slideshow?</a>**
 
-## *Method 1* ([Demo](http://jsfiddle.net/Mottie/Cm479/15/))
+## *Method 1* ([Demo](http://jsfiddle.net/Mottie/ycUB6/100/))
 
 This code sets a "base" slideshow delay time, then adds additional time for the specific slides you choose in the "slideTimes" object. I used a very short slideshow time to make the differences more obvious.
 
@@ -133,7 +133,7 @@ $('#slider').anythingSlider({
 });
 ```
 
-## *Method 2* ([Demo](http://jsfiddle.net/Mottie/Cm479/16/))
+## *Method 2* ([Demo](http://jsfiddle.net/Mottie/ycUB6/101/))
 
 Here is another version provided by [Pubmem](http://pubmem.wordpress.com/) ([source](http://wowmotty.blogspot.com/2010/09/anythingslider.html?showComment=1308497287425#c6760234874839537754))
 
@@ -219,11 +219,11 @@ div.anythingSlider .anythingWindow {
 
 #**<a name="width">Why does my AnythingSlider malfunction after X number of slides?</a>**
 
-If the problem is when the slides are just past **10,000 pixels** from the start, then it is due to a [bug in jQuery](http://bugs.jquery.com/ticket/7193), which existed prior to version 1.5. It never returned a negative left value of more than 10,000 pixels. So for a short time the plugin was changed to use `scrollLeft` instead of `left` to bypass this issue, but that also had problems (see the next FAQ entry). So, if you have this issue (brought up in [issue #97](https://github.com/ProLoser/AnythingSlider/issues/97)), please upgrade to the newest jQuery and AnythingSlider versions.
+If the problem is when the slides are just past **10,000 pixels** from the start, then it is due to a [bug in jQuery](http://bugs.jquery.com/ticket/7193), which existed prior to version 1.5. It never returned a negative left value of more than 10,000 pixels. So for a short time the plugin was changed to use `scrollLeft` instead of `left` to bypass this issue, but that also had problems (see the next FAQ entry). So, if you have this issue (brought up in [issue #97](https://github.com/CSS-Tricks/AnythingSlider/issues/97)), please upgrade to the newest jQuery and AnythingSlider versions.
 
 ##**UPDATE: It appears the 32,766 pixel width limitation has finally been removed in Opera version 11.60 Build 1185!**
 
-If the problem occurs when the total width of all of your slides is over **32,766 pixels**, then it is because of Opera's total width restriction. Any slides that overflow this width will wrap to the next line. Try [this demo](http://jsfiddle.net/Mottie/Cm479/2619/embedded/result/) in Opera to see what happens. If you don't care about this issue in Opera, then you can remove this restriction by removing [these lines](https://github.com/ProLoser/AnythingSlider/blob/master/css/anythingslider.css#L20) from the "anythingslider.css" file:
+If the problem occurs when the total width of all of your slides is over **32,766 pixels**, then it is because of Opera's total width restriction. Any slides that overflow this width will wrap to the next line. Try [this demo](http://jsfiddle.net/Mottie/ycUB6/102/embedded/result/) in Opera to see what happens. If you don't care about this issue in Opera, then you can remove this restriction by removing [these lines](https://github.com/CSS-Tricks/AnythingSlider/blob/master/css/anythingslider.css#L20) from the "anythingslider.css" file:
 
 ```css
 /* Opera width restriction */
@@ -236,4 +236,4 @@ Update AnythingSlider to version 1.5.13+ to fix this issue! This problem was hap
 
 
 ***
-Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](https://github.com/ProLoser/AnythingSlider/wiki/Appearance-Options) , [Navigation](https://github.com/ProLoser/AnythingSlider/wiki/Navigation-options) , [Slideshow](https://github.com/ProLoser/AnythingSlider/wiki/Slideshow-Options) , [Callbacks](https://github.com/ProLoser/AnythingSlider/wiki/Callbacks-and-Events) , [[Video]], [[Audio]], [[FX]] , [Interactivity](https://github.com/ProLoser/AnythingSlider/wiki/Interactivity-and-Miscellaneous-Options) ) | [[Themes]] | [Change](https://github.com/ProLoser/AnythingSlider/wiki/Change-log) | [[Credits]]
+Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](https://github.com/CSS-Tricks/AnythingSlider/wiki/Appearance-Options) , [Navigation](https://github.com/CSS-Tricks/AnythingSlider/wiki/Navigation-options) , [Slideshow](https://github.com/CSS-Tricks/AnythingSlider/wiki/Slideshow-Options) , [Callbacks](https://github.com/CSS-Tricks/AnythingSlider/wiki/Callbacks-and-Events) , [[Video]], [[Audio]], [[FX]] , [Interactivity](https://github.com/CSS-Tricks/AnythingSlider/wiki/Interactivity-and-Miscellaneous-Options) ) | [[Themes]] | [Change](https://github.com/CSS-Tricks/AnythingSlider/wiki/Change-log) | [[Credits]]
