@@ -62,6 +62,7 @@ This new AnythingSlider is an attempt at bringing together the functionality of 
 * [Toggle Slideshow externally](http://jsfiddle.net/Mottie/ycUB6/72/).
 * [Save last page using localStorage](http://jsfiddle.net/Mottie/ycUB6/73/).
 * [jqzoom + AnythingSlider](http://jsfiddle.net/Mottie/ycUB6/74/) - You'll need to use this [modified version of jqzoom](https://github.com/Mottie/jqzoom) (see [issue #302](https://github.com/CSS-Tricks/AnythingSlider/issues/302)).
+* [Autoplay HTML5 video](http://jsfiddle.net/Mottie/ycUB6/495/) (Don't use the HTML5 autoplay attribute; see [this post](http://css-tricks.com/forums/discussion/19351/anythingslider-html-5-video-autoplay)).
 
 ##**Navigation**
 * [Custom, external navigation controls](http://jsfiddle.net/Mottie/ycUB6/75/).
