@@ -71,12 +71,13 @@ This new AnythingSlider is an attempt at bringing together the functionality of 
 * [Moving navigation controls](http://jsfiddle.net/Mottie/ycUB6/78/) using the "appendControlsTo" option.
 * [Moving controls and arrows](http://jsfiddle.net/Mottie/ycUB6/79/).
 * [One set of arrows controlling multiple sliders](http://jsfiddle.net/Mottie/ycUB6/80/).
+* [One set of navigation controlling multiple sliders](http://jsfiddle.net/Mottie/ycUB6/669/) (see [issue #428](https://github.com/CSS-Tricks/AnythingSlider/issues/428)).
 * [Add Prev & Next buttons](http://jsfiddle.net/Mottie/ycUB6/81/) with the navigation controls.
-* [Fading Thumbnails & tooltips](http://jsfiddle.net/Mottie/ycUB6/82/)- see [issue #255](https://github.com/CSS-Tricks/AnythingSlider/issues/255).
+* [Fading Thumbnails & tooltips](http://jsfiddle.net/Mottie/ycUB6/82/) (see [issue #255](https://github.com/CSS-Tricks/AnythingSlider/issues/255)).
 * Greyscale thumbnails:
   * Using [css](http://jsfiddle.net/Mottie/ycUB6/83/) only.
   * Using the "slideComplete" [callback](http://jsfiddle.net/Mottie/ycUB6/84/) (see [issue #86](https://github.com/CSS-Tricks/AnythingSlider/issues/86)).
-* [Hiding the arrow buttons](http://jsfiddle.net/Mottie/ycUB6/85/) when on the first or last slide.
+* [Hiding the arrow buttons](http://jsfiddle.net/Mottie/ycUB6/667/) when on the first or last slide (updated to show arrow css).
 * Custom Hash Tags, using [panel ID](http://jsfiddle.net/Mottie/ycUB6/86/) &amp; [header ID inside the panel](http://jsfiddle.net/Mottie/ycUB6/87/) (prefix added to ID to prevent page jump on hash change) - updated 6/26/12.
 * [Navigate using jQuery UI Slider](http://jsfiddle.net/Mottie/ycUB6/88/).
 * [Navigate using links inside the slider](http://jsfiddle.net/Mottie/ycUB6/90/) - external links still work.
