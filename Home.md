@@ -38,6 +38,7 @@ This new AnythingSlider is an attempt at bringing together the functionality of 
   * [without FX extension](http://jsfiddle.net/Mottie/ycUB6/38/) (thanks [samf3](https://github.com/samf3)!).
   * [without FX and using fadeTo](http://jsfiddle.net/Mottie/ycUB6/39/) (thanks [hubsmile](https://github.com/hubsmile)!). See [this issue](https://github.com/CSS-Tricks/AnythingSlider/issues/251) for more details on how/why to use it.
 * [Multiple slides](http://jsfiddle.net/Mottie/ycUB6/40/).
+* [Multiple slides based on browser width](http://jsfiddle.net/Mottie/ycUB6/670/).
 * [Expanding](http://jsfiddle.net/Mottie/ycUB6/41/) width &amp; height.
 * [Vertical Scrolling](http://jsfiddle.net/Mottie/ycUB6/42/).
 * [One image span two slides](http://jsfiddle.net/Mottie/ycUB6/43/).
