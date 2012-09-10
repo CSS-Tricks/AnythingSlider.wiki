@@ -31,14 +31,13 @@ This new AnythingSlider is an attempt at bringing together the functionality of 
 ##**Appearance**
 * [External Captions](http://jsfiddle.net/Mottie/ycUB6/34/).
 * [Popup Captions](http://jsfiddle.net/Mottie/ycUB6/35/).
-
 * Fade Transition:
   * [true cross-fade](http://jsfiddle.net/Mottie/ycUB6/36/) (version 1.8+).
   * [with FX extension](http://jsfiddle.net/Mottie/ycUB6/37/) (see the [post](http://css-tricks.com/forums/discussion/5071/anything-slider-help-change-animation-to-fade/) asking about it) - formatting change in v1.7.11.
   * [without FX extension](http://jsfiddle.net/Mottie/ycUB6/38/) (thanks [samf3](https://github.com/samf3)!).
   * [without FX and using fadeTo](http://jsfiddle.net/Mottie/ycUB6/39/) (thanks [hubsmile](https://github.com/hubsmile)!). See [this issue](https://github.com/CSS-Tricks/AnythingSlider/issues/251) for more details on how/why to use it.
 * [Multiple slides](http://jsfiddle.net/Mottie/ycUB6/40/).
-* [Multiple slides based on browser width](http://jsfiddle.net/Mottie/ycUB6/670/).
+* [Multiple slides based on browser width](http://jsfiddle.net/Mottie/ycUB6/670/) (see [issue #414](https://github.com/CSS-Tricks/AnythingSlider/issues/414)).
 * [Expanding](http://jsfiddle.net/Mottie/ycUB6/41/) width &amp; height.
 * [Vertical Scrolling](http://jsfiddle.net/Mottie/ycUB6/42/).
 * [One image span two slides](http://jsfiddle.net/Mottie/ycUB6/43/).
