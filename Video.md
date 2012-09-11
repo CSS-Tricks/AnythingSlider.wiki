@@ -15,7 +15,7 @@ Sections: <a href="#options">Video options</a> | <a href="#using">Using the Exte
 ## resumeOnVisible (true)
 * When true, the video will resume playing but only if it was previously paused; except for the known issue with YouTube iframes.
 * If false, the video remains paused when the video comes back into view.
-* There is one exception. When AnythingSlider has the `mode` option set to fade, setting this option to `false` will use jQuery's `fadeOut` function. Once the fadeOut animation has completed, the panel is set to `display: none`. This will reset any embedded objects within the slide, such as videos or embedded games.
+* There is one exception. When AnythingSlider has the `mode` option set to fade, setting this option to `false` will use jQuery's `fadeOut` function. Once the fadeOut animation has completed, the panel is set to `display: none`. This will reset any embedded objects within the slide, such as videos or embedded games. See [this demo](http://jsfiddle.net/Mottie/ycUB6/679/).
 
 <a name="addwmodetoobject"></a>
 ## addWmodeToObject ("opaque")
