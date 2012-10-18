@@ -84,6 +84,7 @@ This new AnythingSlider is an attempt at bringing together the functionality of 
 * [Navigate on hovering over external links](http://jsfiddle.net/Mottie/ycUB6/91/) - using "mousemove" to trigger the change.
 * [Stop tabs from changing slides](http://jsfiddle.net/Mottie/ycUB6/92/) - done by adding `tabindex="-1"` to non-visible focusable elements.
 * [Duplicate Navigation at the top](http://jsfiddle.net/ycUB6/1540/) - from [CSS-Tricks forums](http://css-tricks.com/forums/discussion/19841/anythingslider-possible-2-menus).
+* [Make the arrows the same height as the window](http://jsfiddle.net/Mottie/ycUB6/2057/).
 
 #**Features**
 * Panels are HTML Content (can be anything).
