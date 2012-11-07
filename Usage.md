@@ -1,11 +1,20 @@
 Wiki: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] ( [Appearance](https://github.com/CSS-Tricks/AnythingSlider/wiki/Appearance-Options) , [Navigation](https://github.com/CSS-Tricks/AnythingSlider/wiki/Navigation-options) , [Slideshow](https://github.com/CSS-Tricks/AnythingSlider/wiki/Slideshow-Options) , [Callbacks](https://github.com/CSS-Tricks/AnythingSlider/wiki/Callbacks-and-Events) , [[Video]], [[Audio]], [[FX]] , [Interactivity](https://github.com/CSS-Tricks/AnythingSlider/wiki/Interactivity-and-Miscellaneous-Options) ) | [[Themes]] | [Change](https://github.com/CSS-Tricks/AnythingSlider/wiki/Change-log) | [[Credits]]
 
+Sections: <a href="#update">Update Slider</a> | <a name="#updateoption">Update Options</a> | 
+<a href="#get">Get</a>/<a href="#set">set</a> current slide | 
+<a href="#externalslideshowcontrol">External Slideshow Controls</a> |
+<a href="#extending">Extending</a>
+<a href="#callbacks">Callback functions</a>
+<a href="#callbackarguments">Callback Arguments</a> |
+<a href="#formattingnav">Formatting Navigation Text</a>
+
 Notes:
 * This documentation will try to show different methods to accomplish the same thing.
   * The built-in shortcut methods allow calling the plugin directly: `$('#slider').anythingSlider(1); // go to page 1`
   * The API object allows greater customization: `$('#slider').data('AnythingSlider').gotoPage(1, true); // go to page 1, but allow the slideshow to continue playing`
   * The above two methods are intermingled in this documentation
 
+<a name="update"></a>
 ## Updating the Slider (content added or removed)
 
 * Any options added inside the anythingSlider call will be ignored.
@@ -17,12 +26,35 @@ Notes:
   .anythingSlider(); // update the slider
 ```
 
+<a name="updateoptions"></a>
+## Updating a slider option
+
+* Almost all of the options can be modified on the fly using the API. To access the API get the AnythingSlider data object as follows:
+
+    ```javascript
+    // get the AnythingSlider data object
+    var api = $('#slider').data('AnythingSlider');
+    ```
+
+* To modify an option, target the api options. But note that some options will require an update before they take effect. Sorry, there isn't an extensive list of which options do or don't need AnythingSlider to be updated.
+
+    ```javascript
+    // change slideshow delay
+    api.options.delay = 5000;
+    // update the slider, if needed (not needed for a delay change)
+    // api.updateSlider();
+    ```
+
+* The api also gives you access to <a href="#externalslideshowcontrol">External Slideshow Controls</a> and <a href="#callbackarguments">Callback Arguments</a>.
+
+<a name="get"></a>
 ## Getting current slide:
 
 ```javascript
 $('#slider1').data('AnythingSlider').currentPage; // returns page #
 ```
 
+<a name="set"></a>
 ## Setting current slide:
 
 ### *External link example*
@@ -102,6 +134,7 @@ var targetID = '#info1',
 slider.anythingSlider( plugin.$items.index( target ) );
 ```
 
+<a name="externalslideshowcontrol"></a>
 ## External Slideshow Control
 
 ```javascript
@@ -113,11 +146,13 @@ $('#slider').data('AnythingSlider').goForward(true);  // go forward one slide & 
 $('#slider').data('AnythingSlider').goBack(true);     // go back one slide & continue the slideshow
 ```
 
+<a name="extending">Extending</a>
 ## Extending - Event Hooks 
 
+<a name="callbacks"></a>
 ### *Callback Functions*
 
-*Note: Changed bind function returned arguments to make more straightforward values available, see callback arguments below.*
+*Note: Changed bind function returned arguments to make more straightforward values available, see <a href="#callbackarguments">callback arguments</a> below.*
 
 * `before_initialize` (`onBeforeInitialize`) - triggered right after creating the anythingSlider object. Please read the note specific to this callback below.
 * `initialized` (`onInitialized`) - triggered after creating the anythingSlider object.
@@ -137,6 +172,7 @@ Please note that at when the `onBeforeInitialize` event triggers/callback is cal
 
 That's it! If you want to use some anythingSlider functionalities, you probably want to wait for the initialization to be completed (and register to the event `initialized` or use the `onInitialized` option).
 
+<a name="callbacks"></a>
 ### *Binding to Events and using Callbacks:*
 
 You can bind to any of the custom event triggers as follows (see this page source for another example):
@@ -165,6 +201,7 @@ $('#slider').anythingSlider({
 });
 ```
 
+<a name="callbackarguments"></a>
 ### *Callback Arguments*
 
 Examples are if you use "slider" in the callback function, e.g. `function(slider){...}`, or in the trigger function, e.g. `function(e, slider){...}`
@@ -182,6 +219,7 @@ Examples are if you use "slider" in the callback function, e.g. `function(slider
 
 ** **NOTE**: For a more complete list of callback arguments, please refer to the [Callbacks and Events](https://github.com/CSS-Tricks/AnythingSlider/wiki/Callbacks-and-Events#wiki-arguments) page.
 
+<a name="formattingnav"></a>
 ## Formatting Navigation Text
 
  To use the `navigationFormatter` option, you must have a function that accepts two parameters, and returns a string of HTML text. See the [navigation](Navigation-Options) wiki page for more examples.
