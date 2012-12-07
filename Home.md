@@ -44,6 +44,7 @@ This new AnythingSlider is an attempt at bringing together the functionality of 
 * [Centering a slider](http://jsfiddle.net/Mottie/ycUB6/44/) (horizontally &amp; vertically; [css from here](http://css-tricks.com/14745-centering-in-the-unknown/)).
 * [Centering images inside the slider](http://jsfiddle.net/Mottie/ycUB6/45/) (horizontally &amp; vertically; [css from here](http://css-tricks.com/14745-centering-in-the-unknown/)).
 * [Add a timer bar](http://jsfiddle.net/Mottie/ycUB6/46/) (see [issue #402](https://github.com/CSS-Tricks/AnythingSlider/issues/402)).
+* [Animating an element from top to bottom](http://jsfiddle.net/Mottie/ycUB6/3259/) (without using the FX extension; see [this question](http://stackoverflow.com/questions/13750169/anythingslider-with-custom-fx-the-fx-object-to-be-inserted-from-the-left-but-l)).
 
 ##**Functionality**
 * [Activate/Deactive](http://jsfiddle.net/Mottie/ycUB6/47/) (see [issue #85](https://github.com/CSS-Tricks/AnythingSlider/issues/85)).
