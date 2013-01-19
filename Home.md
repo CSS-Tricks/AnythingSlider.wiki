@@ -27,6 +27,7 @@ This new AnythingSlider is an attempt at bringing together the functionality of 
 * [FX extension](http://css-tricks.github.com/AnythingSlider/demos.html) (Special FX).
 
 ##**Appearance**
+* Change slideshow delay for different slides (also in the [FAQ](https://github.com/CSS-Tricks/AnythingSlider/wiki/FAQ#wiki-delay)): [Method 1](http://jsfiddle.net/Mottie/ycUB6/100/) / [Method 2](http://jsfiddle.net/Mottie/ycUB6/101/).
 * [External Captions](http://jsfiddle.net/Mottie/ycUB6/34/).
 * [Popup Captions](http://jsfiddle.net/Mottie/ycUB6/35/).
 * Fade Transition:
