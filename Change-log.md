@@ -1,3 +1,18 @@
+&nbsp;
+# Versions 1.8.10 to 1.8.13
+
+* New version, just to register with the [jquery plugin registry](http://plugins.jquery.com/).
+
+# Version 1.8.9
+
+* Removed code that clears the height of the outer wrapper when using the `expand` option. Fixes [issue #476](https://github.com/CSS-Tricks/AnythingSlider/issues/476).
+
+# Version 1.8.8
+
+* More `hashTag` option tweaks:
+  * The current panel can no longer be set via the hash when the `hashTags` option is set to `false`.
+  * This prevents errors when using other history plugins. Fixes [issue #432](https://github.com/CSS-Tricks/AnythingSlider/issues/432).
+
 # Version 1.8.7
 
 * Fixed hash tag issues.
@@ -117,7 +132,6 @@
 * Commented out the `appendForwardTo`, `appendBackTo`, `appendControlsTo`, `appendNavigationTo` and `appendStartStopTo` options from the plugin to reduce the size of the minified version. These options were set to null as placeholders in the code. They should continue to function as before.
 * General code cleanup to reduce the size of the minified version.
 * Fixed an issue with the exactPage variable, utilized by the FX extension, as mentioned in [issue #233](https://github.com/CSS-Tricks/AnythingSlider/issues/233).
-
 
 # Version 1.7.20
 
