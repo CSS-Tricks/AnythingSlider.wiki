@@ -86,6 +86,7 @@ This new AnythingSlider is an attempt at bringing together the functionality of 
 * [Stop tabs from changing slides](http://jsfiddle.net/Mottie/ycUB6/92/) - done by adding `tabindex="-1"` to non-visible focusable elements.
 * [Duplicate Navigation at the top](http://jsfiddle.net/ycUB6/1540/) - from [CSS-Tricks forums](http://css-tricks.com/forums/discussion/19841/anythingslider-possible-2-menus).
 * [Make the arrows the same height as the window](http://jsfiddle.net/Mottie/ycUB6/2057/).
+* [Show preview thumbnails of the next/previous slide when hovering the arrows](http://jsfiddle.net/Mottie/ycUB6/4045/) (also at [codepen](http://codepen.io/Mottie/pen/xLAhe)) - see [this post](http://css-tricks.com/forums/discussion/22191/anythingslider-building-a-bbc-like-navigation) in the CSS-Tricks forums.
 
 #**Features**
 * Panels are HTML Content (can be anything).
