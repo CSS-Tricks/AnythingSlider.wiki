@@ -16,6 +16,10 @@ This new AnythingSlider is an attempt at bringing together the functionality of 
 * WordPress: [Free](http://wordpress.org/extend/plugins/anythingslider-for-wordpress/) & [Licensed](http://codecanyon.net/item/wordpress-anything-slider-banner-manager/229507)
 * [Joomla 2.5 Mod](https://github.com/CSS-Tricks/mod_anythingslider) (original [Joomla Module](http://www.dnote.nl/index.php?option=com_content&view=article&id=40&Itemid=33), Last updated 6/2010; for AnythingSlider v1.2.1)
 
+#**Useful Additions**
+* [AnythingSlider Themes](http://css-tricks.github.com/AnythingSlider-Themes) ([repo](https://github.com/CSS-Tricks/AnythingSlider-Themes)).
+* [AnythigSlider FX Builder](http://css-tricks.github.com/AnythingSlider-Fx-Builder/) ([repo](https://github.com/CSS-Tricks/AnythingSlider-Fx-Builder)).
+
 #**Demos**
 
 ##**Main Demos**
@@ -25,6 +29,7 @@ This new AnythingSlider is an attempt at bringing together the functionality of 
 * [Expanding](http://css-tricks.github.com/AnythingSlider/expand.html) (shows how the slider will expand).
 * [Video extension](http://css-tricks.github.com/AnythingSlider/video.html).
 * [FX extension](http://css-tricks.github.com/AnythingSlider/demos.html) (Special FX).
+* [CSS3](http://css-tricks.github.com/AnythingSlider/css3.html) demo using the FX extension with the [animate.css](http://daneden.me/animate/) library.
 
 ##**Appearance**
 * Change slideshow delay for different slides (also in the [FAQ](https://github.com/CSS-Tricks/AnythingSlider/wiki/FAQ#wiki-delay)): [Method 1](http://jsfiddle.net/Mottie/ycUB6/100/) / [Method 2](http://jsfiddle.net/Mottie/ycUB6/101/).
