@@ -93,6 +93,7 @@ This new AnythingSlider is an attempt at bringing together the functionality of 
 * [Make the arrows the same height as the window](http://jsfiddle.net/Mottie/ycUB6/2057/).
 * [Show preview thumbnails of the next/previous slide when hovering the arrows](http://jsfiddle.net/Mottie/ycUB6/4045/) (also at [codepen](http://codepen.io/Mottie/pen/xLAhe)) - see [this post](http://css-tricks.com/forums/discussion/22191/anythingslider-building-a-bbc-like-navigation) in the CSS-Tricks forums.
 * [Add clicky noise to arrows](http://jsfiddle.net/Mottie/ycUB6/4144/).
+* [Play multiple sliders sequentially](http://jsfiddle.net/Mottie/ycUB6/4163/).
 
 #**Features**
 * Panels are HTML Content (can be anything).
