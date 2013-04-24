@@ -1,6 +1,6 @@
-Sections: <a href="#options">Video options</a> | <a href="#using">Using the Extension</a> | <a href="#jwplayer">JW Player</a> | <a href="#flowplayer">Flow Player</a> | <a href="#noext">HTML5 video (no extension)</a> | <a href="#addplayer">Add player to extension</a>
+Sections: <a href="#options">Core Video options</a> | <a href="#extoptions">Video Extension options</a> | <a href="#using">Using the Extension</a> | <a href="#jwplayer">JW Player</a> | <a href="#flowplayer">Flow Player</a> | <a href="#noext">HTML5 video (no extension)</a> | <a href="#addplayer">Add player to extension</a>
 
-# **<a name="options">Video Options</a>**
+# **<a name="options">Core Video Options</a>**
 
 <a name="resumeonvideoend"></a>
 ## resumeOnVideoEnd (true)
@@ -15,17 +15,52 @@ Sections: <a href="#options">Video options</a> | <a href="#using">Using the Exte
 * If false, the video remains paused when the video comes back into view.
 * There is one exception. When AnythingSlider has the `mode` option set to fade, setting this option to `false` will use jQuery's `fadeOut` function. Once the fadeOut animation has completed, the panel is set to `display: none`. This will reset any embedded objects within the slide, such as videos or embedded games. See [this demo](http://jsfiddle.net/Mottie/ycUB6/679/).
 
-<a name="addwmodetoobject"></a>
-## addWmodeToObject ("opaque")
-* If your slider has an embedded object, the script will automatically add a wmode parameter with this setting
-* Change this option to `"transparent"` if you have images or elements that overlap the video.
-
 <a name="isvideoplaying"></a>
 ## isVideoPlaying (function(base){ return false; })
 * This function gets replaced by the video extension, but you can add your own custom function if you aren't using the video extension and want to pause the slideshow under certain conditions.
 * The function must return true if the video is playing. When it does the slideshow pause.
 * The function must return false before the slideshow will continue to play.
 * This function is called at an interval that is half of the `delay` option value (e.g. if `delay` is `3000`, the interval will be `1500` milliseconds).
+
+<a name="addwmodetoobject"></a>
+## addWmodeToObject ("opaque")
+* This option has been **deprecated** it has been replaced by the anythingSliderVideo option `wmode`
+* If your slider has an embedded object, the script will automatically add a wmode parameter with this setting
+* Change this option to `"transparent"` if you have images or elements that overlap the video.
+
+# **<a name="extoptions">Video Extension Options</a>** (new v1.9)
+
+<a name="resumeonvideoend"></a>
+## videoId ("asvideo")
+* This option contains the ID prefix added to each video set up by the video extension.
+* An id is needed for most video apis.
+* The suffix added to this is a number which increments with each supported video on the page.
+
+<a name="wmode"></a>
+## wmode ("opaque")
+* This option replaces the `addWmodeToObject` option set in the AnythingSlider plugin core.
+* It is used to set the wmode of both embedded and iframe videos.
+* Embedded objects have [numerous wmode settings](http://helpx.adobe.com/flash/kb/flash-object-embed-tag-attributes.html#main_Browser_support_for_Window_Mode__wmode__values), which are likely ignored in iframe and HTML5 video.
+
+<a name="youtubeautoload"></a>
+## youtubeAutoLoad (true)
+* When this option is `true`, if YouTube iframe videos are included within AnythingSlider, it will automatically load the YouTube iframe API from [http://www.youtube.com/iframe_api](http://www.youtube.com/iframe_api).
+* Setting this option to `false`, you will need to manually load (include the iframe api in the document head) if the YouTube iframe video is expected to pause &amp; play as expected.
+
+<a name="youtubeparams"></a>
+## youtubeParams
+* When YouTube iframes are within the slider, the YouTube iframe api is loaded and rebuilds the iframe using the parameters from this option
+* Default parameters include:
+
+    ```javascript
+    youtubeParams   : {
+      modestbranding : 1, // only show the transparent YouTube logo when hovering over the video
+      iv_load_policy : 3, // hide annotations
+      fs : 1              // allow fullscreen
+    }
+    ```
+
+* Add any of the available iframe parameters (playlists, etc) found in [this reference](https://developers.google.com/youtube/player_parameters#Parameters).
 
 # **<a name="using">Using the Video Extension</a>**
 
@@ -36,7 +71,7 @@ If you include the video extension script in the header of your page, it is set 
 <script src="js/jquery.anythingslider.video.js"></script>
 ```
 
-By default, the video extension works with HTML5, Vimeo and YouTube videos but please refer to the compatibility table on the [video demo page](http://css-tricks.github.com/AnythingSlider/) for supported formats and other problems.
+By default, the video extension works with HTML5, Vimeo and YouTube videos but please refer to the compatibility table on the [video demo page](http://css-tricks.github.io/AnythingSlider/video.html) for supported formats and other problems.
 
 # **<a name="jwplayer">JW Player</a>**
 
@@ -121,7 +156,7 @@ $('#slider').anythingSlider({
   },
   // *********** Video ***********
   // this DOES NOTHING because JW player is set up outside of AnythingSlider, use SWFObject if you need to
-  addWmodeToObject: "opaque",
+  addWmodeToObject: "opaque", // deprecated option anyway ;)
   // return true if video is playing or false if not
   isVideoPlaying: function(slider) {
     if (jwplayer) {
@@ -198,7 +233,7 @@ $('#slider').anythingSlider({
 
   // *********** Video ***********
   // this DOES NOTHING because flowplayer is set up outside of AnythingSlider
-  addWmodeToObject: "opaque",
+  addWmodeToObject: "opaque", // deprecated option anyway ;)
 
   // return true if video is playing or false if not
   isVideoPlaying: function(slider) {
