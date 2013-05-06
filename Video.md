@@ -1,4 +1,4 @@
-Sections: <a href="#options">Core Video options</a> | <a href="#extoptions">Video Extension options</a> | <a href="#using">Using the Extension</a> | <a href="#jwplayer">JW Player</a> | <a href="#flowplayer">Flow Player</a> | <a href="#noext">HTML5 video (no extension)</a> | <a href="#addplayer">Add player to extension</a>
+Sections: <a href="#options">Core Video options</a> | <a href="#extoptions">Video Extension options</a> | <a href="#using">Using the Extension</a> | <a href="#jwplayer">JW Player</a> | <a href="#flowplayer">Flow Player</a> | <a href="#noext">HTML5 video (no extension)</a> | <a href="#videojs">VideoJS</a> | <a href="#addplayer">Add player to extension</a>
 
 # **<a name="options">Core Video Options</a>**
 
@@ -279,6 +279,74 @@ $('#slider').anythingSlider({
 ```
 
 *Note*: the `onSlideComplete` callback is the only callback without an event "e" variable available.
+
+# **<a name="videojs">VideoJS</a>**
+
+Check out [this demo](http://jsfiddle.net/Mottie/ycUB6/5641/) showing you how to control a VideoJS video. The code will use the slide init and complete callbacks to pause or play the video. It will also pause the slideshow while the video is playing.
+
+But first, make sure you load in the videoJS code in the head of your document - [download both from here](http://videojs.com/).
+
+```html
+<link href="http://vjs.zencdn.net/c/video-js.css" rel="stylesheet">
+<script src="http://vjs.zencdn.net/c/video.js"></script>
+```
+
+Now set up the videos in the slider. Make sure you include an id for the video and the class name `video-js`.
+
+```html
+<ul id="slider">
+  <li>
+    <video id="my_video_1" class="video-js vjs-default-skin" controls preload="none" width="320" height="240" data-setup="{}">
+      <source src="video/movie.ogg" type="video/ogg"/>
+      <source src="movie.mp4" type="video/mp4"/>
+      <source src="movie.webm" type="video/webm"/>
+      Your browser does not support the video tag. But you could include an iframe/embeded video here.
+    </video>
+  </li>
+</ul>
+```
+
+Now we just need to set up a "list" of videos within the slider(s). Make sure the ID on the left of the colon matchs the ID inside the videojs code on the right:
+
+```js
+var myPlayer = {
+    "my_video_1" : _V_("my_video_1"),
+    "my_video_2" : _V_("my_video_2")
+};
+```
+
+Now we can set up AnythingSlider:
+
+```js
+$('#slider').anythingSlider({
+    // pause ALL videos when changing slides
+    onSlideInit: function (e, slider) {
+        for (var vid in myPlayer) {
+            myPlayer[vid].pause();
+        }
+    },
+    // Only play a paused video when a slide comes into view
+    onSlideComplete: function (slider) {
+        // the video gets wrapped in a div with the same ID
+        var video = slider.$currentPage.find('div.video-js'),
+            vid = video.attr('id');
+        // check if video exists & check if paused
+        if (video.length && myPlayer[vid] && myPlayer[vid].paused()) {
+            // if already completed, the time resets to zero like the video was paused at the beginning
+            myPlayer[vid].play();
+        }
+    },
+    // return true if video is playing or false if not
+    isVideoPlaying: function (slider) {
+        var video = slider.$currentPage.find('div.video-js'),
+            vid = video.attr('id');
+        if (video.length && myPlayer[vid] && !myPlayer[vid].paused()) {
+            return true;
+        }
+        return false;
+    }
+});
+```
 
 # **<a name="addplayer">Add a player to the video extension</a>**
 
