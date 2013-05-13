@@ -1,5 +1,3 @@
-# Navigation
-
 * [[Home]]
 * [[FAQ]]
 * [[Setup]]
