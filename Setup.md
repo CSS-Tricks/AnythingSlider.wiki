@@ -109,29 +109,29 @@ $('#slider')
 
 ```html
 <!-- jQuery (required) -->
-<script type="text/javascript" src="http://ajax.googleapis.com/ajax/libs/jquery/1.6/jquery.min.js"></script>
+<script src="http://ajax.googleapis.com/ajax/libs/jquery/1.9.1/jquery.min.js"></script>
 
 <!-- Optional plugins -->
-<script type="text/javascript" src="js/jquery.easing.1.2.js"></script>
-<script type="text/javascript" src="js/swfobject.js"></script>
+<script src="js/jquery.easing.1.2.js"></script>
+<script src="js/swfobject.js"></script>
 
 <!-- Anything Slider -->
-<link rel="stylesheet" href="css/anythingslider.css" type="text/css" media="screen" />
-<script type="text/javascript" src="js/jquery.anythingslider.js"></script>
+<link rel="stylesheet" href="css/anythingslider.css">
+<script src="js/jquery.anythingslider.js"></script>
 
 <!-- Add the stylesheet(s) you are going to use here. All stylesheets are included below, remove the ones you don't use. -->
-<link rel="stylesheet" href="css/theme-metallic.css" type="text/css" media="screen" />
-<link rel="stylesheet" href="css/theme-minimalist-round.css" type="text/css" media="screen" />
-<link rel="stylesheet" href="css/theme-minimalist-square.css" type="text/css" media="screen" />
-<link rel="stylesheet" href="css/theme-construction.css" type="text/css" media="screen" />
-<link rel="stylesheet" href="css/theme-cs-portfolio.css" type="text/css" media="screen" />
+<link rel="stylesheet" href="css/theme-metallic.css">
+<link rel="stylesheet" href="css/theme-minimalist-round.css">
+<link rel="stylesheet" href="css/theme-minimalist-square.css">
+<link rel="stylesheet" href="css/theme-construction.css">
+<link rel="stylesheet" href="css/theme-cs-portfolio.css">
 
 <!-- AnythingSlider optional extensions -->
 <script src="js/jquery.anythingslider.fx.js"></script>
 <script src="js/jquery.anythingslider.video.js"></script>
 
 <!-- Required -->
-<script type="text/javascript">
+<script>
 $(function(){
  $('#slider')
    .anythingSlider() // add any non-default options here

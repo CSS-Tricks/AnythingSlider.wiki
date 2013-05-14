@@ -64,11 +64,40 @@ Sections: <a href="#options">Core Video options</a> | <a href="#extoptions">Vide
 
 # **<a name="using">Using the Video Extension</a>**
 
-If you include the video extension script in the header of your page, it is set up to automatically initialize once the window has completely loaded. You may see the video reset/reload at this point because the script needs to update the video to activate the javascript interface (API).
+Include the video extension script in the header of your page after loading the AnythingSlider script. Then initialize both - the video extension prior to v1.9 automatically initialized on page load.
 
 ```html
+<!-- Anything Slider -->
+<link rel="stylesheet" href="css/anythingslider.css" media="screen" />
+<script type="text/javascript" src="js/jquery.anythingslider.js"></script>
+
 <!-- AnythingSlider video extension; optional, but needed to control video pause/play -->
 <script src="js/jquery.anythingslider.video.js"></script>
+<script>
+$(function(){
+  $('#slider')
+    .anythingSlider({
+      /* include AnythingSlider options */
+    })
+    // initialize the video extension, as desired (new v1.9)
+    .anythingSliderVideo({
+      // video id prefix; suffix from $.fn.anythingSliderVideo.videoIndex
+      videoId         : 'asvideo',
+      // this option replaces the `addWmodeToObject` option in the main plugin
+      wmode           : "opaque",
+      // auto load YouTube api script
+      youtubeAutoLoad : true,
+      // YouTube iframe parameters, for a full list see:
+      // https://developers.google.com/youtube/player_parameters#Parameters
+      youtubeParams   : {
+        modestbranding : 1,
+        iv_load_policy : 3,
+        fs : 1,
+        wmode: 'opaque' // this is set by the wmode option above, so no need to include it here
+      }
+    });
+});
+</script>
 ```
 
 By default, the video extension works with HTML5, Vimeo and YouTube videos but please refer to the compatibility table on the [video demo page](http://css-tricks.github.io/AnythingSlider/video.html) for supported formats and other problems.
