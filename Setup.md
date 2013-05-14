@@ -90,6 +90,8 @@ $('#slider')
   .anythingSliderVideo({
     // video id prefix; suffix from $.fn.anythingSliderVideo.videoIndex
     videoId         : 'asvideo',
+    // this option replaces the `addWmodeToObject` option in the main plugin
+    wmode           : "opaque",
     // auto load YouTube api script
     youtubeAutoLoad : true,
     // YouTube iframe parameters, for a full list see:
