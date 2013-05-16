@@ -30,6 +30,12 @@ Sections: <a href="#options">Core Video options</a> | <a href="#extoptions">Vide
 
 # **<a name="extoptions">Video Extension Options</a>** (new v1.9)
 
+<a name="onVideoInitialized"></a>
+## onVideoInitialized (null)
+* This callback function is called after the video extension has initialized.
+* The function is passed a `base` parameter `function(base){}` which is the same as using `$('#slider').data('AnythingSlider')`.
+* All video functions are contained in `base.video` and video options are contained within `base.video.options`.
+
 <a name="resumeonvideoend"></a>
 ## videoId ("asvideo")
 * This option contains the ID prefix added to each video set up by the video extension.

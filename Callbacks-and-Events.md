@@ -47,6 +47,10 @@ Sections: <a href="#options">Callback options</a> | <a href="#arguments">API Arg
 ## onSlideComplete (null) | slide_complete
 * Called at the same time that the `slide_complete` event triggers which occurs after the slide animation has completed.
 
+<a name="onsliderresize"></a>
+## onSliderResize (null) | slideshow_resized
+* Called at the same time that the `slideshow_resized` event triggers which occurs whenever the slider has been resized, but only when the `expand` option is `true`.
+
 # **<a name="arguments">API Arguments</a>**
 
 When using any of the above callback functions/triggered events. These callback arguments will be available. If you name the callback argument "slider" as in the simplified examples below, then the listed arguments are available to use (use the callback examples for better examples).

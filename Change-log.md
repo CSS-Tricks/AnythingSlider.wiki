@@ -1,4 +1,26 @@
 &nbsp;
+
+# Version 1.9.1
+
+* Added `onVideoInitialized` callback to the video extension.
+  * This callback function is called after the video extension has initialized.
+
+      ```js
+      onVideoInitialized: function(slider){ }
+      ```
+
+  * The function is passed a `base` (aka `slider`) parameter which can also be obtained using `$('#slider').data('AnythingSlider')`.
+  * All video functions are contained in `slider.video` and video options are contained within `slider.video.options`.
+* Added `onSliderResize` callback & `slideshow_resized` event.
+  * This callback function is called whenever the slider resizes.
+  * The function/event is passed an `event` object and `base` parameter.
+
+      ```js
+      onSliderResize: function(event, slider){ }
+      ```
+
+  * Thanks to [wearetelescopic](https://github.com/wearetelescopic) for sharing.
+
 # Version 1.9.0
 
 * Core updates:
