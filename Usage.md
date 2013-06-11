@@ -39,6 +39,10 @@ Notes:
     ```javascript
     // change slideshow delay
     api.options.delay = 5000;
+    // the delay runs in a setInterval, so need to stop it, and restart it
+    // for the new delay setting to take effect
+    api.clearTimer(); 
+    api.startStop(true);
     // update the slider, if needed (not needed for a delay change)
     // api.updateSlider();
     ```
