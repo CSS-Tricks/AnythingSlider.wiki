@@ -139,9 +139,11 @@ Sections: <a href="#general">General</a> | <a href="#build">Build Components</a>
 * If false, the navigation arrows will not move. It's false by default because the metallic arrow theme looks odd when sliding out as it appears to wrap the slider.
 
 ## <a name="togglecontrols">toggleControls (false)</a>
-* If false, the control panel (navigation + play/stop button) will remain in place (location set in the CSS).
-* If true, the control panel will slide into view when the mouse has hovered over the slider, and hide when not hovered.
-* Also when true, the panel will also slide into view breifly then back out while the slideshow is playing to show which panel is currently being displayed.
+* If `false`, the control panel (navigation + play/stop button) will remain in place (location set in the CSS).
+* If `true`:
+  * The control panel will slide into view when the mouse has hovered over the slider, and hide when not hovered.
+  * Also, the control panel will slide into view breifly then back out while the slideshow is playing to show which panel is currently being displayed.
+* If `"true"` (or any string), the navigation controls will not slide into view WHILE a slide show is playing. Only the navigation arrows will toggle (v1.9.3+).
 
 # **<a name="text">Control Text</a>**
 
