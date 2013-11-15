@@ -71,6 +71,7 @@ Sections: <a href="#general">General</a> | <a href="#build">Build Components</a>
 * When using this option, the aspect ratio (width to height dimensions) will remain constant when the dimensions of the wrapper change.
 * This option does work when the `showMultiple` option is active.
 * See the [expand](http://css-tricks.github.io/AnythingSlider/expand.html) demo page to see it working.
+* Thanks to [npn66nicke](https://github.com/npn66nicke) for providing the code!
 
 ## <a name="showmultiple">showMultiple (false)</a>
 * Set this value to a number greater than one and it will show that many slides at once, set it to false to only show one.
