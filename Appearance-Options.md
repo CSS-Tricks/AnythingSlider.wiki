@@ -65,6 +65,13 @@ Sections: <a href="#general">General</a> | <a href="#build">Build Components</a>
   * If you want each panel to vary in size, then you can set these sizes in the CSS. Look in the `page.css` file under "Set slider2 panel sizes". Also, each panel (li) will have a `panel` class by default, but to target specific panels, you will need to add these classes manually as it is in the slider#2 demo.
   * Images in the panel will not be resized, so if the panel dimensions do not match the image size, the image will be cropped.
 
+## <a name="aspectratio">aspectRatio (null)</a>
+* Valid values: `true`, a float e.g. `1.5` (or as `3/2`) or a ratio in a string e.g. `'3:2'`
+* If `true`, the ratio is calculated from the original width/height for slider element, if it is a number and/or ratio, it will use that value.
+* When using this option, the aspect ratio (width to height dimensions) will remain constant when the dimensions of the wrapper change.
+* This option does work when the `showMultiple` option is active.
+* See the [expand](http://css-tricks.github.io/AnythingSlider/expand.html) demo page to see it working.
+
 ## <a name="showmultiple">showMultiple (false)</a>
 * Set this value to a number greater than one and it will show that many slides at once, set it to false to only show one.
 * When set to a number, AnythingSlider will show that number of slides within the view port.

@@ -10,6 +10,7 @@ $('#slider')
     mode                : "horiz",   // Set mode to "horizontal", "vertical" or "fade" (only first letter needed); replaces vertical option
     expand              : false,     // If true, the entire slider will expand to fit the parent element
     resizeContents      : true,      // If true, solitary images/objects in the panel will expand to fit the viewport
+    aspectRatio         : null,      // Valid values: null, true, a float e.g. 1.5 (or as 3/2) or a ratio in a string e.g. '3:2'
     showMultiple        : false,     // Set this value to a number and it will show that many slides at once
     easing              : "swing",   // Anything other than "linear" or "swing" requires the easing plugin or jQuery UI
 
