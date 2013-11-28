@@ -76,7 +76,7 @@ This new AnythingSlider is an attempt at bringing together the functionality of 
 * [Custom, external navigation controls](http://jsfiddle.net/Mottie/ycUB6/75/).
 * [Custom, external navigation controls](http://jsfiddle.net/Mottie/ycUB6/76/) (with updating "cur" class).
 * [Custom, external navigation &amp; slideshow controls](http://jsfiddle.net/Mottie/ycUB6/77/).
-* [Custom, external navigation with custom hash](http://jsfiddle.net/Mottie/ycUB6/7641/).
+* [Custom, external navigation with custom hash](http://fiddle.jshell.net/ycUB6/7655/).
 * [Moving navigation controls](http://jsfiddle.net/Mottie/ycUB6/78/) using the "appendControlsTo" option.
 * [Moving controls and arrows](http://jsfiddle.net/Mottie/ycUB6/79/).
 * [One set of arrows controlling multiple sliders](http://jsfiddle.net/Mottie/ycUB6/80/).
