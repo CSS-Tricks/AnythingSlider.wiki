@@ -8,8 +8,15 @@ Sections: <a href="#update">Update Slider</a> | <a name="#updateoption">Update O
 
 Notes:
 * This documentation will try to show different methods to accomplish the same thing.
-  * The built-in shortcut methods allow calling the plugin directly: `$('#slider').anythingSlider(1); // go to page 1`
-  * The API object allows greater customization: `$('#slider').data('AnythingSlider').gotoPage(1, true); // go to page 1, but allow the slideshow to continue playing`
+  * The built-in shortcut methods allow calling the plugin directly:
+      ```js
+      $('#slider').anythingSlider(1); // go to page 1
+      ```
+  * The API object allows greater customization:
+      ```js
+      // go to page 1, but allow the slideshow to continue playing
+      $('#slider').data('AnythingSlider').gotoPage(1, true);
+      ```
   * The above two methods are intermingled in this documentation
 
 <a name="update"></a>
@@ -61,23 +68,33 @@ $('#slider1').data('AnythingSlider').currentPage; // returns page #
 
 ### *External link example*
 ```html
-<a href="#" id="slide-jump">Slide 4</a>
+<nav>
+  <a href="#" data-slide="1">1</a>
+  <a href="#" data-slide="2">2</a>
+  <a href="#" data-slide="3">3</a>
+  <a href="#" data-slide="4">4</a>
+</nav>
 ```
 
 ```javascript
-$("#slide-jump").click(function(){
-  $('#slider2').anythingSlider(4);
+$("nav a").click(function(){
+  $('#slider2').anythingSlider( $(this).attr('data-slide') );
 });
 ```
 
 ### *External link with callback*
 ```html
-<a href="#" id="slide-jump">Slide 4</a>
+<nav>
+  <a href="#" data-slide="1">1</a>
+  <a href="#" data-slide="2">2</a>
+  <a href="#" data-slide="3">3</a>
+  <a href="#" data-slide="4">4</a>
+</nav>
 ```
 
 ```javascript
-$("#slide-jump").click(function(){
-  $('#slider2').anythingSlider(4, function(slider){
+$("nav a").click(function(){
+  $('#slider2').anythingSlider( $(this).attr('data-slide'), function(slider){
     alert('Now on page ' + slider.currentPage);
   });
 });
@@ -87,16 +104,26 @@ $("#slide-jump").click(function(){
 
 ** **NOTE**: For more details on how to use the `gotoPage` function, please see the [callbacks and events](https://github.com/CSS-Tricks/AnythingSlider/wiki/Callbacks-and-Events#wiki-functions) page.
 
+```html
+<nav>
+  <a href="#" data-slide="1">1</a>
+  <a href="#" data-slide="2">2</a>
+  <a href="#" data-slide="3">3</a>
+  <a href="#" data-slide="4">4</a>
+</nav>
+```
+
 ```javascript
-$("#slide-jump").click(function(){
+$("nav a").click(function(){
   var slider = $('#slider2').data('AnythingSlider');
   // gotoPage( page, autoplay, callback, time )
-  // page = 4, autoplay false means stop any slideshow
-  // callback alerts page, time is -1 to instantly switch
-  // pages without triggering any events
-  slider.gotoPage(4, false, function(slider){
+  // page = $(this).attr('data-slide')
+  // autoplay false means stop any slideshow
+  // callback shows page in an alert
+  // time is -1 to instantly switch pages without triggering any events
+  slider.gotoPage( $(this).attr('data-slide'), false, function(slider){
     alert('Now on page ' + slider.currentPage);
-  }, -1); // -1 time
+  }, -1); // -1 time (instant switch)
 });
 ```
 
