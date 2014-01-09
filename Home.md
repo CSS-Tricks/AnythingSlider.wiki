@@ -15,6 +15,7 @@ This new AnythingSlider is an attempt at bringing together the functionality of 
 * [Movable Type](http://plugins.movabletype.org/anythingslider/)
 * WordPress: [Free](http://wordpress.org/extend/plugins/anythingslider-for-wordpress/) & [Licensed](http://codecanyon.net/item/wordpress-anything-slider-banner-manager/229507)
 * [Joomla 2.5 Mod](https://github.com/CSS-Tricks/mod_anythingslider) (original [Joomla Module](http://www.dnote.nl/index.php?option=com_content&view=article&id=40&Itemid=33), Last updated 6/2010; for AnythingSlider v1.2.1)
+* [SPIP plugin](http://plugins.spip.net/anythingslider.html?lang=en)
 
 #**Useful Additions**
 * [AnythingSlider Themes](http://css-tricks.github.com/AnythingSlider-Themes) ([repo](https://github.com/CSS-Tricks/AnythingSlider-Themes)).
