@@ -52,6 +52,7 @@ This new AnythingSlider is an attempt at bringing together the functionality of 
 * [Animating an element from top to bottom](http://jsfiddle.net/Mottie/ycUB6/3259/) (without using the FX extension; see [this question](http://stackoverflow.com/questions/13750169/anythingslider-with-custom-fx-the-fx-object-to-be-inserted-from-the-left-but-l)).
 
 ##**Functionality**
+* [Basic Albums](http://codepen.io/Mottie/pen/rcvaA) (see [issue #538](https://github.com/CSS-Tricks/AnythingSlider/issues/538)).
 * [Activate/Deactive](http://jsfiddle.net/Mottie/ycUB6/47/) (see [issue #85](https://github.com/CSS-Tricks/AnythingSlider/issues/85)).
 * [Swipe Support](http://jsfiddle.net/Mottie/ycUB6/48/) - Swipe events using jQuery Mobile ([jQuery Mobile](http://jquerymobile.com/) required for swipe support).
 * [Swipe Support](http://jsfiddle.net/Mottie/ycUB6/49/) (non-video) - Use the entire slider window, done without using jQuery Mobile.
