@@ -44,7 +44,7 @@ This new AnythingSlider is an attempt at bringing together the functionality of 
 * [Multiple slides](http://jsfiddle.net/Mottie/ycUB6/40/).
 * [Multiple slides based on browser width](http://jsfiddle.net/Mottie/ycUB6/670/) (see [issue #414](https://github.com/CSS-Tricks/AnythingSlider/issues/414)).
 * [Expanding](http://jsfiddle.net/Mottie/ycUB6/41/) width &amp; height.
-* [Vertical Scrolling](http://jsfiddle.net/Mottie/ycUB6/42/).
+* [Vertical Scrolling](http://jsfiddle.net/Mottie/ycUB6/7882/).
 * [One image span two slides](http://jsfiddle.net/Mottie/ycUB6/43/).
 * [Centering a slider](http://jsfiddle.net/Mottie/ycUB6/44/) (horizontally &amp; vertically; [css from here](http://css-tricks.com/14745-centering-in-the-unknown/)).
 * [Centering images inside the slider](http://jsfiddle.net/Mottie/ycUB6/45/) (horizontally &amp; vertically; [css from here](http://css-tricks.com/14745-centering-in-the-unknown/)).

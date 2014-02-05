@@ -22,6 +22,10 @@ $('#slider')
   });
 ```
 
+* Note: Setting the `stopRepeat` option to `true` does the following:
+  * FX will not repeat when clicking on the current navigation tab
+  * Out FX will not activate on page load (this includes triggering animate.css animation)
+
 # **<a name="animatecss">AnythingSlider FX using the animate.css library</a>**
 
 * Please refer to the [animate.css demo page](http://daneden.me/animate/) for a better idea of what's available.
