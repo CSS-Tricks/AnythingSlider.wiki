@@ -73,6 +73,7 @@ This new AnythingSlider is an attempt at bringing together the functionality of 
 * [Making subpanels](http://jsfiddle.net/Mottie/ycUB6/5399/) (see [issue #522](https://github.com/CSS-Tricks/AnythingSlider/issues/522)).
 * [Make a Vimeo video restart after it completes](http://jsfiddle.net/Mottie/ycUB6/5728/); also autoplay the video ([source](http://stackoverflow.com/q/16530629/145346)).
 * [Make a wizard-like entry form](http://jsfiddle.net/Mottie/ycUB6/5750/) (see [issue #543](https://github.com/CSS-Tricks/AnythingSlider/issues/543)).
+* [HTML5 video always start from beginning](http://jsfiddle.net/ycUB6/8209/).
 
 ##**Navigation**
 * [Custom, external navigation controls](http://jsfiddle.net/Mottie/ycUB6/75/).

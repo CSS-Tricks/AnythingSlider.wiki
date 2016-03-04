@@ -1,4 +1,11 @@
-&nbsp;
+# Version 1.9.5
+
+* Dynamic video extension
+  * Prevent reinitializing the video more than once.
+  * Allow dynamically adding & removing videos; call `.anythingSliderVideo()` to update.
+  * Add dynamic demo to video page.
+  * All thanks to [christian-seifert](https://github.com/christian-seifert) in [pull #604](https://github.com/CSS-Tricks/AnythingSlider/pull/604)!
+* Force vimeo iframe to use `https` to prevent iframe communication issues. Fixes [issue #645](https://github.com/CSS-Tricks/AnythingSlider/issues/645).
 
 # Version 1.9.4
 
@@ -722,7 +729,7 @@
 # Version 1.5.3
 
 * Modified to not slide into the first slide on initializing
-* Removed some documentation from the README.textile and index.html files as they can now be found in these wiki pages. 
+* Removed some documentation from the README.textile and index.html files as they can now be found in these wiki pages.
 
 # Version 1.5.2
 
