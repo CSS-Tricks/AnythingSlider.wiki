@@ -70,6 +70,7 @@ This new AnythingSlider is an attempt at bringing together the functionality of 
 * [Save last page using localStorage](http://jsfiddle.net/Mottie/ycUB6/73/).
 * [jqzoom + AnythingSlider](http://jsfiddle.net/Mottie/ycUB6/74/) - You'll need to use this [modified version of jqzoom](https://github.com/Mottie/jqzoom) (see [issue #302](https://github.com/CSS-Tricks/AnythingSlider/issues/302)).
 * [Autoplay HTML5 video](http://jsfiddle.net/Mottie/ycUB6/495/) (Don't use the HTML5 autoplay attribute; see [this post](http://css-tricks.com/forums/discussion/19351/anythingslider-html-5-video-autoplay)).
+* [Autoplay YouTube iframe](https://jsfiddle.net/Mottie/68L8s0s1/1/).
 * [Making subpanels](http://jsfiddle.net/Mottie/ycUB6/5399/) (see [issue #522](https://github.com/CSS-Tricks/AnythingSlider/issues/522)).
 * [Make a Vimeo video restart after it completes](http://jsfiddle.net/Mottie/ycUB6/5728/); also autoplay the video ([source](http://stackoverflow.com/q/16530629/145346)).
 * [Make a wizard-like entry form](http://jsfiddle.net/Mottie/ycUB6/5750/) (see [issue #543](https://github.com/CSS-Tricks/AnythingSlider/issues/543)).
