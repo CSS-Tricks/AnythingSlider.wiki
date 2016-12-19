@@ -110,9 +110,11 @@ By default, the video extension works with HTML5, Vimeo and YouTube videos but p
 
 # **<a name="jwplayer">JW Player</a>**
 
-I set up a [demo here](http://jsfiddle.net/Mottie/ycUB6/93/) showing you how to control a JW Player video. The code will use the slide init and complete callbacks to pause or play the video. It will also pause the slideshow while the video is playing.
+(updated for v7+ on 12/19/2016)
 
-But first, make sure you load in the jwplayer javascript in the head of your document and have a copy of the player.swf on your site - [download both from here](http://www.longtailvideo.com/players/jw-flv-player/).
+I set up a [demo here](http://jsfiddle.net/Mottie/v5serboL/) showing you how to control a JW Player video. The code will use the slide init and complete callbacks to pause or play the video. It will also pause the slideshow while the video is playing.
+
+But first, make sure you load in the jwplayer javascript in the head of your document and have a copy of the player.swf on your site - get, or point to [the latest version from here](https://www.jsdelivr.com/projects/jwplayer).
 
 ```html
 <script src="jwplayer/jwplayer.js"></script>
@@ -123,16 +125,16 @@ Now set up the video containers in the slider
 ```html
 <ul id="slider">
   <li><div id="container1"></div></li>
-  <li><div id="container2"></div></li>  
+  <li><div id="container2"></div></li>
 </ul>
 ```
 
-Then define the flash player url, a list of videos you want to add and set them up. You could also add the videos using SWFObject ([docs](http://www.longtailvideo.com/support/jw-player/jw-player-for-flash-v5/12540/javascript-api-reference#GettingStarted)), but this example still needs the list of videos (at least the container IDs in an array):
+Then define the flash player url, a list of videos you want to add and set them up. You could also add the videos using SWFObject ([docs](https://developer.jwplayer.com/jw-player/docs/developer-guide/api/javascript_api_introduction/)), but this example still needs the list of videos (at least the container IDs in an array):
 
-```javascript
+```js
 // Make a list of videos first
 // ***********************
-var flashplayer = "jwplayer/player.swf",
+var flashplayer = "https://cdn.jsdelivr.net/jwplayer/7.1.4/jwplayer.flash.swf",
     videos = [];
 
 // add videos as follows: videos.push([ id, file, image, height, width ]);
@@ -182,15 +184,20 @@ $('#slider').anythingSlider({
   onSlideComplete: function(slider) {
     if (jwplayer) {
       $.each(videos, function(i, v) {
-        // find ID in panel - if there are two videos in the same panel, both will start playing!
-        if (slider.$currentPage.find('#' + v[0]).length && jwplayer(v[0]).getState() === 'PAUSED') {
+        // find ID in panel - if there are two videos in the same panel,
+        // both will start playing!
+        if (
+          slider.$currentPage.find('#' + v[0]).length &&
+          jwplayer(v[0]).getState().toUpperCase() === 'PAUSED'
+        ) {
           jwplayer(v[0]).play();
         }
       });
     }
   },
   // *********** Video ***********
-  // this DOES NOTHING because JW player is set up outside of AnythingSlider, use SWFObject if you need to
+  // this DOES NOTHING because JW player is set up outside of AnythingSlider,
+  // use SWFObject if you need to
   addWmodeToObject: "opaque", // deprecated option anyway ;)
   // return true if video is playing or false if not
   isVideoPlaying: function(slider) {
@@ -198,7 +205,10 @@ $('#slider').anythingSlider({
       // jwplayer object is wrapped in #{id}_wrapper
       var vid = slider.$currentPage.find('[id$=_wrapper]'),
       jwid = (vid.length) ? vid.attr('id').replace(/_wrapper/, '') : '';
-      if (vid.find('#' + jwid).length && jwplayer(jwid).getState() === 'PLAYING') {
+      if (
+        vid.find('#' + jwid).length &&
+        jwplayer(jwid).getState().toUpperCase() === 'PLAYING'
+      ) {
         return true;
       }
     }
