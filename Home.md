@@ -60,9 +60,9 @@ This new AnythingSlider is an attempt at bringing together the functionality of 
 * [Swipe Support for Video](http://jsfiddle.net/Mottie/ycUB6/64/) - This code adds a transparent overlay on the video to allow swipes. Sadly, you can only start the video using the controls at the bottom.
 * [Flickr Feed to AnythingSlider](http://jsfiddle.net/Mottie/ycUB6/65/) - Thanks to [Jamy & TheDoc](http://css-tricks.com/forums/discussion/12725/anythingslider-json-flickr-addition-ie-not-joining-the-party).
 * Lazy Image Loading - Images in cloned panels are allowed to load, but the other unseen images aren't loaded until the panel comes into view:
-  * [image tags](http://jsfiddle.net/Mottie/ycUB6/66/).
-  * [image tags & preload next image](http://jsfiddle.net/Mottie/ycUB6/67/).
-  * [background images](http://jsfiddle.net/Mottie/ycUB6/68/).
+  * [image tags](http://jsfiddle.net/Mottie/e1fno4ds/).
+  * [image tags & preload next image](http://jsfiddle.net/Mottie/5atkjqt0/).
+  * [background images](http://jsfiddle.net/Mottie/mqg9sf4b/).
 * [Resizable Accordion](http://jsfiddle.net/Mottie/ycUB6/69/) - Resize AnythingSlider height to match accordion height.
 * [Resizable Dropdowns](http://jsfiddle.net/Mottie/ycUB6/70/) - Resize AnythingSlider height with dropdowns inside.
 * [Embed a PDF file](http://jsfiddle.net/Mottie/ycUB6/71/) - Using Google Docs Reader & embedding.
