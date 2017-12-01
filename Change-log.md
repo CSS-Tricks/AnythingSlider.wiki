@@ -1,3 +1,7 @@
+# Version 1.9.7 (12/1/2017)
+
+* Core: Prevent JS error when panel doesn't exist. Fixes [issue #659](https://github.com/CSS-Tricks/AnythingSlider/issues/659).
+
 # Version 1.9.6 (5/25/2016)
 
 * Video: Use https for YouTube api calls. Fixes [issue #648](https://github.com/CSS-Tricks/AnythingSlider/issues/648).
